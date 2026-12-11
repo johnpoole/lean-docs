@@ -10,8 +10,17 @@ The steps used for every document in this repository, in order.
    a short verbatim quote and its logical or modal form. No test cases chosen
    in advance. Keep the catalogue as a table in `<project>/viewer/` and check
    by script that every quote appears verbatim in the source text.
+   Then **read every entry for meaning**: give each one a restatement in
+   plain, equivalent words and a list of problems found in it (a term never
+   defined, wording that reads two ways, something left out, disagreement
+   with another place), empty if none. A script must fail if any entry has no
+   restatement. Tallying the words an entry uses is not reading it.
+   (`curling-rules-lean/viewer/analysis.py` is the model.)
 3. **Generate the Lean project** from that table: the catalogue, counts
-   asserted as theorems, and mechanical checks. Anything that goes beyond a
+   asserted as theorems, and mechanical checks. Where the document has a
+   glossary or definitions section, one of those checks lists by script every
+   named term used in the body that is missing from it, and each term on that
+   list is reviewed. Anything that goes beyond a
    neutral pass (targeted questions, outside assumptions) goes in separate
    files and is labelled as such in the README.
 4. **Build.** Run `lake build` and keep the log:
@@ -22,7 +31,9 @@ The steps used for every document in this repository, in order.
    This reads the log, records which axioms each headline theorem uses in
    `<project>/viewer/axioms.json`, and writes `<project>/viewer/index.html`
    from `tools/template.html`. A failed build produces a page marked
-   "Not built yet".
+   "Not built yet". The page states coverage by depth: how many units were
+   counted, how many were read and restated, and how many were turned into
+   logic.
 6. **Publish** `<project>/viewer/index.html` as the project's artifact.
 7. **Write the README**: scope and what was chosen by the formalizer, status,
    what Lean does and does not check, results with theorem names, limits.
