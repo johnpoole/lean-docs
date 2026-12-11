@@ -1,13 +1,15 @@
 import Curling.Catalogue
 import Curling.Checks
 import Curling.Game
+import Curling.Reading
 
 /-!
 # The Rules of Curling (World Curling, 1 September 2026)
 
 A Lean 4 formalization: every lettered rule in order (`Catalogue`),
 mechanical consistency checks (`Checks`), and a few rules written as logic
-with proofs of what follows from them (`Game`, not part of the neutral pass).
+with proofs of what follows from them (`Game`, not part of the neutral pass),
+and a reading of every paragraph with the problems found (`Reading`).
 
 Lean checks only the logic of this formalization. It does not check that the
 formalization faithfully captures the rulebook. See README.md.
@@ -38,3 +40,10 @@ formalization faithfully captures the rulebook. See README.md.
 #print axioms Curling.Game.competition_start_rule_is_stricter
 #print axioms Curling.Game.r16b_sentences_disagree_if_read_literally
 #print axioms Curling.Game.free_guard_zone_restricts_the_first_team_more
+#print axioms Curling.Reading.every_paragraph_was_read
+#print axioms Curling.Reading.problems_found
+#print axioms Curling.Reading.undefined_terms
+#print axioms Curling.Reading.ambiguous_wordings
+#print axioms Curling.Reading.gaps
+#print axioms Curling.Reading.inconsistencies
+#print axioms Curling.Reading.undefined_terms_are_absent_from_the_glossary

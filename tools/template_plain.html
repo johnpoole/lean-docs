@@ -55,6 +55,7 @@ button{font:inherit;color:inherit} :focus-visible{outline:2px solid var(--accent
 .hits{display:flex;flex-direction:column;margin-top:8px}
 .hit{padding:10px 0;border-top:1px solid var(--line)}
 .hit .where{color:var(--muted);font-size:.9rem}
+.prob{margin-top:6px;padding-left:12px;border-left:2px solid var(--warn)}
 </style>
 <div class="view" id="viewPlain">
   <header class="head">
@@ -67,6 +68,7 @@ button{font:inherit;color:inherit} :focus-visible{outline:2px solid var(--accent
     <div class="bar" id="pBar" role="img"></div><div class="kinds" id="pKinds"></div></section>
   <section><h2 id="pIssuesTitle">Things that do not line up</h2><p class="muted" id="pIssuesNote"></p><div class="finds" id="pIssues"></div></section>
   <section><h2>Things that checked out</h2><div class="finds" id="pOk"></div></section>
+  <section id="pRegisterSection" hidden><h2 id="pRegisterTitle"></h2><p class="muted" id="pRegisterNote"></p><div class="finds" id="pRegister"></div></section>
   <section class="panel"><h2>What this check can and cannot tell you</h2><ul class="short" id="pLimits" style="font-size:1rem"></ul></section>
   <section class="panel lookup"><h2 id="pLookupTitle"></h2><p class="muted" id="pLookupNote"></p>
     <input id="pSearch" type="search" autocomplete="off"><div class="hits" id="pHits" aria-live="polite"></div></section>
@@ -106,10 +108,22 @@ const E = D.entries, FORM = {}; D.forms.forEach(f => FORM[f.key] = {label: f.lab
   const kindLabel = {}; P.kinds.forEach(k => kindLabel[k.form] = k.label);
   const hits = () => { const q = $('pSearch').value.trim().toLowerCase(), box = $('pHits'); box.textContent = '';
     if (q.length < 2) return;
-    const found = E.filter(e => (e.ref + ' ' + e.where + ' ' + e.quote).toLowerCase().includes(q));
+    const found = E.filter(e => (e.ref + ' ' + e.where + ' ' + e.quote + ' ' + (e.plain || '')).toLowerCase().includes(q));
     box.append(el('div', 'where', found.length ? `${found.length} found${found.length > 25 ? ', showing the first 25' : ''}` : 'Nothing found. Try a different word.'));
-    found.slice(0, 25).forEach(e => { const h = el('div', 'hit'); h.append(el('div', null, '“' + e.quote + '”'), el('div', 'where', `${e.ref} · ${e.where} · ${kindLabel[e.form]}`)); box.append(h); }); };
+    found.slice(0, 25).forEach(e => { const h = el('div', 'hit');
+      if (e.plain) h.append(el('div', null, e.plain));
+      h.append(el('div', 'where', (e.plain ? 'Opens: “' + e.quote + '” · ' : '“' + e.quote + '” · ') + `${e.ref} · ${e.where}` + (e.plain ? '' : ` · ${kindLabel[e.form]}`)));
+      (e.problems || []).forEach(pr => h.append(el('div', 'prob', pr.label + ': ' + pr.note)));
+      box.append(h); }); };
+  const hits0 = hits;
   $('pSearch').addEventListener('input', hits);
+  // Every problem found, paragraph by paragraph (only when the project supplies a reading of each paragraph).
+  const withProblems = E.filter(e => (e.problems || []).length);
+  if (P.registerTitle && withProblems.length) {
+    $('pRegisterSection').hidden = false; $('pRegisterTitle').textContent = P.registerTitle; $('pRegisterNote').textContent = P.registerNote || '';
+    withProblems.forEach(e => { const c = el('div', 'find'); c.append(el('h3', null, e.ref + ' · ' + e.where), el('p', null, e.plain));
+      e.problems.forEach(pr => c.append(el('div', 'prob', pr.label + ': ' + pr.note))); $('pRegister').append(c); });
+  }
 
 }
 </script>

@@ -3,13 +3,17 @@ import os, sys, io, contextlib
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 with contextlib.redirect_stdout(io.StringIO()):
     import cr_lean as G
+    import reading as R
 ENT, ST = G.ENT, G.ST
+RS = R.ST
+KL = dict(undefined='Not defined', ambiguous='Can be read two ways', gap='Left out', inconsistent='Does not agree')
 groups = []
 for e in ENT:
     if e['rule'] not in groups: groups.append(e['rule'])
 entries = [dict(n=i + 1, g=groups.index(e['rule']), ref=e['ref'], page=e['page'],
-                where=f"{e['title']}, page {e['page']}", quote=e['quote'], form=e['form'],
-                flags=dict(neg=e['neg'], **{k: k in e['outcomes'] for k in ['removed', 'replaced', 'redelivered', 'replayed', 'forfeit', 'option', 'judgement']}))
+                where=f"{e['title']}, page {e['page']}", quote=e['quote'], form=e['form'], plain=e['plain'],
+                problems=[dict(kind=k, label=KL[k], note=(f'"{n}" is used but never defined' if k == 'undefined' else n)) for k, n in e['issues']],
+                flags=dict(problem=bool(e['issues']), neg=e['neg'], **{k: k in e['outcomes'] for k in ['removed', 'replaced', 'redelivered', 'replayed', 'forfeit', 'option', 'judgement']}))
            for i, e in enumerate(ENT)]
 N = ST['N']
 def data(BUILT):
@@ -22,19 +26,19 @@ def data(BUILT):
         dict(value=str(ST['plain']), label="plain statements of what is or what happens"),
         dict(value=str(ST['firm']), label="use must or shall"),
         dict(value=str(ST['may']), label="use may or can and neither must nor shall"),
-        dict(value="1", label="cross-reference that leads nowhere, of 27")],
+        dict(value=str(RS['withProblem']), label=f"paragraphs with a problem found on reading, {RS['problems']} problems in all")],
  strip=dict(title="Every lettered paragraph, by rule",
    note="One mark per lettered paragraph, stacked on its rule. Grey marks are plain statements. Select a mark to read its opening words.",
    tableLabel="Show all paragraphs as a table", axisLabel="Rule", groups=groups, rotate=True, minStep=20,
-   ring=dict(flag="forfeit", label="Names a forfeit")),
+   ring=dict(flag="problem", label="A problem was found")),
  forms=[dict(key="firm", label="Must or shall", color="neg", symbol="square"),
         dict(key="plain", label="Plain statement", color="plain", symbol="circle"),
         dict(key="may", label="May or can", color="cond", symbol="diamond")],
  filters=[dict(label="All"), dict(label="Must or shall", form="firm"), dict(label="Plain statement", form="plain"), dict(label="May or can", form="may"),
-          dict(label="Prohibition", flag="neg"), dict(label="Stone removed", flag="removed"), dict(label="Stones replaced", flag="replaced"),
+          dict(label="Has a problem", flag="problem"), dict(label="Prohibition", flag="neg"), dict(label="Stone removed", flag="removed"), dict(label="Stones replaced", flag="replaced"),
           dict(label="Redelivered", flag="redelivered"), dict(label="End replayed", flag="replayed"), dict(label="Forfeit", flag="forfeit"),
           dict(label="Team has an option", flag="option"), dict(label="Calls for judgement", flag="judgement")],
- flagLabels=[dict(key="neg", label="Contains a prohibition", short="Prohibits"),
+ flagLabels=[dict(key="problem", label="A problem was found on reading it", short="Problem"), dict(key="neg", label="Contains a prohibition", short="Prohibits"),
              dict(key="removed", label="Stone removed from play", short="Removed"),
              dict(key="replaced", label="Stones replaced", short="Replaced"),
              dict(key="redelivered", label="Stone redelivered", short="Redelivered"),
@@ -49,10 +53,13 @@ def data(BUILT):
             axiomsPending="Lean axioms: pending build"),
  parts=[dict(id=1, title="Part 1: the catalogue", note="Every lettered paragraph in order. The rulebook does not define its directive words, so paragraphs are sorted by which they use."),
         dict(id=2, title="Part 2: mechanical checks", note="Generic checks run across the whole rulebook. Which kinds of check to run was the formalizer's choice."),
+        dict(id=4, title="Part 4: every paragraph read", note="Each of the paragraphs was restated in plain words and any problem in it written down: a term never defined, wording that reads two ways, something left out, or two places that disagree. The reading was done by hand by Claude; Lean checks only that every paragraph has an entry and the counts. Marked paragraphs in the strip above carry a ring."),
         dict(id=3, title="Part 3: parts of the game as logic", note="Not part of the neutral pass. A few rules are written as definitions and Lean proves what follows for every possible position or game. Which rules to model and how to read each was the formalizer's choice.")],
  inputs=[dict(id="doc", kind="document", short="the rulebook", label="The rulebook's text, read by script"),
          dict(id="H1", kind="hand", short="H1", label="H1: figures and references typed by hand",
               text="The cross-references, the substitution tables, the thinking times and the Last Stone Draw table were typed by hand from the pages cited in Curling/Checks.lean. Lean checks that the typed figures agree. It cannot check the typing."),
+         dict(id="RP", kind="hand", short="the reading", label="A reading of each paragraph, by hand",
+              text="viewer/analysis.py holds a plain-language restatement of every paragraph and the problems found in it. This is judgement, not computation. A different reader could find more or fewer."),
          dict(id="RD", kind="hand", short="readings", label="How each rule was read",
               text="Each definition in Curling/Game.lean is a reading of one rule, with the rule number beside it. The results hold for those readings. For example, closer to the tee is read strictly, and within the house is read as wholly inside.")],
  results=[
@@ -77,7 +84,10 @@ def data(BUILT):
   dict(id="g6", part=3, name="r16b_sentences_disagree_if_read_literally", short="Mixed curling R16 (b) disagrees with itself if read literally", text="The first sentence says a team must forfeit any game in which it fails to have four players playing for the entire game. The second lets a team continue with three for the rest of an end and the next. A game with two three-handed ends is allowed by the second and forfeited under the first. They agree if the second is an exception to the first.", uses=["doc", "RD"]),
   dict(id="g7", part=3, name="competition_start_rule_is_stricter", short="C2 (j) is stricter than R3 on starting short-handed", text="R3 (d) bars play with fewer than three. C2 (j) requires four to start a game, or three with approval. Whatever C2 (j) allows R3 allows, and three without approval is allowed by R3 alone.", uses=["doc", "RD"]),
   dict(id="g8", part=3, name="free_guard_zone_restricts_the_first_team_more", short="The free guard zone binds the first team more", text="R6 (b) covers the first five stones of an end. Three are thrown by the team delivering first and two by the team with last stone. In mixed doubles it is two and one.", uses=["doc", "RD"]),
- ],
+ ] + [dict(id="p0", part=4, name="problems_found", short=f"{RS['withProblem']} of {N} paragraphs have a problem", text=f"All {N} paragraphs were read and restated. {RS['withProblem']} have at least one problem, {RS['problems']} in all: {RS['undefined']} undefined terms, {RS['ambiguous']} wordings that read two ways, {RS['gap']} things left out and {RS['inconsistent']} places that disagree. Each is listed below.", uses=["doc", "RP"])]
+   + [dict(id=f"p{i + 1}", part=4, name=dict(undefined="undefined_terms", ambiguous="ambiguous_wordings", gap="gaps", inconsistent="inconsistencies")[k],
+           short=f"{e['ref']}: {KL[k].lower()}", text=(f'"{n}" is used but never defined. It is not in the glossary.' if k == 'undefined' else n), uses=["doc", "RP"])
+      for i, (_, e, k, n) in enumerate(R.PROB)],
  footnotes=[
   "Where the data comes from: viewer/extract.py reads the paragraphs from the PDF text, viewer/verify.py codes their wording and checks that every quote appears in the PDF, and viewer/cr_lean.py generates the catalogue and checks. Curling/Game.lean is written by hand. Quotes are the opening words of each paragraph.",
   "The proved status and axiom lists come from the lake build log for this project, saved in viewer/axioms.json.",
@@ -89,7 +99,7 @@ def data(BUILT):
   statusWait="The computer checks have not been run yet. Treat everything below as provisional.",
   short=[
    "The rulebook holds together well. The contents page is right, the tables add up, and the dimensions of the sheet and stones fit each other.",
-   "The check found a handful of slips: one reference that leads nowhere, two measurements whose metric and imperial figures do not quite match, one term used but never defined, and one rule in mixed curling that contradicts itself if read word for word.",
+   f"Every rule was read one at a time and restated in plain words. {RS['withProblem']} of {N} have a problem of some kind: {RS['undefined']} terms that are never defined, {RS['ambiguous']} wordings that can be read two ways, {RS['gap']} things left out, and {RS['inconsistent']} places that do not agree. They are all listed further down.",
    f"Nearly half the rules ({ST['plain']} of {N}) give no instruction at all. They simply state what happens: a stone that touches the side line is removed from play.",
    "This is a check of wording, numbers and logic. It says nothing about whether the rules are good ones."],
   kindsTitle="How are the rules worded?",
@@ -130,11 +140,13 @@ def data(BUILT):
    "It checks wording, numbers and logic, not how the rules work on the ice.",
    "The checking program (Lean) confirms the counting and reasoning were done correctly. It cannot confirm that each rule was read off the page correctly. Rules were extracted by script; cross-references and table figures were typed by hand.",
    "The rules turned into logic are one reading of each rule. Where a rule can be read two ways, the page says which reading was used.",
-   "Only a few rules were turned into logic: scoring, who delivers first, late teams, and how many players. The rest were only counted and cross-checked.",
+   "Only a few rules were turned into logic: scoring, who delivers first, late teams, and how many players. The rest were read and restated, which is judgement and not proof.",
    "Which checks to run was chosen by the AI that did this work, not by World Curling and not by the person who asked for it.",
    "The diagrams and the play-off charts were not checked."],
   lookupTitle="Look up a rule",
-  lookupNote="Type a word or a rule number to see the opening words of matching rules.",
+  registerTitle="Every problem found, rule by rule",
+  registerNote="Each rule is restated in plain words, followed by what is wrong or unclear in it. This reading was done by an AI, rule by rule; a human reader could find more, or disagree with some.",
+  lookupNote="Type a word or a rule number to see matching rules in plain words, and any problem found in them.",
   lookupPlaceholder="For example: sweeping, forfeit, R12"))
 
 TITLE = 'Rules of Curling Lean results'
