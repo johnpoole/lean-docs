@@ -1,7 +1,9 @@
 # lean-docs
 
 Lean 4 formalizations of policy documents. Each folder is its own Lake
-project with a README.
+project with a README. `PROCESS.md` describes the steps used for each
+document, and `tools/` holds the shared results-page template and build
+scripts.
 
 | Folder | Document |
 | --- | --- |

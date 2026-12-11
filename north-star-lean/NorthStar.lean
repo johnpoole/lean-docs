@@ -25,9 +25,11 @@ formalization faithfully captures the prose.
 #print axioms NorthStar.catalogue_satisfiable
 #print axioms NorthStar.positive_true
 #print axioms NorthStar.only_engagement_is_mixed
+#print axioms NorthStar.count_with_number
 #print axioms NorthStar.consistent
 #print axioms NorthStar.no_contradiction
 #print axioms NorthStar.israel_depth_undetermined
 #print axioms NorthStar.conflict_needs_two_assumptions
 #print axioms NorthStar.implicit_ranking
 #print axioms NorthStar.weighting_undetermined
+#print axioms NorthStar.us_tension_needs_assumption

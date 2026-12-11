@@ -1,14 +1,9 @@
-# Rebuilds index.html from template.html, table.py and stats from gb_lean.py.
-# Run:  python build_viewer.py
+# Viewer data for this project. Used by tools/build_viewer.py at the repo root.
 import json, os, sys, io, contextlib
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 with contextlib.redirect_stdout(io.StringIO()):
     import gb_lean as G
 ENT, ST, IST = G.ENT, G.ST, G.IST
-# axioms.json is written from the build log once `lake build` passes: {theorem name: [axioms]}
-AXP = os.path.join(HERE, 'axioms.json')
-AXIOMS = json.load(open(AXP)) if os.path.exists(AXP) else None
-BUILT = AXIOMS is not None
 secs = []
 for e in ENT:
     if e['sec'] not in secs: secs.append(e['sec'])
@@ -17,11 +12,11 @@ entries = [dict(n=i+1, g=secs.index(e['sec']), ref=f"{e['sec']} {e['letter']}", 
                 flags=dict(will=e['will'], may='may' in e['mods'], encourage='encourage' in e['mods'] or 'discourage' in e['mods'],
                            consider='consider' in e['mods'], noword=not e['mods']))
            for i, e in enumerate(ENT)]
-data = dict(
+def data(BUILT):
+  return dict(
  meta=dict(title="Guidebook for Great Communities in Lean",
    subtitle="A Lean 4 formalization of The Guidebook for Great Communities (City of Calgary, proposed March 2020)",
-   buildOk=BUILT, buildStatus="Build passed" if BUILT else "Not built yet",
-   pills=["Lean 4.36.0", "243 policies read from the PDF", "Every quote checked against the PDF text"],
+   pills=["243 policies read from the PDF", "Every quote checked against the PDF text"],
    caveat="Lean checks the logic of this formalization. It does not check that the formalization captures the document. Recording which directive words each policy uses, and pairing introductions with policies, was done by hand."),
  tiles=[dict(value=str(ST['N']), label="lettered policies, 2.1 a to 4.4 o"),
         dict(value=str(ST['strict']), label="use shall, must or require: apply without exception"),
@@ -72,13 +67,8 @@ data = dict(
 
  footnotes=[
   "Where the data comes from: the policy list is the table in viewer/table.py, which also generates Guidebook/Catalogue.lean. A script checked that every quote appears in the PDF text. The plain-language wording of each result was written by hand.",
-  "The proved status and axiom lists come from the build log for this project, saved in viewer/axioms.json.",
+  "The proved status and axiom lists come from the lake build log for this project, saved in viewer/axioms.json.",
   "To reuse this page for another Lean project, replace the JSON block marked TEMPLATE DATA."])
-for r in data['results']:
-    r['axioms'] = AXIOMS.get(r['name']) if BUILT else None
-data['meta']['pills'][0] = 'Lean 4.36.0' if BUILT else 'Lean 4.36.0'
-html = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
-html = html.replace('__TITLE__', 'Guidebook Lean results').replace('__SEARCH__', "An interactive viewer for a Lean 4 formalization of Calgary's Guidebook for Great Communities. It shows every lettered policy as a mark by policy section, sorted by whether it applies without exception, and lists the consistency checks Lean ran. A proof-results dashboard with a dot strip, a dependency diagram and a table view.")
-html = html.replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
-open(os.path.join(HERE, 'index.html'), 'w', encoding='utf-8').write(html)
-print('wrote index.html,', len(entries), 'entries, built =', BUILT)
+
+TITLE = 'Guidebook Lean results'
+SEARCH = "An interactive viewer for a Lean 4 formalization of Calgary's Guidebook for Great Communities. It shows every lettered policy as a mark by policy section, sorted by whether it applies without exception, and lists the consistency checks Lean ran. A proof-results dashboard with a dot strip, a dependency diagram and a table view."

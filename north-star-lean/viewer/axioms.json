@@ -1,0 +1,24 @@
+{
+ "lean": "4.36.0",
+ "axioms": {
+  "catalogue_satisfiable": [],
+  "positive_true": [],
+  "only_engagement_is_mixed": [],
+  "count_with_number": [],
+  "consistent": [
+   "propext"
+  ],
+  "no_contradiction": [
+   "propext"
+  ],
+  "israel_depth_undetermined": [
+   "propext"
+  ],
+  "conflict_needs_two_assumptions": [],
+  "implicit_ranking": [],
+  "weighting_undetermined": [
+   "propext"
+  ],
+  "us_tension_needs_assumption": []
+ }
+}

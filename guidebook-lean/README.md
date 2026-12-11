@@ -53,7 +53,7 @@ lettered policies.
 | `Guidebook/Structure.lean` | The 14 categories, 6 policy modifiers, 5 scales, where modifiers apply, storey limits, transit distances |
 | `Guidebook/Catalogue.lean` | Part 1. All 243 lettered policies in order, with counts |
 | `Guidebook/Checks.lean` | Part 2. The mechanical checks |
-| `viewer/` | The results page (`index.html`), its template and the scripts that generate the Lean catalogue and the page |
+| `viewer/` | The results page (`index.html`), the catalogue table and the scripts that generate the Lean catalogue. The page is built from the shared template by `tools/build_viewer.py` at the repo root |
 
 ## Part 1: the catalogue
 
