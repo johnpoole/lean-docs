@@ -91,7 +91,7 @@ def problems : List Problem := [
   -- R17 (j)
   { entry := 100, kind := 2, note := "The stone taken off is 'the last delivered stone of that team'. It is not clear which stone that is, or why it is that one and not the pre-placed stone that was thrown." },
   -- R17 (m)
-  { entry := 103, kind := 2, note := "'Delivery violation' is not tied to any particular rule here. It seems to mean throwing out of the order in (d)." },
+  { entry := 103, kind := 2, note := "'Delivery violation' is not tied to any particular rule here. It is not said which rule's breach it covers." },
   -- C1 (g)
   { entry := 113, kind := 4, note := "R1 states the sheet measurements as what the sheet 'is'. Here they are 'recommended'." },
   -- C6 (b)
