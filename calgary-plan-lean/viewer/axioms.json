@@ -42,6 +42,59 @@
   "plan_station_target_meets_guidebook": [
    "propext",
    "Quot.sound"
+  ],
+  "impliesB_sound": [
+   "propext",
+   "Quot.sound"
+  ],
+  "conflictB_sound": [
+   "propext",
+   "Quot.sound"
+  ],
+  "plan_rules_can_always_be_met": [
+   "propext"
+  ],
+  "reserve_conflict_on_small_parcels": [
+   "propext",
+   "Quot.sound"
+  ],
+  "no_reserve_conflict_under_the_other_reading": [
+   "propext",
+   "Quot.sound"
+  ],
+  "a_model_exists_for_every_area_type": [],
+  "all_findings": [
+   "propext"
+  ],
+  "exactly_one_conflict": [
+   "propext"
+  ],
+  "no_area_structure_plan_contains_22": [
+   "propext",
+   "Quot.sound"
+  ],
+  "no_area_structure_plan_has_a_small_subdivision": [
+   "propext",
+   "Quot.sound"
+  ],
+  "outline_plan_inherits": [
+   "propext",
+   "Quot.sound"
+  ],
+  "conditional_firm_is_expected": [],
+  "same_word_different_force": [
+   "propext"
+  ],
+  "appendix_shall_has_no_defined_force": [
+   "propext"
+  ],
+  "plan_implies_guidebook_average": [
+   "propext",
+   "Quot.sound"
+  ],
+  "a_low_neighbourhood_needs_a_high_one": [
+   "propext",
+   "Quot.sound"
   ]
  }
 }

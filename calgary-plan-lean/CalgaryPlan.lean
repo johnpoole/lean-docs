@@ -3,6 +3,10 @@ import CalgaryPlan.Checks
 import CalgaryPlan.AppendixA
 import CalgaryPlan.MGA
 import CalgaryPlan.Decomposed
+import CalgaryPlan.Rules
+import CalgaryPlan.Hierarchy
+import CalgaryPlan.Language
+import CalgaryPlan.Averaging
 
 /-!
 # The Calgary Plan (City of Calgary, Draft, May 2026)
@@ -51,3 +55,19 @@ formalization faithfully captures the document. See README.md.
 #print axioms CalgaryPlan.Decomposed.plan_density_meets_guidebook
 #print axioms CalgaryPlan.Decomposed.guidebook_density_is_not_enough
 #print axioms CalgaryPlan.Decomposed.plan_station_target_meets_guidebook
+#print axioms CalgaryPlan.Rules.impliesB_sound
+#print axioms CalgaryPlan.Rules.conflictB_sound
+#print axioms CalgaryPlan.Rules.plan_rules_can_always_be_met
+#print axioms CalgaryPlan.Rules.reserve_conflict_on_small_parcels
+#print axioms CalgaryPlan.Rules.no_reserve_conflict_under_the_other_reading
+#print axioms CalgaryPlan.Rules.a_model_exists_for_every_area_type
+#print axioms CalgaryPlan.Rules.all_findings
+#print axioms CalgaryPlan.Rules.exactly_one_conflict
+#print axioms CalgaryPlan.Hierarchy.no_area_structure_plan_contains_22
+#print axioms CalgaryPlan.Hierarchy.no_area_structure_plan_has_a_small_subdivision
+#print axioms CalgaryPlan.Hierarchy.outline_plan_inherits
+#print axioms CalgaryPlan.Language.conditional_firm_is_expected
+#print axioms CalgaryPlan.Language.same_word_different_force
+#print axioms CalgaryPlan.Language.appendix_shall_has_no_defined_force
+#print axioms CalgaryPlan.Averaging.plan_implies_guidebook_average
+#print axioms CalgaryPlan.Averaging.a_low_neighbourhood_needs_a_high_one

@@ -15,7 +15,7 @@ Chosen by the formalizer (Claude), not by the document or by John:
 - the 60% shared-words threshold for "near-identical" policies;
 - the list of conditional phrases ("where feasible", "if applicable", ...).
 
-The material outside the neutral pass is the Appendix A comparison, the Municipal Government Act comparison and the section 2.2 decomposition, each in its own file.
+The material outside the neutral pass is the Appendix A comparison, the Municipal Government Act comparison, the section 2.2 decomposition and the numeric-rules work, each in its own file.
 
 ## Status
 
@@ -112,12 +112,36 @@ not counts, and they hold for the readings stated in the file.
 | `light_density_follows_from_asp_density` | 2.2.4 a is implied by 5.1.1 b (if 5.1.1 b applies to each residential area) |
 | `plan_density_meets_guidebook`, `guidebook_density_is_not_enough`, `plan_station_target_meets_guidebook` | plan and guidebook density and station rules do not conflict; the plan's are strictly stronger |
 
+Every numeric rule as logic (`CalgaryPlan/Rules.lean`, `Hierarchy.lean`,
+`Language.lean`, `Averaging.lean`; lean-docs issues 1 to 6). Not part of the
+neutral pass. Hand-written. Fourteen plan rules that bound a quantity at a
+place, two reserve limits from the Act and two guidebook rules are each
+written as where it applies plus one bound.
+
+| Theorem | Result |
+| --- | --- |
+| `plan_rules_can_always_be_met` | in every situation one proposal meets all 14 plan rules, so no group of them conflicts |
+| `reserve_conflict_on_small_parcels` | plan 5.1.4 a (10% reserve, every subdivision) and Act s. 663(c) (none at 0.8 ha or less) cannot both be met |
+| `no_reserve_conflict_under_the_other_reading` | no conflict if 5.1.4 a imports the Act's exemption |
+| `a_model_exists_for_every_area_type` | a proposal meeting all 18 rules exists for each area type and stage |
+| `impliesB_sound`, `conflictB_sound` | the program that compares two bounds is correct for every bound and place |
+| `all_findings`, `exactly_one_conflict` | of 9 same-quantity pairs that can apply together: 1 conflict, 6 where one rule is stricter, 2 identical |
+| `no_area_structure_plan_contains_22`, `no_area_structure_plan_has_a_small_subdivision`, `outline_plan_inherits` | an area structure plan is a type carrying its proof of conformity; outline plans inherit it |
+| `conditional_firm_is_expected`, `same_word_different_force`, `appendix_shall_has_no_defined_force` | one type class for policy language, instances for three documents |
+| `plan_implies_guidebook_average`, `a_low_neighbourhood_needs_a_high_one`, `averaging_allowance_is_dead_under_the_plan` | the guidebook's density averaging, exact in whole numbers |
+
+Caveats: whether two rules can apply to the same place is tested on 36
+enumerated situations, not proved. Mathlib was not installed (its prebuilt
+files are on hosts the sandbox cannot reach) and was not needed. Nine
+policies that contain a number are not decomposed; `Rules.lean` lists them
+and why.
+
 ## Limits
 
 - 318 of 406 policies say "should". Loosely worded text rarely contradicts
   itself formally, so the absence of a contradiction here is weak evidence.
-- No general contradiction search was run. Policies were compared only where
-  their wording is near-identical or they state the same number.
+- Only the numeric rules were tested for contradiction (see above). The other
+  policies were compared only where their wording is near-identical.
 - Quotes are the opening words of each policy, not the full text.
 - Maps were not checked. Appendix A is the City's current copy, which may not be the version finally attached to the plan.
 - Observed but not in Lean: the 50% redeveloping-area housing target appears
