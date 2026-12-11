@@ -91,14 +91,14 @@ paragraph, a restatement in plain words and any problem found in it. Running
 it fails if any paragraph has no entry.
 
 37 of the 198 paragraphs have a problem, 41 problems in all
-(`problems_found`): 4 terms used but never defined (`undefined_terms`:
-No-Tick Zone, first privilege, 4-foot circle, brush pad), 12 wordings that
-read two ways (`ambiguous_wordings`), 13 things left out (`gaps`), and 12
+(`problems_found`): 3 terms used but never defined (`undefined_terms`:
+No-Tick Zone, first privilege, 4-foot circle), 12 wordings that
+read two ways (`ambiguous_wordings`), 13 things left out (`gaps`), and 13
 places that do not agree (`inconsistencies`). Each is listed on both pages.
 
 The reading was done by hand by Claude. Lean checks only that every paragraph
 has an entry (`every_paragraph_was_read`) and the counts. A different reader
-could find more, fewer, or disagree. The four undefined terms were found by
+could find more, fewer, or disagree. The three undefined terms were found by
 reading, then confirmed absent from the glossary by script; no script scanned
 the rules for other undefined terms.
 

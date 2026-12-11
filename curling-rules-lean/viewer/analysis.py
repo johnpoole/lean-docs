@@ -79,7 +79,7 @@ ANALYSIS = {
   [(I, "As written this lets the throwing team sweep any stone in play in front of the tee line, including an opponent's stone they have set moving. R8 (e) forbids sweeping an opponent's stone there.")]),
 'R8 (e)': ("You may never sweep an opponent's stone, except behind the far tee line, and not until it has reached that line.", []),
 'R8 (f)': ("Behind the far tee line only one player per team may sweep at a time: anyone from the throwing team, but only the skip or vice-skip of the other team.", []),
-'R8 (g)': ("Behind the tee line a team gets first go at sweeping its own stone, but must not block the opponent from sweeping. For a breach of (b) to (g) the other team chooses: let it stand, or put the stones where they would have stopped.",
+'R8 (g)': ("Behind the tee line a team has 'first privilege' of sweeping its own stone, which I read as first go, not sole right, but must not block the opponent from sweeping. For a breach of (b) to (g) the other team chooses: let it stand, or put the stones where they would have stopped.",
   [(U, "first privilege")]),
 'R9 (a)': ("Between the near tee line and the far hog line: if a team touches its own moving stone, the stone is taken off (a second touch of the handle before the hog line is allowed). If an opponent or outside force touches it, a thrown stone is thrown again and any other stone is placed where its owners think it would have stopped.", []),
 'R9 (b)': ("Inside the far hog line: if a team touches its own moving stone, everything is left to stop and the other team picks one of three remedies. If an opponent touches it, the non-offending team places the stones. If an outside force does, the teams agree; failing that the stone is rethrown, and failing that the end is replayed.", []),
@@ -216,8 +216,8 @@ ANALYSIS = {
 'C7 (c)': ("Only a player on the ice may call a time-out, and only while their own clock runs. It lasts 60 seconds plus a set travel time, and one team official may join.", []),
 'C7 (d)': ("A technical time-out, with clocks stopped, may be called for a ruling, an injury or other special circumstances.", []),
 'C8 (a)': ("In the round robin the first-listed team plays the dark handles and the second the light.", []),
-'C8 (b)': ("After practice each team throws two draws to the button, by different players, one clockwise and one counter-clockwise. The lower total chooses to throw first or second. A stone thrown early, late or with the wrong turn is recorded at the maximum.",
-  [(U, "brush pad")]),
+'C8 (b)': ("After practice each team throws two draws to the button, by different players, one clockwise and one counter-clockwise. The lower total chooses to throw first or second. Any of a team's five players may throw, sweep or hold the brush, with at most four on the ice; sweeping is allowed except in wheelchair play. The brush pads used in the game must be used here, and an alternate uses the brush pad of the player they replace. A stone thrown early, late or with the wrong turn is recorded at the maximum.",
+  [(I, "This rule says 'brush pad'. The glossary defines 'Brush Head' and C3 uses that term. 'Brush pad' is never defined, and it is not said whether it means the same thing.")]),
 'C8 (c)': ("Draws are measured from the tee to the near edge of the stone and reported to its centre by adding 142 mm. A stone outside the house is recorded as 1.996 m.",
   [(G, "A stone outside the house is recorded as 1.854 m plus the radius. The house edge is at 1.829 m; where the extra 25 mm comes from is not said.")]),
 'C8 (d)': ("Each player must throw a minimum number of these draws over the round robin, with a minimum of each turn, set by a table. Missing the minimum means maximum distances are recorded.", []),
@@ -270,6 +270,7 @@ if __name__ == '__main__':
     for ref, (plain, issues) in ANALYSIS.items():
         for kind, note in issues:
             if kind == U:
+                assert note.lower() in plain.lower(), (ref, note, 'term missing from the restatement')
                 assert note.lower() in body.lower(), note
                 print(f"undefined term '{note}': in rules {len(re.findall(re.escape(note), body, re.I))} times, in glossary {len(re.findall(re.escape(note), gloss, re.I))} times, glossary headword: {note.lower() in heads}")
     c = collections.Counter(k for _, (_, iss) in ANALYSIS.items() for k, _ in iss)

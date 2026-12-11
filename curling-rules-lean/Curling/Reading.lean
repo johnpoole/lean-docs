@@ -99,7 +99,7 @@ def problems : List Problem := [
   -- C6 (j)
   { entry := 152, kind := 4, note := "The pre-placed stones of mixed doubles are called 'positioned stones' in R17 and the glossary and 'stationary stones' here." },
   -- C8 (b)
-  { entry := 165, kind := 1, note := "brush pad" },
+  { entry := 165, kind := 4, note := "This rule says 'brush pad'. The glossary defines 'Brush Head' and C3 uses that term. 'Brush pad' is never defined, and it is not said whether it means the same thing." },
   -- C8 (c)
   { entry := 166, kind := 3, note := "A stone outside the house is recorded as 1.854 m plus the radius. The house edge is at 1.829 m; where the extra 25 mm comes from is not said." },
   -- C8 (f)
@@ -129,18 +129,17 @@ theorem problems_found : problems.length = 41 ∧ paragraphsWithAProblem.length 
 
 def ofKind (k : Nat) : Nat := (problems.filter (fun p => p.kind == k)).length
 
-theorem undefined_terms : ofKind 1 = 4 := by decide +kernel
+theorem undefined_terms : ofKind 1 = 3 := by decide +kernel
 theorem ambiguous_wordings : ofKind 2 = 12 := by decide +kernel
 theorem gaps : ofKind 3 = 13 := by decide +kernel
-theorem inconsistencies : ofKind 4 = 12 := by decide +kernel
+theorem inconsistencies : ofKind 4 = 13 := by decide +kernel
 
 /-- Each undefined term, how often the rules use it, and how often the
 glossary mentions it. Counted by script. -/
 def undefinedTerms : List (String × Nat × Nat) := [
   ("No-Tick Zone", 1, 0),
   ("first privilege", 1, 0),
-  ("4-foot circle", 2, 0),
-  ("brush pad", 2, 0)
+  ("4-foot circle", 2, 0)
 ]
 
 /-- None of them appears anywhere in the glossary. -/
