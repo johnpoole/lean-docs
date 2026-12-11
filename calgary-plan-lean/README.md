@@ -15,7 +15,7 @@ Chosen by the formalizer (Claude), not by the document or by John:
 - the 60% shared-words threshold for "near-identical" policies;
 - the list of conditional phrases ("where feasible", "if applicable", ...).
 
-There is no targeted or assumption-based material in this project.
+The only material outside the neutral pass is the Appendix A comparison, kept in its own file.
 
 ## Status
 
@@ -74,6 +74,19 @@ Checks (`CalgaryPlan/Checks.lean`):
 | `near_identical_pairs`, `one_pair_differs_in_strength` | 24 near-identical pairs; one differs in strength (5.1.4 e "must not", 5.1.4 h "should not") |
 | `unlettered_must_count`, `intro_must_without_must_policy` | 11 "must" sentences outside lettered policies; two introduce sections with no "must" policy (2.1.2, 4.1) |
 
+Appendix A (`CalgaryPlan/AppendixA.lean`). Not part of the neutral pass: the
+New Community Planning Guidebook was supplied separately (MDP Volume 2,
+Part 1, consolidated July 2025) and compared on points chosen after reading
+both. It was read in full but not catalogued policy by policy.
+
+| Theorem | Result |
+| --- | --- |
+| `density_minimums_differ` | guidebook: should achieve 20 units/ha (15 with averaging); plan: must be 25 |
+| `station_radius_agrees`, `station_intensity_differs` | both use 600 m around a station; guidebook shall achieve 100 people and jobs/ha, plan should achieve more than 150 |
+| `three_matched_policies_differ_in_strength` | of 10 policies matched by hand, 3 differ in strength (5.1.1 c, 4.4 e, 5.1.3 h) |
+| `shall_is_not_defined_by_the_plan` | the guidebook uses "shall" 71 times; the plan never uses or defines it |
+| `guidebook_points_to_the_old_plans`, `guidebook_terms_absent_from_plan` | the guidebook cites the MDP 23 times and the Calgary Plan never; Activity Centre, Main Street and Balanced Growth Boundary do not appear in the plan |
+
 ## Limits
 
 - 318 of 406 policies say "should". Loosely worded text rarely contradicts
@@ -81,7 +94,7 @@ Checks (`CalgaryPlan/Checks.lean`):
 - No general contradiction search was run. Policies were compared only where
   their wording is near-identical or they state the same number.
 - Quotes are the opening words of each policy, not the full text.
-- Maps were not checked. Appendix A was not available.
+- Maps were not checked. Appendix A is the City's current copy, which may not be the version finally attached to the plan.
 - Observed but not in Lean: the 50% redeveloping-area housing target appears
   in an introduction (page 10) and in the indicator table (page 80) but in no
   lettered policy; the rental market indicator's target on page 80 reads

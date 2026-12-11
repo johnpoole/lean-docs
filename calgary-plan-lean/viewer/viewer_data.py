@@ -3,6 +3,8 @@ import os, sys, io, contextlib
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 with contextlib.redirect_stdout(io.StringIO()):
     import cp_lean as G
+    import appendix
+A = appendix.ST
 ENT, ST = G.ENT, G.ST
 secs = []
 for e in ENT:
@@ -48,10 +50,13 @@ def data(BUILT):
             deps="Left: what the result rests on. Right: results. A dashed box is something other than the policy text read by script.",
             axiomsPending="Lean axioms: pending build"),
  parts=[dict(id=1, title="Part 1: the catalogue", note="Every lettered policy in order, sorted by the first of the three words the plan defines on page 5: must, should, may."),
-        dict(id=2, title="Part 2: mechanical checks", note="Generic checks run across the whole document. Which kinds of check to run was the formalizer's choice.")],
+        dict(id=2, title="Part 2: mechanical checks", note="Generic checks run across the whole document. Which kinds of check to run was the formalizer's choice."),
+        dict(id=3, title="Part 3: compared with Appendix A", note="Not part of the neutral pass. The New Community Planning Guidebook was supplied as a separate file (MDP Volume 2, Part 1, consolidated July 2025) and compared with the plan on points picked after reading both. The version finally attached to the plan may differ.")],
  inputs=[dict(id="doc", kind="document", short="the document", label="The plan's text, read by script"),
          dict(id="H1", kind="hand", short="H1", label="H1: numbers typed by hand",
               text="The figures compared in these results (densities, distances, storeys, indicator targets) were typed by hand from the pages cited in CalgaryPlan/Checks.lean. Lean checks that the typed figures agree. It cannot check the typing."),
+         dict(id="APP", kind="hand", short="Appendix A", label="Appendix A, supplied separately",
+              text="The New Community Planning Guidebook is not in the Calgary Plan PDF. The copy compared here is the City's current office consolidation. Which policies in the two documents cover the same subject was matched by hand, and the list is not exhaustive."),
          dict(id="H2", kind="hand", short="H2", label="H2: sections assigned by hand",
               text="A script found every sentence that says must outside a lettered policy. Which section's introduction each sentence belongs to was assigned by hand from the page it is on.")],
  results=[
@@ -63,7 +68,7 @@ def data(BUILT):
   dict(id="r6", part=1, name="count_must_and_should", short=f"{ST['both']} use must and should together", text=f"{ST['both']} policies use both must and should: 3.1.3 j, 4.6 e, 5.1.1 d and 5.1.4 a. Each has one part that applies without exception and one that does not.", uses=["doc"]),
   dict(id="r7", part=1, name="count_must_with_condition", short=f"{ST['mustQual']} must policies carry a condition", text=f"{ST['mustQual']} policies that lead with must also contain a conditional phrase: 4.6 e (where available), 5.1.1 e (where applicable, if feasible), 5.1.2 a (if applicable) and 5.1.4 d (if warranted). Page 5 says must applies without exception. Another {ST['shouldQual']} should policies carry such a phrase.", uses=["doc"]),
   dict(id="r8", part=1, name="sections_not_starting_at_a", short="2.2.5 starts at g, not a", text="Every section letters its policies from a, except 2.2.5 Industrial, which runs g to t. It picks up where 2.2.4 stops at f, so there is no 2.2.5 a to f. No letters are skipped inside any section.", uses=["doc"]),
-  dict(id="r9", part=2, name="dangling_count", short="Appendix A is cited but is not in the file", text=f"Of {ST['xrefs']} cross-references to maps, figures, chapters, policies and appendices, two do not resolve inside this file. Both are on page 5 and cite Appendix A, The New Community Planning Guidebook. The 96-page draft ends with the glossary.", uses=["doc"]),
+  dict(id="r9", part=2, name="dangling_count", short="Appendix A is cited but is not in the file", text=f"Of {ST['xrefs']} cross-references to maps, figures, chapters, policies and appendices, two do not resolve inside this file. Both are on page 5 and cite Appendix A, The New Community Planning Guidebook. The 96-page draft ends with the glossary. The guidebook was supplied separately; see Part 3.", uses=["doc"]),
   dict(id="r10", part=2, name="skeletal_roads_cites_two_maps", short="One glossary entry cites Map 5 6", text="The glossary entry for skeletal roads (page 89) reads as shown on Map 5 6. Map 6 is the road and street network. Map 5 is the primary transit network.", uses=["doc"]),
   dict(id="r11", part=2, name="two_areas_have_two_names", short="Two land use areas go by two names", text=f"Neighbourhood – Light Activity ({ST['names']['light']} uses) is called Neighbourhood – Low Activity {ST['names']['low']} times, on page 14 and in the glossary. Industrial – Mixed ({ST['names']['mixed']} uses) is called Industrial – Mixed Use once, on page 14.", uses=["doc"]),
   dict(id="r12", part=2, name="one_pair_differs_in_strength", short="One near-identical pair differs in strength", text=f"{ST['pairs']} pairs of policies share at least 60% of their words. In one pair the strength differs: under the municipal and school reserve heading, 5.1.4 e says lands with deep utility alignments must not be designated as reserve, and under the environmental and conservation reserve heading, 5.1.4 h says they should not be designated as environmental or conservation reserve.", uses=["doc"]),
@@ -72,6 +77,11 @@ def data(BUILT):
   dict(id="r15", part=2, name="scales_overlap_as_worded", short="Building scales overlap as worded", text="The five building scales cover every height and match between Figure 3 and the glossary. As worded, the first four are each less than or equal to a figure, so a three-storey building meets Limited, Low, Mid and High alike.", uses=["doc", "H1"]),
   dict(id="r16", part=2, name="minimum_density_agrees", short="Density and transit distances agree", text="The 25 units per hectare minimum is the same in 2.2.4 a and 5.1.1 b. The 600 metres to a transit station is the same on pages 18, 20 and 80.", uses=["doc", "H1"]),
   dict(id="r17", part=2, name="indicators_move_one_way", short="Indicator targets move one way", text="Each of the seven indicators with a baseline and two targets moves in one direction from 2025 to 2030 to its later target.", uses=["doc", "H1"]),
+  dict(id="a1", part=3, name="density_minimums_differ", short="Density: 20 in the guidebook, 25 in the plan", text="The guidebook says a neighbourhood should achieve at least 20 units per gross developable residential hectare, or as low as 15 with averaging. The plan says the minimum must be 25 (2.2.4 a, 5.1.1 b). Page 5 says the plan prevails.", uses=["doc", "APP", "H1"]),
+  dict(id="a2", part=3, name="station_intensity_differs", short="Near stations: 100 in the guidebook, 150 in the plan", text="Both use 600 metres around a transit station. The guidebook says that area shall reach at least 100 people and jobs per hectare. The plan says High Activity areas should reach more than 150.", uses=["doc", "APP", "H1"]),
+  dict(id="a3", part=3, name="three_matched_policies_differ_in_strength", short="3 of 10 matched policies differ in strength", text="Of ten policies matched by subject, three differ in strength. Master drainage plan: should in the guidebook, must in the plan (5.1.1 c). Municipal water and sanitary servicing: shall in the guidebook, should in the plan (4.4 e). Staged master drainage plan: shall be submitted in the guidebook, may be required in the plan (5.1.3 h).", uses=["doc", "APP"]),
+  dict(id="a4", part=3, name="shall_is_not_defined_by_the_plan", short="The guidebook says shall; the plan does not define it", text=f"The guidebook uses shall {A['words']['shall']} times and must {A['words']['must']} times. The plan never uses shall and defines only must, should and may.", uses=["doc", "APP"]),
+  dict(id="a5", part=3, name="guidebook_points_to_the_old_plans", short="The guidebook still points to the old plans", text=f"The guidebook mentions the Municipal Development Plan {A['refs']['mdp']} times and never mentions the Calgary Plan. Its building blocks (Activity Centre, Main Street, Balanced Growth Boundary) do not appear in the plan.", uses=["doc", "APP"]),
  ],
  footnotes=[
   "Where the data comes from: viewer/extract.py reads the policies from the PDF by word position, viewer/verify.py codes their wording and checks that every quote appears in the PDF text, and viewer/cp_lean.py generates the Lean files. Quotes are the opening words of each policy.",
@@ -85,7 +95,7 @@ def data(BUILT):
   short=[
    f"Most of the plan is guidance, not requirement. {ST['should']} of {N} rules say “should”, which the plan itself says can be set aside where a rule is clearly not reasonable, practical or feasible. {ST['must']} say “must”.",
    "The check did not turn up two rules that flatly contradict each other. It compared rules whose wording is nearly the same, and numbers that appear in more than one place.",
-   "The check did find loose ends: a guidebook the plan relies on is missing from the file, two kinds of area are each called by two names, and a handful of rules are worded so that it is unclear how firm they are.",
+   "The check did find loose ends: a guidebook the plan relies on does not match it, two kinds of area are each called by two names, and a handful of rules are worded so that it is unclear how firm they are.",
    "This is a check of wording and numbers. It says nothing about whether the plan is a good one."],
   kindsTitle="How firm are the rules?",
   kindsNote="The plan defines three words on page 5. Every rule was sorted by which one it uses first.",
@@ -95,9 +105,9 @@ def data(BUILT):
          dict(form="other", label="use none of the three", explain="The plan does not say how firm these are.")],
   issuesNote="None of these is a contradiction between two rules. They are places where the draft is inconsistent or unclear.",
   findings=[
-   dict(title="A guidebook the plan relies on is not in the file",
-        text="Page 5 says the policies in “Appendix A – The New Community Planning Guidebook” guide planning in new communities. The 96-page draft ends at the glossary. There is no Appendix A in it, so those policies could not be read or checked.",
-        where="Page 5"),
+   dict(title="The plan and its guidebook for new communities do not match",
+        text="Page 5 says an attached guidebook, The New Community Planning Guidebook, sets the detailed rules for new communities, and that the plan wins where the two disagree. The guidebook is not in the draft, so the City’s current copy was compared. It asks for at least 20 homes per hectare where the plan requires 25. Near transit stations it asks for 100 people and jobs per hectare where the plan asks for more than 150. Three matching rules differ in firmness. The guidebook also still refers throughout to the older plan this one would replace.",
+        where="Page 5; rules 2.2.4 a, 5.1.1 b, 5.1.1 c, 4.4 e and 5.1.3 h"),
    dict(title="Two kinds of area each go by two names",
         text=f"The lowest-intensity neighbourhood type is “Neighbourhood – Light Activity” in its own section, its rules and its diagrams, and “Neighbourhood – Low Activity” on page 14 and in the glossary. One industrial type is “Industrial – Mixed” everywhere except page 14, where it is “Industrial – Mixed Use”.",
         where="Pages 14, 22 and 87"),
@@ -123,7 +133,7 @@ def data(BUILT):
    dict(ok=True, title="Numbers repeated in different places match",
         text="The minimum of 25 homes per hectare in new communities is the same in both places it appears. So is the 600 metres to a transit station, the 400 metres to a park, and the building heights in the diagram and the glossary."),
    dict(ok=True, title="References to maps, figures and other rules lead somewhere",
-        text=f"Of {ST['xrefs']} places where the plan points to a map, a figure, a chapter or another rule, all but the two mentions of Appendix A point to something that exists."),
+        text=f"Of {ST['xrefs']} places where the plan points to a map, a figure, a chapter or another rule, all but the two mentions of Appendix A point to something inside the document."),
    dict(ok=True, title="Targets move in one direction",
         text="Every target in the plan’s scorecard moves steadily from today to 2030 to 2050. None goes up and then down."),
    dict(ok=True, title="Nothing was skipped",
@@ -133,7 +143,7 @@ def data(BUILT):
    "Most rules say “should”, which leaves room for exceptions. Loosely worded rules rarely contradict each other on paper, so finding no contradiction is weak evidence that the plan is coherent.",
    "The checking program (Lean) confirms the counting and comparing were done correctly. It cannot confirm that each rule was read off the page correctly. Rules were extracted by script, and the numbers compared were typed by hand.",
    "Which kinds of check to run was chosen by the AI that did this work, not by the City and not by the person who asked for it.",
-   "Maps were not checked. Appendix A was not available."],
+   "Maps were not checked. The guidebook compared is the City’s current copy, which may not be the version finally attached to the plan, and it was compared on selected points, not rule by rule."],
   lookupTitle="Look up a rule",
   lookupNote="Type a word or a rule number to see the opening words of matching rules and how firm each one is.",
   lookupPlaceholder="For example: parking, heritage, 4.1"))

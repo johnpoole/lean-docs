@@ -1,11 +1,14 @@
 import CalgaryPlan.Catalogue
 import CalgaryPlan.Checks
+import CalgaryPlan.AppendixA
 
 /-!
 # The Calgary Plan (City of Calgary, Draft, May 2026)
 
 A Lean 4 formalization: every lettered policy in order (`Catalogue`) and
-mechanical consistency checks (`Checks`).
+mechanical consistency checks (`Checks`), plus a comparison with the
+separately supplied Appendix A (`AppendixA`), which is not part of the neutral
+pass.
 
 Lean checks only the logic of this formalization. It does not check that the
 formalization faithfully captures the document. See README.md.
@@ -29,3 +32,9 @@ formalization faithfully captures the document. See README.md.
 #print axioms CalgaryPlan.indicators_move_one_way
 #print axioms CalgaryPlan.one_pair_differs_in_strength
 #print axioms CalgaryPlan.intro_must_without_must_policy
+#print axioms CalgaryPlan.AppendixA.shall_is_not_defined_by_the_plan
+#print axioms CalgaryPlan.AppendixA.guidebook_terms_absent_from_plan
+#print axioms CalgaryPlan.AppendixA.guidebook_points_to_the_old_plans
+#print axioms CalgaryPlan.AppendixA.density_minimums_differ
+#print axioms CalgaryPlan.AppendixA.station_intensity_differs
+#print axioms CalgaryPlan.AppendixA.three_matched_policies_differ_in_strength
