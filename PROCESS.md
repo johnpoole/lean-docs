@@ -27,6 +27,16 @@ The steps used for every document in this repository, in order.
    list is reviewed. Anything that goes beyond a
    neutral pass (targeted questions, outside assumptions) goes in separate
    files and is labelled as such in the README.
+   **Check the premises.** Lean lists exactly what each result depends on.
+   For every premise a result uses, record its kind, who or what checked it,
+   the source, and a verdict, and show that on the page beside the result:
+   - a rule from the document: compare the formal version against the full
+     paragraph, by a second reader who has not seen the first encoding;
+   - a fact the document states: check it by arithmetic or against a cited
+     outside source;
+   - an outside assumption: give its source, or label it unsupported.
+   This check is judgement, not proof. Lean guarantees the list is complete,
+   not that each item on it is right.
 4. **Build.** Run `lake build` and keep the log:
    - locally in the laptop sandbox with `tools/local_build.sh <project>`, or
    - on any machine with Lean installed: `lake build > build.log 2>&1`.
