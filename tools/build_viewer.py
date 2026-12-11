@@ -14,9 +14,9 @@ Each project supplies <project>/viewer/viewer_data.py with:
     SEARCH  - a short description of the page
     data(built) -> dict   - everything the template shows
 
-If the data has a "plain" key, the page gets a second view written for
-readers who do not know Lean, with a switch between the two, and the script
-also writes viewer/plain.html, which opens on that view.
+If the data has a "plain" key, the script also writes viewer/plain.html from
+tools/template_plain.html: a separate page for readers who do not know Lean.
+viewer/index.html is unaffected by it.
 """
 import importlib.util, io, contextlib, json, os, re, sys
 
@@ -58,14 +58,15 @@ def main():
         data['meta']['pills'].insert(0, 'Lean ' + rec['lean'])
     for r in data['results']:
         r['axioms'] = rec['axioms'].get(r['name']) if built else None
-    html = open(os.path.join(ROOT, 'tools', 'template.html'), encoding='utf-8').read()
-    html = html.replace('__TITLE__', mod.TITLE).replace('__SEARCH__', mod.SEARCH)
-    def page(d):
-        return html.replace('__DATA__', json.dumps(d, ensure_ascii=False).replace('</', '<\\/'))
-    open(os.path.join(vdir, 'index.html'), 'w', encoding='utf-8').write(page(data))
-    if data.get('plain'):      # the same page, opening on the plain-language view
-        data['meta']['defaultView'] = 'plain'
-        open(os.path.join(vdir, 'plain.html'), 'w', encoding='utf-8').write(page(data))
+    def page(template, d, title):
+        t = open(os.path.join(ROOT, 'tools', template), encoding='utf-8').read()
+        t = t.replace('__TITLE__', title).replace('__SEARCH__', mod.SEARCH)
+        return t.replace('__DATA__', json.dumps(d, ensure_ascii=False).replace('</', '<\\/'))
+    plain = data.pop('plain', None)
+    open(os.path.join(vdir, 'index.html'), 'w', encoding='utf-8').write(page('template.html', data, mod.TITLE))
+    if plain:      # a separate page for readers who do not know Lean
+        d = dict(meta=data['meta'], forms=data['forms'], entries=data['entries'], plain=plain)
+        open(os.path.join(vdir, 'plain.html'), 'w', encoding='utf-8').write(page('template_plain.html', d, plain['title']))
     missing = [r['name'] for r in data['results'] if built and r['axioms'] is None]
     print(f"wrote {os.path.relpath(os.path.join(vdir, 'index.html'), ROOT)}: {len(data['entries'])} entries, built = {built}")
     if missing:

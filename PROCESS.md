@@ -34,13 +34,14 @@ The steps used for every document in this repository, in order.
 `filters`, `flagLabels`, `entries`, `parts`, `inputs`, `results`, `notes`,
 `footnotes` and `plain`. See any existing project for a worked example.
 
-## The two views
+## The two pages
 
-Every page has two views with a switch between them:
+Every project gets two separate pages, each published as its own artifact:
 
-- **Full detail**: the catalogue strip, the list of theorems and what each
-  rests on. Written for someone who wants to check the work.
-- **Plain summary**: the same results for a reader who does not know Lean.
+- **`viewer/index.html`** from `tools/template.html`: the catalogue strip, the
+  list of theorems and what each rests on. Written for someone who wants to
+  check the work. The plain page does not change it.
+- **`viewer/plain.html`** from `tools/template_plain.html`: the same results for a reader who does not know Lean.
   It comes from the `plain` key: `title`, `lead`, `statusOk`, `statusWait`,
   `short` (a few bullets), `kindsTitle`, `kindsNote`, `kinds` (one per form:
   `form`, `label`, `explain`), `findings` (each `title`, `text`, optional
@@ -48,10 +49,9 @@ Every page has two views with a switch between them:
   `issuesTitle` and `issuesNote`, `limits`, and the three `lookup` strings.
 
 Rules for the plain text: everyday words, no "theorem", "axiom" or
-"formalization"; every finding traceable to a result in the full view; say
+"formalization"; every finding traceable to a result on the detailed page; say
 what the check cannot tell the reader; no judgement on whether the document
-is good. `build_viewer.py` also writes `viewer/plain.html`, the same page
-opening on the plain view.
+is good. The two pages do not link to or switch between each other.
 
 Every result listed in `results` needs a matching `#print axioms` line in the
 project's root Lean file, or the page shows its axioms as pending.

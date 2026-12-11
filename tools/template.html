@@ -28,63 +28,6 @@ button{font:inherit;color:inherit} :focus-visible{outline:2px solid var(--accent
 <main>
 
 <style>
-.switch{display:flex;gap:0;align-self:flex-start;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel)}
-.switch button{border:0;background:none;padding:8px 16px;cursor:pointer;font-size:.95rem;min-height:40px}
-.switch button[aria-pressed="true"]{background:var(--accent);color:#fff}
-.view{display:flex;flex-direction:column;gap:28px}
-.view[hidden],.switch[hidden]{display:none}
-/* Plain view: written for readers who do not know Lean. One column, large type, no jargon. */
-#viewPlain{max-width:720px}
-#viewPlain h1{font-size:1.9rem;line-height:1.2}
-#viewPlain h2{font-size:1.3rem;margin-bottom:8px}
-#viewPlain p{margin:0 0 10px;max-width:65ch}
-.lead{font-size:1.15rem}
-.pstatus{display:inline-flex;align-items:center;gap:8px;font-size:.95rem;color:var(--muted)}
-.pstatus .dot{width:10px;height:10px;border-radius:50%;background:var(--good)} .pstatus .dot.wait{background:var(--warn)}
-.short{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:1.05rem}
-.bar{display:flex;gap:2px;height:28px;margin:6px 0 14px}
-.bar div{min-width:3px;border-radius:3px}
-.kinds{display:flex;flex-direction:column;gap:12px}
-.kind{display:grid;grid-template-columns:14px 4.2ch 1fr;gap:2px 10px;align-items:baseline}
-.kind .sw{width:14px;height:14px;border-radius:3px;align-self:center}
-.kind b{font-size:1.3rem;font-variant-numeric:tabular-nums;text-align:right}
-.kind .ex{grid-column:3;color:var(--muted);font-size:.95rem}
-.finds{display:flex;flex-direction:column;gap:12px}
-.find{border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:6px;padding:12px 14px;background:var(--panel)}
-.find.ok{border-left-color:var(--good)}
-.find h3{font-size:1.05rem;margin-bottom:4px}
-.find p{margin:0 0 6px}
-.find .where{color:var(--muted);font-size:.9rem}
-.find blockquote{margin:6px 0 0;padding-left:12px;border-left:2px solid var(--line);color:var(--muted)}
-.lookup input{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink)}
-.hits{display:flex;flex-direction:column;margin-top:8px}
-.hit{padding:10px 0;border-top:1px solid var(--line)}
-.hit .where{color:var(--muted);font-size:.9rem}
-</style>
-<div class="switch" id="switch" role="group" aria-label="Choose a view" hidden>
-  <button type="button" data-view="plain">Plain summary</button>
-  <button type="button" data-view="detail">Full detail</button>
-</div>
-
-<div class="view" id="viewPlain" hidden>
-  <header class="head">
-    <h1 id="pTitle"></h1>
-    <p class="lead" id="pLead"></p>
-    <div class="pstatus" id="pStatus"></div>
-  </header>
-  <section><h2>The short version</h2><ul class="short" id="pShort"></ul></section>
-  <section class="panel"><h2 id="pKindsTitle"></h2><p id="pKindsNote"></p>
-    <div class="bar" id="pBar" role="img"></div><div class="kinds" id="pKinds"></div></section>
-  <section><h2 id="pIssuesTitle">Things that do not line up</h2><p class="muted" id="pIssuesNote"></p><div class="finds" id="pIssues"></div></section>
-  <section><h2>Things that checked out</h2><div class="finds" id="pOk"></div></section>
-  <section class="panel"><h2>What this check can and cannot tell you</h2><ul class="short" id="pLimits" style="font-size:1rem"></ul></section>
-  <section class="panel lookup"><h2 id="pLookupTitle"></h2><p class="muted" id="pLookupNote"></p>
-    <input id="pSearch" type="search" autocomplete="off"><div class="hits" id="pHits" aria-live="polite"></div></section>
-</div>
-
-<div class="view" id="viewDetail">
-
-<style>
 .head{display:flex;flex-direction:column;gap:10px}
 .head h1{font-size:1.75rem;line-height:1.2}
 .status{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -189,7 +132,6 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 .foot{font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:6px;max-width:75ch}
 </style>
 <footer class="foot" id="foot"></footer>
-</div>
 
 </main>
 <div class="tip" id="tip"></div>
@@ -361,50 +303,9 @@ function markActive() {
 D.inputs.filter(i => i.kind !== 'document').forEach(i => { const d = el('div'); d.append(el('strong', null, i.short + '. '), document.createTextNode(i.text)); $('atext').append(d); });
 D.footnotes.forEach(t => $('foot').append(el('div', null, t)));
 
-// ---------- Plain view: the same results in everyday words, from D.plain ----------
-function setView(v) {
-  $('viewPlain').hidden = v !== 'plain'; $('viewDetail').hidden = v !== 'detail';
-  [...$('switch').children].forEach(b => b.setAttribute('aria-pressed', b.dataset.view === v));
-  if (v === 'detail') { drawStrip(); drawDeps(); }
-}
-if (D.plain) {
-  const P = D.plain;
-  $('switch').hidden = false;
-  [...$('switch').children].forEach(b => b.onclick = () => setView(b.dataset.view));
-  $('pTitle').textContent = P.title; $('pLead').textContent = P.lead;
-  $('pStatus').append(el('span', 'dot' + (D.meta.buildOk ? '' : ' wait')), document.createTextNode(D.meta.buildOk ? P.statusOk : P.statusWait));
-  P.short.forEach(t => $('pShort').append(el('li', null, t)));
-  $('pKindsTitle').textContent = P.kindsTitle; $('pKindsNote').textContent = P.kindsNote;
-  const kinds = P.kinds.map(k => ({...k, n: E.filter(e => e.form === k.form).length}));
-  kinds.forEach(k => {
-    const seg = el('div'); seg.style.flex = k.n + ' 0 0'; seg.style.background = FORM[k.form].color; seg.title = `${k.n} ${k.label}`; if (k.n) $('pBar').append(seg);
-    const row = el('div', 'kind'); const sw = el('span', 'sw'); sw.style.background = FORM[k.form].color;
-    row.append(sw, el('b', null, k.n), el('span', null, k.label), el('span', 'ex', k.explain)); $('pKinds').append(row);
-  });
-  $('pBar').setAttribute('aria-label', kinds.map(k => `${k.n} ${k.label}`).join(', '));
-  const card = f => { const c = el('div', 'find' + (f.ok ? ' ok' : '')); c.append(el('h3', null, f.title), el('p', null, f.text));
-    if (f.quote) c.append(el('blockquote', null, f.quote));
-    if (f.where) c.append(el('div', 'where', f.where)); return c; };
-  if (P.issuesTitle) $('pIssuesTitle').textContent = P.issuesTitle;
-  $('pIssuesNote').textContent = P.issuesNote || '';
-  P.findings.filter(f => !f.ok).forEach(f => $('pIssues').append(card(f)));
-  P.findings.filter(f => f.ok).forEach(f => $('pOk').append(card(f)));
-  P.limits.forEach(t => $('pLimits').append(el('li', null, t)));
-  $('pLookupTitle').textContent = P.lookupTitle; $('pLookupNote').textContent = P.lookupNote; $('pSearch').placeholder = P.lookupPlaceholder;
-  const kindLabel = {}; P.kinds.forEach(k => kindLabel[k.form] = k.label);
-  const hits = () => { const q = $('pSearch').value.trim().toLowerCase(), box = $('pHits'); box.textContent = '';
-    if (q.length < 2) return;
-    const found = E.filter(e => (e.ref + ' ' + e.where + ' ' + e.quote).toLowerCase().includes(q));
-    box.append(el('div', 'where', found.length ? `${found.length} found${found.length > 25 ? ', showing the first 25' : ''}` : 'Nothing found. Try a different word.'));
-    found.slice(0, 25).forEach(e => { const h = el('div', 'hit'); h.append(el('div', null, '“' + e.quote + '”'), el('div', 'where', `${e.ref} · ${e.where} · ${kindLabel[e.form]}`)); box.append(h); }); };
-  $('pSearch').addEventListener('input', hits);
-}
-const startView = D.plain && (D.meta.defaultView === 'plain' || location.hash === '#plain') ? 'plain' : 'detail';
-if (D.plain) setView(startView);
-
 drawStrip(); showDetail();
 (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(drawDeps);
-let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (!$('viewDetail').hidden) { drawStrip(); drawDeps(); } }, 120); });
+let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { drawStrip(); drawDeps(); }, 120); });
 </script>
 </body>
 </html>
