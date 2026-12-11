@@ -1,0 +1,1388 @@
+[
+{
+"rule": "R1",
+"title": "Sheet",
+"letter": "a",
+"page": 4,
+"text": "The length of the ice sheet from the inside edges of the back boards is minimum 45.720 metres (minimum 150 feet). The width of the sheet from the inside edges of the side lines is a maximum of 4.750 m (15 ft. 7 inches). This area is delineated by lines drawn, or by dividers placed on the perimeter. If the size of an existing facility will not permit these measurements, then the length may be reduced to a minimum of 44.501 m (146 ft.), and the width to a minimum of 4.420 m (14 ft. 6 in.)."
+},
+{
+"rule": "R1",
+"title": "Sheet",
+"letter": "b",
+"page": 4,
+"text": "At each end of the sheet there are clearly visible parallel lines in the ice from side line to side line as follows: I. the tee line, 13 mm (1/2 in.) maximum width, placed so that the centre of the line is 17.375 m (57 ft.) from the middle of the sheet. II. the back line, 13 mm (1/2 in.) maximum width, placed so that the outside edge is 1.829 m (6 ft.) from the centre of the tee line. III. the hog line, 102 mm (4 in.) in width, placed so that the inside edge is 6.401 m (21 ft.) from the centre of the tee line. IV. the centre line, 13 mm (1/2 in.) maximum width, joins the midpoints of the tee lines and extends 3.658 m (12 ft.) beyond the centre of each tee line. V. the hack line, 457 mm (1 ft. 6 in.) in length and 13mm (1/2 in.) maximum width, is placed parallel to the tee line, at each end of the centre line. VI. the courtesy line, 152 mm (6 in.) in length and 13mm (1/2 in.) maximum width, is placed 1.219 m (4 ft.) outside and parallel to the hog lines, on each side of the sheet. 6"
+},
+{
+"rule": "R1",
+"title": "Sheet",
+"letter": "c",
+"page": 6,
+"text": "For wheelchair events, at each end of the sheet, 2 thin (i.e. – wool) wheelchair lines are placed parallel to and on opposite sides of the centre line, extending from the hog line to the outermost edge of the nearest circle, with the outside edge of each line being 457 mm (18 in.) from the centre line."
+},
+{
+"rule": "R1",
+"title": "Sheet",
+"letter": "d",
+"page": 6,
+"text": "A centre hole (tee) is placed at the intersection of each tee line and centre line. With the tee as centre, there are four concentric circles placed at each end of the sheet, with the outer edge of the outer circle having a radius of 1.829 m (6 ft.), the next circle a radius of 1.219 m (4 ft.), the next circle a radius of 610 mm (2 ft.), and the innermost circle having a minimum radius of 152 mm (6 in.)."
+},
+{
+"rule": "R1",
+"title": "Sheet",
+"letter": "e",
+"page": 6,
+"text": "Two hacks are placed on the hack line, on opposite sides of the centre line, with the inside edge of each hack 76 mm (3 in.) from the midpoint of the centre line. The width of each hack shall not exceed 152 mm (6 in.). The hack is attached to suitable material, and the inside edge of that material is placed on the inside edge of the hack line so that the hack does not extend more than 203 mm (8 in.) in front of the hack line. If the hack is recessed into the ice, this is not to be more than 38 mm (1.5 in.) in depth."
+},
+{
+"rule": "R2",
+"title": "Stones",
+"letter": "a",
+"page": 6,
+"text": "A curling stone is of circular shape, having a circumference no greater than 914 mm (36 in.), a height no less than 114 mm (4.5 in.), and a weight, including handle and bolt, no greater than 19.96 kg (44 lbs.) and no less than 17.24 kg (38 lbs.)."
+},
+{
+"rule": "R2",
+"title": "Stones",
+"letter": "b",
+"page": 6,
+"text": "Each team uses a set of eight stones having the same handle colour and individually identified by visible markings. If a stone is damaged and becomes unsuitable for play, a replacement stone is used. If a replacement stone is not available, a stone previously delivered in the end is redelivered."
+},
+{
+"rule": "R2",
+"title": "Stones",
+"letter": "c",
+"page": 6,
+"text": "If a stone is broken in play, the teams use the “Spirit of Curling” to decide where the stone(s) should be placed. If agreement cannot be reached, the end will be replayed."
+},
+{
+"rule": "R2",
+"title": "Stones",
+"letter": "d",
+"page": 7,
+"text": "If a stone rolls over while in motion, or comes to rest on its side or top, it is removed from play immediately."
+},
+{
+"rule": "R2",
+"title": "Stones",
+"letter": "e",
+"page": 7,
+"text": "Should a handle completely separate from a stone during delivery, the delivering player has the option of either allowing the play to stand, or of redelivering the stone after any displaced stones have been replaced to their positions prior to the incident taking place."
+},
+{
+"rule": "R2",
+"title": "Stones",
+"letter": "f",
+"page": 7,
+"text": "A stone that does not come to rest completely beyond the inside edge of the hog line at the playing end is removed from play immediately, except when it strikes another stone, in which case it remains in play."
+},
+{
+"rule": "R2",
+"title": "Stones",
+"letter": "g",
+"page": 7,
+"text": "A stone that completely crosses the outside edge of the back line at the playing end is removed from play immediately."
+},
+{
+"rule": "R2",
+"title": "Stones",
+"letter": "h",
+"page": 7,
+"text": "A stone that touches a divider or a side line is removed from play immediately and is prevented from entering adjacent sheets."
+},
+{
+"rule": "R2",
+"title": "Stones",
+"letter": "i",
+"page": 7,
+"text": "A stone may be measured only visually until the last stone of the end has come to rest, except to determine if a stone is in play, or, prior to playing the second, third, fourth or fifth stone of an end, to determine if a stone is in the Free Guard Zone or in the No-Tick Zone."
+},
+{
+"rule": "R2",
+"title": "Stones",
+"letter": "j",
+"page": 7,
+"text": "Teams are not to make alterations to, nor place any object on or over, their game stones."
+},
+{
+"rule": "R3",
+"title": "Teams",
+"letter": "a",
+"page": 7,
+"text": "A team is composed of four players. A team may also include a fifth player, acting as an alternate and team officials. Each player delivers two stones, in consecutive order in each end, while alternating with an opponent."
+},
+{
+"rule": "R3",
+"title": "Teams",
+"letter": "b",
+"page": 7,
+"text": "A team declares its delivery rotation, and the skip and vice-skip functions, prior to the start of a game and maintains that rotation and those functions throughout that game subject to rule R3 (c)I. A team that deliberately changes its delivery rotation, or functions, during a game will forfeit the game, unless it was done when bringing in an alternate player. 8"
+},
+{
+"rule": "R3",
+"title": "Teams",
+"letter": "c",
+"page": 8,
+"text": "Where a player is unable to deliver one or both of their allocated stones in an end, the team may: I. immediately bring in an alternate in the position of the departing player. The replaced player may not re-enter the game. If desired, the team may change the line-up at the start of the next end. The revised rotation and functions will then apply for the rest of that game; or II. continue play with three players for the remainder of that end and the following full end. A player who leaves the game and does not deliver all of their stones in any given end, may re-enter only at the start of an end. A maximum of 4 stones allocated to the missing player may be delivered as per rule R3 (f) or (g). At the completion of these two consecutive ends the team must continue the game with four players delivering stones, either by having the departing player return or by bringing in an alternate. Failure to do so results in forfeiture of the game. Each team is permitted only one instance per game of a player being absent (unable to deliver their allocated stones)."
+},
+{
+"rule": "R3",
+"title": "Teams",
+"letter": "d",
+"page": 8,
+"text": "A team may not play with fewer than three players, all players delivering all their allocated stones in each end."
+},
+{
+"rule": "R3",
+"title": "Teams",
+"letter": "e",
+"page": 8,
+"text": "In competitions where alternates are allowed, only one alternate can be registered and used in that competition. If there is a violation, the offending team will forfeit the game."
+},
+{
+"rule": "R3",
+"title": "Teams",
+"letter": "f",
+"page": 8,
+"text": "If a player delivers the first allocated stone of an end and is unable to deliver the second allocated stone, the following is the procedure for the remainder of that end, if the player is not replaced immediately. If the player is the: I. first player, the second player delivers the stone. II. second player, the first player delivers the stone. III. third player, the second player delivers the stone. IV. fourth player, the third player delivers the stone."
+},
+{
+"rule": "R3",
+"title": "Teams",
+"letter": "g",
+"page": 9,
+"text": "If a player whose turn it is to deliver is unable to deliver both of the allocated stones during an end, the following is the procedure for the remainder of that end, if the player is not replaced immediately. If the player is the: I. first player, the second player delivers three stones, then the third player delivers three stones, then the fourth player delivers the last two stones. II. second player, the first player delivers three stones, then the third player delivers three stones, then the fourth player delivers the last two stones. III. third player, the first player delivers the first stone of the third player, then the second player delivers the second stone of the third player, then the fourth player delivers the last two stones. IV. fourth player, the second player delivers the first stone of the fourth player, then the third player delivers the second stone of the fourth player."
+},
+{
+"rule": "R4",
+"title": "Position Of Players",
+"letter": "a",
+"page": 9,
+"text": "Non-Delivering Team: I. During the process of delivery, the players take stationary positions along the side lines between the courtesy lines. However: 1) two players may take stationary positions behind the back line at the playing end but must not interfere with the choice of place of the skip or vice-skip of the delivering team. 2) the player who is to deliver next may take a stationary position to the side of the sheet, behind the hack at the delivery end. II. The non-delivering team players must not take any position, nor cause any motion, which could obstruct, interfere with, distract or intimidate the delivering team. If such an action occurs, or an external force distracts a player during delivery, that player has the option of allowing the play to stand, or of redelivering the stone after all displaced stones have been replaced to their positions prior to the violation taking place. 10"
+},
+{
+"rule": "R4",
+"title": "Position Of Players",
+"letter": "b",
+"page": 10,
+"text": "Delivering Team: I. The skip, or the vice-skip when it is the skip's turn to deliver, or when the skip is not on the ice, is in charge of the house. II. The player in charge of the house is positioned inside the hog line, with at least one foot/wheel on the ice surface of the playing end of the team’s sheet, while the team is in the process of delivery. III. If the skip, or vice-skip, are not in the Field of Play, and it is either the skip’s or vice-skip’s turn to deliver, any on-ice player of that team can be in charge of the house for that stone. IV. Any improper position of players will result in the delivered stone being removed from play, and any displaced stones shall be replaced, by the non-offending team, to their positions prior to the violation taking place."
+},
+{
+"rule": "R5",
+"title": "Delivery",
+"letter": "a",
+"page": 10,
+"text": "Unless predetermined or decided by the Last Stone Draw (LSD), the teams opposing each other in a game shall use a coin toss to determine which team delivers the first stone in the first end. This order of play shall be maintained until one team scores, after which the team that most recently scored delivers the first stone in any subsequent end."
+},
+{
+"rule": "R5",
+"title": "Delivery",
+"letter": "b",
+"page": 10,
+"text": "Unless predetermined, the team playing the first stone of the first end has the choice of stone handle colour for that game."
+},
+{
+"rule": "R5",
+"title": "Delivery",
+"letter": "c",
+"page": 10,
+"text": "Right-handed deliveries are delivered from the hack on the left of the centre line and left-handed deliveries are delivered from the hack on the right of the centre line. A stone delivered from the wrong hack is removed from play, and any displaced stones are replaced, by the non- offending team, to their positions prior to the violation taking place."
+},
+{
+"rule": "R5",
+"title": "Delivery",
+"letter": "d",
+"page": 10,
+"text": "The curling stone must be delivered using the handle of the stone. Touching the granite at any time after the tee line at the delivery end is not allowed and considered a touched moving stone which results in the stone being removed from play."
+},
+{
+"rule": "R5",
+"title": "Delivery",
+"letter": "e",
+"page": 11,
+"text": "A stone must be clearly released from the hand before it reaches the hog line at the delivery end. If the player fails to do so, the stone is immediately removed from play by the delivering team."
+},
+{
+"rule": "R5",
+"title": "Delivery",
+"letter": "f",
+"page": 11,
+"text": "If a hog line violation stone is not immediately removed and strikes another stone, the delivered stone must be removed from play by the delivering team, and any displaced stones are replaced, by the non- offending team, to their positions prior to the violation taking place."
+},
+{
+"rule": "R5",
+"title": "Delivery",
+"letter": "g",
+"page": 11,
+"text": "A stone is in play when it reaches the tee line (hog line for wheelchair curling) at the delivery end. A stone that has not reached the relevant line may be returned to the player and redelivered. A stone is considered delivered when it reaches the hog line at the delivery end."
+},
+{
+"rule": "R5",
+"title": "Delivery",
+"letter": "h",
+"page": 11,
+"text": "All players must be ready to deliver their stones when their turns come, and not take an unreasonable amount of time to play."
+},
+{
+"rule": "R5",
+"title": "Delivery",
+"letter": "i",
+"page": 11,
+"text": "If a player delivers a stone belonging to the opposing team, that stone is allowed to come to rest, and is then replaced by a stone belonging to the delivering team."
+},
+{
+"rule": "R5",
+"title": "Delivery",
+"letter": "j",
+"page": 11,
+"text": "If a player delivers a stone out of proper rotation, the end continues as if the mistake had not occurred. The player who missed a turn delivers the last stone for that team in that end. If it cannot be determined which player delivered out of proper rotation, the player who delivered the first stone in the end for that team delivers the last stone for that team in that end."
+},
+{
+"rule": "R5",
+"title": "Delivery",
+"letter": "k",
+"page": 11,
+"text": "If a player inadvertently delivers too many stones in one end, the end continues as if the mistake had not occurred, and the number of stones allocated to the last player of the offending team shall be reduced accordingly. If the player delivering the last stones of an end is the player that inadvertently delivers too many stones, the last delivered stone will be removed from play and any displaced stones are replaced, by the non-offending team, to their positions prior to the violation taking place. 12"
+},
+{
+"rule": "R5",
+"title": "Delivery",
+"letter": "l",
+"page": 12,
+"text": "If a team delivers two stones in succession in the same end: I. the second stone is removed, and any displaced stones replaced, by the non-offending team, to their positions prior to the violation taking place. The player who delivered the stone played by mistake, redelivers it as the last stone for the team in that end. II. should the infraction not be discovered until after the delivery of a subsequent stone, the end is replayed."
+},
+{
+"rule": "R5",
+"title": "Delivery",
+"letter": "m",
+"page": 12,
+"text": "If the wrong team delivers the first stone of an end: I. if the error is discovered after only the first stone has been delivered, the end shall be replayed. II. if the error is discovered after the 2nd stone of the end has been delivered, play continues as if the error had not occurred."
+},
+{
+"rule": "R6",
+"title": "Free Guard Zone (Fgz)",
+"letter": "a",
+"page": 12,
+"text": "A stone that comes to rest between the tee line and the hog line at the playing end, excluding the house, is deemed to be within an area designated as the FGZ. Also, stones that are in play, on or before the hog line, after striking stones in the FGZ, are deemed to be in the FGZ."
+},
+{
+"rule": "R6",
+"title": "Free Guard Zone (Fgz)",
+"letter": "b",
+"page": 12,
+"text": "If, prior to the delivery of the sixth stone of an end, a delivered stone causes either directly or indirectly, an opposition stone to be moved from the FGZ to an out-of-play position, then the delivered stone is removed from play, and any displaced stones are replaced, by the non- offending team, to their positions prior to the violation taking place."
+},
+{
+"rule": "R7",
+"title": "No-Tick Shot",
+"letter": "a",
+"page": 12,
+"text": "If, prior to the delivery of the sixth stone of an end, a delivered stone causes either directly or indirectly, an opposition stone in the Free Guard Zone (FGZ) which is touching the centre line to be moved to an off-centre line position or to a position outside the FGZ, the non- offending team has the option to: I. Remove the delivered stone from play, and replace all stones that were displaced to their positions prior to the violation taking place; or II. Leave all stones where they came to rest."
+},
+{
+"rule": "R7",
+"title": "No-Tick Shot",
+"letter": "b",
+"page": 13,
+"text": "If the stone is moved from the centre line to an out-of-play position, then the FGZ rule R6(b) applies."
+},
+{
+"rule": "R7",
+"title": "No-Tick Shot",
+"letter": "c",
+"page": 13,
+"text": "This rule does not apply for Wheelchair Curling or for Mixed Doubles competitions."
+},
+{
+"rule": "R8",
+"title": "Sweeping",
+"letter": "a",
+"page": 13,
+"text": "Sweeping can be in any direction (it need not cover the entire width of a stone), the brush head must not be raised in front of a moving stone, must not deposit debris in front of a moving stone, and sweeping must finish to either side of a stone. In officiated play, the umpires will observe sweeping. If they see a violation when a team is sweeping their own stone, an official warning will be issued to the entire team. For any subsequent violation(s) during the same event by the same team, the following will be applied: I. If the violation occurs during a Last Stone Draw (LSD), the maximum distance will be recorded; II. If the violation occurs during the game, the non-offending team has the choice to either: 1) Allow the stone to remain in play, or 2) Remove the delivered stone and replace any displaced stones to their positions prior to the violation taking place"
+},
+{
+"rule": "R8",
+"title": "Sweeping",
+"letter": "b",
+"page": 13,
+"text": "A stationary stone must be set in motion before it can be swept. A stone set in motion by a delivered stone, either directly or indirectly, may be swept by any one or more of the team to which it belongs anywhere in front of the tee line at the playing end."
+},
+{
+"rule": "R8",
+"title": "Sweeping",
+"letter": "c",
+"page": 13,
+"text": "All players may clean the playing surface prior to the delivery of the next stone."
+},
+{
+"rule": "R8",
+"title": "Sweeping",
+"letter": "d",
+"page": 13,
+"text": "A stone in play may be swept by any one or more of the delivering team anywhere in front of the tee line at the playing end. 14"
+},
+{
+"rule": "R8",
+"title": "Sweeping",
+"letter": "e",
+"page": 14,
+"text": "No player may ever sweep an opponent's stone except behind the tee line at the playing end and may not start to sweep an opponent’s stone until it has reached the tee line at the playing end."
+},
+{
+"rule": "R8",
+"title": "Sweeping",
+"letter": "f",
+"page": 14,
+"text": "Behind the tee line at the playing end, only one player from each team may sweep at any one time. This may be any player of the delivering team, but only the skip or vice-skip of the non-delivering team."
+},
+{
+"rule": "R8",
+"title": "Sweeping",
+"letter": "g",
+"page": 14,
+"text": "Behind the tee line, a team has first privilege of sweeping its own stone, but it must not obstruct or prevent its opponent from sweeping. If a sweeping violation occurs, (b) to (g), the non-offending team has the option of allowing the play to stand, or of placing the stone, and all stones it would have affected, where they would have come to rest had the violation not occurred."
+},
+{
+"rule": "R9",
+"title": "Touched Moving Stones",
+"letter": "a",
+"page": 14,
+"text": "Between the tee line at the delivery end and the hog line at the playing end: I. If a moving stone is touched, or is caused to be touched, by the team to which it belongs, or by their equipment, the touched stone is removed from play immediately by that team. A double touch of the stone handle by the person delivering the stone, prior to the hog line at the delivering end, is not considered a violation. II. If a moving stone is touched, or is caused to be touched, by an opposition team, or by their equipment, or is affected by an external force: 1) If the stone was the delivered stone, it is redelivered. 2) If the stone was not the delivered stone, it is placed where the team to which it belongs reasonably considers it would have come to rest had it not been touched."
+},
+{
+"rule": "R9",
+"title": "Touched Moving Stones",
+"letter": "b",
+"page": 14,
+"text": "Inside the hog line at the playing end: I. If a moving stone is touched, or is caused to be touched, by the team to which it belongs, or by their equipment, all stones are allowed to come to rest, after which the non-offending team has the option to: 1) remove the touched stone, and replace all stones that were displaced after the infraction to their positions prior to the violation taking place; or 2) leave all stones where they came to rest; or 3) place all stones where they reasonably consider the stones would have come to rest had the moving stone not been touched. II. If a moving stone is touched, or is caused to be touched, by an opposition team, or by their equipment, all stones are allowed to come to rest, after which the non-offending team places the stones where it reasonably considers the stones would have come to rest, had the moving stone not been touched. III. If a moving stone is touched, or is caused to be touched, by an external force, all stones are allowed to come to rest, and then placed where they would have come to rest if the incident had not occurred. If the teams cannot agree, the stone is redelivered after all displaced stones have been replaced to their positions prior to the violation taking place. If agreement on those positions cannot be reached, the end is replayed."
+},
+{
+"rule": "R9",
+"title": "Touched Moving Stones",
+"letter": "c",
+"page": 15,
+"text": "Last Stone Draw (LSD) stones: I. If a member of the delivering team touches a moving stone, or causes it to be touched, the stone will be removed and recorded as 1.996 m (6 ft. 6.5 in.). II. If a member of the non-delivering team touches a moving stone, or causes it to be touched, the stone will be redelivered. III. If an external force touches a moving stone, or causes it to be touched, the stone will be redelivered."
+},
+{
+"rule": "R9",
+"title": "Touched Moving Stones",
+"letter": "d",
+"page": 15,
+"text": "If a moving stone is touched by a stone deflecting off the sheet dividers, the non-delivering team shall place the stone where it reasonably considers the stone would have come to rest had the moving stone not been touched. 16"
+},
+{
+"rule": "R10",
+"title": "Displaced Stationary Stones",
+"letter": "a",
+"page": 16,
+"text": "If a stationary stone which would have had no effect on the outcome of a moving stone is displaced, or caused to be displaced, by a player or their equipment, it is replaced, by the non-offending team, to their positions prior to the violation taking place."
+},
+{
+"rule": "R10",
+"title": "Displaced Stationary Stones",
+"letter": "b",
+"page": 16,
+"text": "If a stationary stone which would have had no effect on the outcome of a moving stone is displaced, or caused to be displaced, by an external force, it is replaced, with agreement of the teams, to its position prior to the violation taking place."
+},
+{
+"rule": "R10",
+"title": "Displaced Stationary Stones",
+"letter": "c",
+"page": 16,
+"text": "If a stone which would have altered the course of a moving stone is displaced, or caused to be displaced, by a player or their equipment, all stones are allowed to come to rest and then the non-offending team has the option to: I. leave all stones where they came to rest; or II. remove from play the stone whose course would have been altered, and replace any stones that were displaced after the violation to their positions prior to the violation taking place; or III. place all stones in the positions the team reasonably considers they would have come to rest had a stone not been displaced."
+},
+{
+"rule": "R10",
+"title": "Displaced Stationary Stones",
+"letter": "d",
+"page": 16,
+"text": "If a stone which would have altered the course of a moving stone is displaced, or caused to be displaced, by an external force, all stones are allowed to come to rest and are then placed in the positions in which they would have come to rest had a stone not been displaced. If the teams cannot agree, the stone is redelivered after all displaced stones have been replaced to their positions prior to the violation taking place. If agreement on those positions cannot be reached, the end is replayed."
+},
+{
+"rule": "R10",
+"title": "Displaced Stationary Stones",
+"letter": "e",
+"page": 16,
+"text": "If a displacement is caused by stones deflecting off the sheet dividers, the stones are replaced, by the non-delivering team, to their positions prior to the violation taking place."
+},
+{
+"rule": "R10",
+"title": "Displaced Stationary Stones",
+"letter": "f",
+"page": 17,
+"text": "Last Stone Draw (LSD) Stones: I. If a member of the delivering team displaces a stationary stone, or causes it to be displaced, before the official completes the measurement, the stone will be removed and recorded as 1.996 m (6 ft. 6.5 in.). II. If a member of the non-delivering team displaces a stationary stone, or causes it to be displaced, before the official completes the measurement, the stone is replaced, by the delivering team, to its position prior to the violation taking place. III. If an external force displaces a stationary stone, or causes it to be displaced, before the official completes the measurement, the stone is replaced, by the delivering team, to its position prior to the violation taking place."
+},
+{
+"rule": "R11",
+"title": "Equipment",
+"letter": "a",
+"page": 17,
+"text": "No player shall cause damage to the ice surface by means of equipment, handprints or body prints. The procedure will be: 1st incident = 1st official on-ice warning, repair damage. 2nd incident = 2nd official on-ice warning, repair damage. 3rd incident = repair damage and eject player from the game."
+},
+{
+"rule": "R11",
+"title": "Equipment",
+"letter": "b",
+"page": 17,
+"text": "No equipment shall be left unattended anywhere on the ice surface."
+},
+{
+"rule": "R11",
+"title": "Equipment",
+"letter": "c",
+"page": 17,
+"text": "Teams must not use electronic communication equipment or any device to modify the voice, during a game. With the exception of stopwatches that are limited to providing ‘time’ data only, the use of electronic devices during the games, which provide information to players on the athletes’ field of play, are forbidden. A whistle or another signalling instrument can be used in case of medical reason and after consultation and written approval from World Curling."
+},
+{
+"rule": "R11",
+"title": "Equipment",
+"letter": "d",
+"page": 17,
+"text": "When an electronic hog line system is being used: I. The handle must be properly activated so that it is functioning during the delivery, or it will be considered a hog line violation stone. 18 II. A glove or mitt must not be worn on the delivery hand during the delivery of a stone. If there is a violation, the delivered stone shall be removed from play, and any displaced stones shall be replaced, by the non-offending team, to their positions prior to the violation taking place."
+},
+{
+"rule": "R11",
+"title": "Equipment",
+"letter": "e",
+"page": 18,
+"text": "The use of a delivery stick shall be restricted as follows: I. The delivery stick may not be used in any World Curling competition or qualifying event, except wheelchair events. II. Players choosing to deliver with a delivery stick must use a delivery stick for the delivery of all their stones during the entire game. III. A delivery stick shall not convey any mechanical advantage other than acting as an extension of the arm/hand. IV. All delivery sticks must conform to the Wheelchair Curling Policy. V. For the use of a delivery stick in non-wheelchair curling competitions, refer to the document “World Curling recommendations for Delivery Sticks in Recreational Play”."
+},
+{
+"rule": "R12",
+"title": "Scoring",
+"letter": "a",
+"page": 18,
+"text": "The result of a game is decided by a majority of points at the completion of the scheduled ends of play, or when a team concedes victory to its opponent, or when one team is arithmetically eliminated, provided the minimum number of ends has been completed. A team that has been arithmetically eliminated may finish the current end, but no new end may be started. However, if a team is arithmetically eliminated in the last end of a game, the game must stop when this occurs, and the end will not be finished. If the score is tied at the completion of the scheduled ends, play continues with extra end(s) and the team that scores first wins the game."
+},
+{
+"rule": "R12",
+"title": "Scoring",
+"letter": "b",
+"page": 18,
+"text": "At the completion of an end (when all stones have been played), a team scores one point for each of its own stones located in or touching the house that are closer to the tee than any stone of the opposition."
+},
+{
+"rule": "R12",
+"title": "Scoring",
+"letter": "c",
+"page": 19,
+"text": "The score of an end is decided when the skips or vice-skips in charge of the house agree upon the score. If stones that may have affected the points scored in an end are displaced prior to that decision, the non- offending team receives the benefit that might have accrued from a measurement."
+},
+{
+"rule": "R12",
+"title": "Scoring",
+"letter": "d",
+"page": 19,
+"text": "When determining the score of an end, if teams cannot visually decide which stones are closer to the tee, or whether a stone is touching the house, a measuring device is used. Measurements are taken from the tee to the nearest part of the stone. Any one player on the ice from each team is allowed to observe any measurement that is made by a measuring device."
+},
+{
+"rule": "R12",
+"title": "Scoring",
+"letter": "e",
+"page": 19,
+"text": "If two or more stones are so close to the tee that it is impossible to use a measuring device, the determination is made visually."
+},
+{
+"rule": "R12",
+"title": "Scoring",
+"letter": "f",
+"page": 19,
+"text": "If a decision cannot be reached, either visually or with a measuring device, the stones are considered equal, and: I. If the measure was to determine which team scored in the end, the end is blanked. II. If the measure was to determine additional points, only the stones closer to the tee are counted."
+},
+{
+"rule": "R12",
+"title": "Scoring",
+"letter": "g",
+"page": 19,
+"text": "Should an external force cause the displacement of stones that would have affected the score prior to agreement of the score the following applies I. If the displaced stones would have determined which team scored in an end, the end is replayed. II. If a team secured a point(s), and the displaced stone(s) would have determined if an additional point(s) was scored, that team has the option of replaying the end or of keeping the point(s) already secured."
+},
+{
+"rule": "R12",
+"title": "Scoring",
+"letter": "h",
+"page": 19,
+"text": "If a measure is required to determine the correct score in a final end, and the result of the measure does not affect the outcome of the game, a displacement of the stone(s) by an external force before the measurement is completed will not result in the end being replayed and the Chief Umpire will determine the score of the final end. 20"
+},
+{
+"rule": "R12",
+"title": "Scoring",
+"letter": "i",
+"page": 20,
+"text": "A team concedes a game only when it is the delivering team. When a team concedes the game before the completion of an end, the score of the end is determined at that time, in the following manner: I. If both teams still have stones to be delivered, “X”s are placed on the scoreboard. II. When only one team has delivered all of its stones: 1) If the team that delivered all its stones has stone(s) counting, no points are given, “X”s are placed on the scoreboard unless the points are required to determine the outcome. 2) If the team that did not deliver all its stones has stone(s) counting, these points are given and placed on the scoreboard. 3) If no stones are counting, “X”s are placed on the scoreboard."
+},
+{
+"rule": "R12",
+"title": "Scoring",
+"letter": "j",
+"page": 20,
+"text": "The final score of a forfeited game is recorded as “W – L” (win – loss)."
+},
+{
+"rule": "R12",
+"title": "Scoring",
+"letter": "k",
+"page": 21,
+"text": "If one or both teams are not available to start a game at the designated time, the following takes place: Team #1 Team #2 Both teams 0:00 – 0:59 seconds late for the start of the game If only team #1, no penalty. Use LSD or coin toss (if required) to determine LSFE. Score 0 – 0 If only team #2, no penalty. Use LSD or coin toss (if required) to determine LSFE. Score 0 – 0 If both teams, no penalty. Use LSD or coin toss (if required) to determine LSFE. Score 0 – 0 1:00 – 14:59 (1:00 – 9:59 for Mixed Doubles) If team #1 is late then team #2 has last stone advantage, one end is considered completed. Score is 0 – 1 If team #2 is late then team #1 has last stone advantage, one end is considered completed. Score is 1 – 0 If both teams are late then one end is considered completed, use LSD or coin toss (if required) to determine last stone. Score is 0 – 0 15:00 – 29:59 (10:00 – 19:59 for Mixed Doubles) If team #1 is late then team #2 has last stone advantage, two ends are considered completed. Score is 0 – 2 If team #2 is late then team #1 has last stone advantage, two ends are considered completed. Score is 2 – 0 If both teams are late then two ends are considered completed, use LSD or coin toss (if required) to determine last stone. Score is 0 – 0 30:00 minutes (20:00 for Mixed Doubles) - or more If team #1 is late then it forfeits the game and team #2 is declared the winner. Final score is recorded with a L and W. If team #2 is late then it forfeits the game and team #1 is declared the winner. Final score is recorded with a W and L. If both teams are late then the game is considered over and both teams take a loss. If one team 'must' advance in the draw, then the DSC would decide, if no DSC done, then a coin toss will decide. If one team is 1:00 – 14:59 (1:00 – 9:59 MD) min. late and the other team is 15:00 – 29:59 (10:00 – 19:59 MD) min. late: two ends will be considered played, the team that was 1:00 – 14:59 (1:00 – 9:59 MD) min. late receives last stone advantage and 1 point. 22"
+},
+{
+"rule": "R13",
+"title": "Interrupted Games",
+"letter": "",
+"page": 22,
+"text": "If for any reason, a game is interrupted, the game recommences where play was stopped. In the case that the stones need to be removed for ice maintenance (agreement between Chief Ice Technician, Chief Umpire and World Curling Event Technical Delegate), then the end is replayed."
+},
+{
+"rule": "R14",
+"title": "Wheelchair Curling",
+"letter": "a",
+"page": 22,
+"text": "Stones are delivered from a stationary wheelchair."
+},
+{
+"rule": "R14",
+"title": "Wheelchair Curling",
+"letter": "b",
+"page": 22,
+"text": "When the stone is delivered between the hack and the outermost edge of the top of the house at the delivery end, at the start of the delivery the stone is positioned on the centre line. When the stone is delivered between the outermost edge of the top of the house and the hog line at the delivery end, the entire width of the stone must be within the wheelchair lines at the start of the delivery. During delivery, no part of the delivering player’s body can touch the ice surface and the wheels of the chair must be in direct contact with the ice. The delivery of the stone is undertaken by an arm/hand release or using a delivery stick conforming to the Wheelchair Curling Policy. Stones must be clearly released from the hand or stick before the stone reaches the hog line at the delivery end."
+},
+{
+"rule": "R14",
+"title": "Wheelchair Curling",
+"letter": "c",
+"page": 22,
+"text": "During the process of delivery, the non-delivering team players must take stationary positions behind the back line at the delivering end. However, any two players may take stationary positions behind the back line at the playing end, but must not interfere with the choice of place of the skip or vice-skip of the delivering team."
+},
+{
+"rule": "R14",
+"title": "Wheelchair Curling",
+"letter": "d",
+"page": 22,
+"text": "Sweeping is not permitted."
+},
+{
+"rule": "R14",
+"title": "Wheelchair Curling",
+"letter": "e",
+"page": 22,
+"text": "If a delivery violation occurs, (b) or (d), the delivered stone must be removed from play, and any displaced stones shall be replaced, by the non-offending team, to their positions prior to the violation taking place."
+},
+{
+"rule": "R14",
+"title": "Wheelchair Curling",
+"letter": "f",
+"page": 23,
+"text": "For World Curling wheelchair competitions, each on-ice team must have four players delivering stones and must be comprised of both genders at all times during games. A team violating this rule will forfeit the game. If a player leaves during an end because of illness, accident, or other extenuating circumstances (excluding ejection by an umpire): I. the player may return to the game, provided they deliver all their allocated stones. II. if the departing player's stone(s) need to be delivered in that end, an alternate must be immediately brought into the game in the position of the departing player to deliver those stone(s), and the team still needs to be composed of both genders. Failure to do so results in forfeiture of the game. At the start of the next end the team may change the team line-up if desired (the revised rotation of play will apply for the remainder of that game), and the replaced player may not re-enter the game. III. if both stones have been delivered by the departing player, at the start of the next end the team must bring in an alternate and may change the team line-up if desired (the revised rotation of play will apply for the remainder of that game), and the replaced player may not re-enter the game."
+},
+{
+"rule": "R14",
+"title": "Wheelchair Curling",
+"letter": "g",
+"page": 23,
+"text": "All games will be scheduled for 8 ends. 24"
+},
+{
+"rule": "R15",
+"title": "Wheelchair Mixed Doubles Curling",
+"letter": "a",
+"page": 24,
+"text": "Wheelchair Curling Rules R14 apply with the exception of (f): In Wheelchair Mixed Doubles Curling a team is composed of two players, one male and one female. Alternate players are not allowed. A team must forfeit any game(s) in which it fails to have both players playing for the entire game. Two team officials are allowed for each team."
+},
+{
+"rule": "R15",
+"title": "Wheelchair Mixed Doubles Curling",
+"letter": "b",
+"page": 24,
+"text": "Wheelchair Mixed Doubles is played as described under Rule R17, with the exception of rule R17 (l) as there is no sweeping allowed at any time in Wheelchair Mixed Doubles."
+},
+{
+"rule": "R15",
+"title": "Wheelchair Mixed Doubles Curling",
+"letter": "c",
+"page": 24,
+"text": "Electric wheelchairs are not allowed unless the athlete uses an electric wheelchair for daily mobility."
+},
+{
+"rule": "R16",
+"title": "Mixed Curling",
+"letter": "a",
+"page": 24,
+"text": "Each team shall have two male and two female players, and the male and female players must deliver stones alternately (M, F, M, F - or - F, M, F, M). No alternate players are permitted. Two team officials are allowed for each team."
+},
+{
+"rule": "R16",
+"title": "Mixed Curling",
+"letter": "b",
+"page": 24,
+"text": "A team must forfeit any game(s) in which it fails to have 4 players playing for the entire game. Where a player is unable to deliver one or both of their allocated stones in one end, a team may continue play with three players for the remainder of that end and the following full end. A player who leaves the game and does not deliver all of their stones in any given end, may re-enter only at the start of an end. A maximum of 4 stones allocated to the missing player may be delivered as per rule R3 (f) or (g). At the completion of these two consecutive ends the team must continue the game with four players delivering stones. Failure to do so results in forfeiture of the game. Each team is permitted only one instance per game of a player being absent (unable to deliver their allocated stones)."
+},
+{
+"rule": "R16",
+"title": "Mixed Curling",
+"letter": "c",
+"page": 24,
+"text": "The delivery rotation must maintain the required gender order (M, F, M - or - F, M, F). If required, the delivery rotation must be changed to meet this requirement."
+},
+{
+"rule": "R16",
+"title": "Mixed Curling",
+"letter": "d",
+"page": 25,
+"text": "The skip and vice-skip can be anyone in the team, but they must be from opposite genders."
+},
+{
+"rule": "R16",
+"title": "Mixed Curling",
+"letter": "e",
+"page": 25,
+"text": "All Mixed games are scheduled for 8 ends."
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "a",
+"page": 25,
+"text": "A team is composed of two players, one male and one female. Alternate players are not allowed. A team must forfeit any game(s) in which it fails to have both players playing for the entire game. Two team officials are allowed for each team."
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "b",
+"page": 25,
+"text": "The scoring shall be the same as in a regular game of curling. The “positioned” stones that are placed prior to the beginning of each end are eligible to be counted in the scoring."
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "c",
+"page": 25,
+"text": "Each game will be scheduled for 8 ends."
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "d",
+"page": 25,
+"text": "Each team shall deliver 5 stones per end. The player delivering the team’s first stone of the end must also deliver the team’s last stone of that end. The other team member shall deliver the team’s second, third and fourth stones for that end. The player delivering the first stone can change from end to end."
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "e",
+"page": 25,
+"text": "If, prior to the delivery of the fourth stone of an end, a delivered stone causes either directly or indirectly, any previous delivered or placed stone to be moved to an out-of-play position, the delivered stone shall be removed from play and any displaced stone(s) shall be replaced, by the non-offending team, to their positions prior to the violation taking place."
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "f",
+"page": 25,
+"text": "Prior to the start of every end, one team shall place its “positioned” stone at the playing end of the sheet in one of two positions, designated A and B. The opponent’s “positioned” stone shall then be placed in whichever position (A or B) remains vacant. The location of these positions shall be as follows: 26 I. Position A: Placement so that the stone is bisected by the centre line and is either immediately in front of or immediately behind one of 4 points in the ice. The points are placed on the centre line (see diagram): 1) 4’6” (1,372 m) from the outermost edge of the top of the house 2) 6’6” (1,981 m) from the outermost edge of the top of the house 3) 8’6” (2,591 m) from the outermost edge of the top of the house 4) 10’6” (3,200 m) from the outermost edge of the top of the house In officiated play, the Chief Umpire together with the Chief Ice Technician will determine the specific placement for each sheet for Position A, prior to the start of pre-game practice. That same placement must be used for the entire game. When no event official is available to make the decision, the teams shall determine the specific placement for Position A, prior to the start pre-game practice and based on the ice conditions. The same placement must be used for the entire game. II. Position B: Placement so that the stone is bisected by the centre line and is in the back of the 4-foot circle. The back edge of the stone is aligned with the back edge of the 4-foot circle (see diagram). III. Power Play: Once per game, each team, when it has the decision on the placement of the “positioned” stones, can use the “Power Play” option to position those two stones. The in-house stone (B), which belongs to the team with last stone in that end, is placed on either side of the house with the back edge of the stone touching the tee line, at the point where the 8-foot and 12-foot circles meet. The guard stone (A) is positioned to the same side of the sheet, the same distance that was determined for the centre guards (see diagram). The Power Play option cannot be used in extra ends."
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "g",
+"page": 27,
+"text": "The team having the decision on the placement of the “positioned” stones shall be: I. Teams opposing each other in the game shall use the Last Stone Draw (LSD) to determine which team has the decision in the first end. The team with the lesser LSD distance shall have the decision on the placement. II. Following the first end, the team that did not score shall have the decision on the placement. III. If neither team scores in an end, the team that delivered the first stone in that end shall have the decision on placement in the next end. In the case of a blanked end due to an equal measure, the team that had the decision on the placement of the “positioned” stones shall not change for the next end."
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "h",
+"page": 27,
+"text": "If the “positioned” stones are placed in the wrong position: I. If the error is discovered after only the first stone has been delivered, the end shall be replayed. II. If the error is discovered after the 2nd stone of the end has been delivered, play continues as if the error had not occurred."
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "i",
+"page": 27,
+"text": "The team whose “positioned” stone is placed in Position A (in front of the house) shall deliver the first stone in that end, and the team whose “positioned” stone is placed in Position B (in the house) shall deliver the second stone in that end."
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "j",
+"page": 27,
+"text": "If a team delivers a clearly marked “positioned” stone, the last delivered stone of that team is removed from play, as soon as the infraction is realised. If the same violation happens any subsequent time by the same team during the same competition, the team will forfeit the game(s). 28"
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "k",
+"page": 28,
+"text": "Each team is responsible for the placement of their stone. If either team delays the start of an end, their timeclock will be activated. If both teams delay the start of an end, the time clock of the team that must start the end will be started. If a team is using their Power Play, they must let their opponent know their decision at the end of the 60-second break time, or after 4 ½ minutes (6 ½ minutes in Wheelchair Mixed Doubles) of the mid-game break to allow the opponent to place their stone within the break. If there is a delay, the time-clock of the team calling the Power Play will be started."
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "l",
+"page": 28,
+"text": "While the team is in the process of delivery, the non-delivering player may be anywhere on the ice surface of the team’s sheet. After delivery, either or both players may sweep their delivered stone and any stones set in motion that belong to their team anywhere in front of the tee line at the playing end. This applies during all of the team’s delivered stones, including the LSD."
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "m",
+"page": 28,
+"text": "If a delivery violation occurs, the delivered stone must be removed from play, and any displaced stones shall be replaced, by the non-offending team, to their positions prior to the violation taking place. Should the infraction not be discovered until after the delivery of a subsequent stone, play continues as if the infraction had not occurred, however, the player that delivered the first stone of the end can deliver a maximum of two stones in that end."
+},
+{
+"rule": "R17",
+"title": "Mixed Doubles Curling",
+"letter": "n",
+"page": 28,
+"text": "If an end needs to be replayed, the choices of the original end (e.g., position of positioned stones, throwing order) have to stand as they were for the “original” end."
+},
+{
+"rule": "R18",
+"title": "Prohibited Substances",
+"letter": "",
+"page": 31,
+"text": "The use of all performance-enhancing drugs, without therapeutic use exemption, whether taken knowingly or otherwise, is unethical and prohibited. If such use occurs the player(s) will be disqualified from the competition, their Member Association will be notified, and it could lead to further suspension."
+},
+{
+"rule": "R19",
+"title": "Inappropriate Behaviour",
+"letter": "",
+"page": 31,
+"text": "Improper conduct, foul or offensive language, equipment abuse, or wilful damage on the part of any team member is prohibited. Any violation may result in suspension of the offending person(s) by the curling organisation having jurisdiction. 32"
+},
+{
+"rule": "C1",
+"title": "General",
+"letter": "a",
+"page": 32,
+"text": "The rules of play for World Curling competitions are the current rules of World Curling. If there are any modifications, these are explained during the Team Meeting."
+},
+{
+"rule": "C1",
+"title": "General",
+"letter": "b",
+"page": 32,
+"text": "The World Curling Board may remove a team or Member Association from any World Curling event if, in the sole opinion of the Board, their presence at the event would damage the event or put the safety of the participants or the good order of the event at risk."
+},
+{
+"rule": "C1",
+"title": "General",
+"letter": "c",
+"page": 32,
+"text": "The dates of the World Curling competitions are determined by the World Curling."
+},
+{
+"rule": "C1",
+"title": "General",
+"letter": "d",
+"page": 32,
+"text": "The playing and event schedules are determined by World Curling."
+},
+{
+"rule": "C1",
+"title": "General",
+"letter": "e",
+"page": 32,
+"text": "Smoking, including e-smoking devices, within the confines of the competition area at World Curling competitions is prohibited."
+},
+{
+"rule": "C1",
+"title": "General",
+"letter": "f",
+"page": 32,
+"text": "The World Curling Anti-Doping rules and procedures, which meet the requirements of the World Anti-Doping Agency are applicable and published on the World Curling website."
+},
+{
+"rule": "C1",
+"title": "General",
+"letter": "g",
+"page": 32,
+"text": "Any variation from the recommended sheet measurements must be approved by World Curling."
+},
+{
+"rule": "C1",
+"title": "General",
+"letter": "h",
+"page": 32,
+"text": "For World Curling Championships, gold medals are awarded to the first placed team, silver medals to the second placed team, and bronze medals to the third placed team. The 5 players (2 for Mixed Doubles, 4 for Mixed) and their team coach (or National Coach where a team coach is not registered), receive medals, if they are in attendance and fulfil their team obligations, and are allowed on the podium. Team members that are not taking part in a Medal Ceremony, without pre- approval by the World Curling Technical Delegate, will not receive a medal. For the Olympic Winter Games, Youth Olympic Games and the Paralympic Winter Games, only the players receive medals and are allowed on the podium."
+},
+{
+"rule": "C2",
+"title": "Participating Teams",
+"letter": "a",
+"page": 33,
+"text": "Each team is designated by its Association/Federation."
+},
+{
+"rule": "C2",
+"title": "Participating Teams",
+"letter": "b",
+"page": 33,
+"text": "If a designated team is unable or unwilling to participate, the Association/Federation involved nominates another team."
+},
+{
+"rule": "C2",
+"title": "Participating Teams",
+"letter": "c",
+"page": 33,
+"text": "The players and team officials for each event must be declared at least 14 days prior to the start of the competition. Any changes / additions must be declared by the start of the team meeting."
+},
+{
+"rule": "C2",
+"title": "Participating Teams",
+"letter": "d",
+"page": 33,
+"text": "All players at a World Curling competition must be bona fide members in good standing of their Associations/Federations."
+},
+{
+"rule": "C2",
+"title": "Participating Teams",
+"letter": "e",
+"page": 33,
+"text": "If a Member Association withdraws from or does not start an event, that Member Association will be relegated by one division for the next season."
+},
+{
+"rule": "C2",
+"title": "Participating Teams",
+"letter": "f",
+"page": 33,
+"text": "Only team members who are present at the start of an event can be listed on the original team line-up. In extenuating circumstances, and with approval from a panel of three persons (World Curling Head of Competitions or Representative, event Technical Delegate, event Chief Umpire) a team may be allowed to list a person that is not present. If required, an appeal would be heard by the World Curling President or his/her representative."
+},
+{
+"rule": "C2",
+"title": "Participating Teams",
+"letter": "g",
+"page": 33,
+"text": "An individual can only be listed once on the original team line-up. Each individual must select to be listed as either a player or team official."
+},
+{
+"rule": "C2",
+"title": "Participating Teams",
+"letter": "h",
+"page": 33,
+"text": "One team member must attend the Team Meeting. Failure to do so results in the forfeit of the last stone advantage for that team in its first game. In extenuating circumstances, and with approval from the event Technical Delegate, a team may be allowed not to attend the Team Meeting. For teams in post round robin play, minimum one, maximum two team members must attend the play-off meetings, or the team will lose the choices to which they would normally be entitled. 34"
+},
+{
+"rule": "C2",
+"title": "Participating Teams",
+"letter": "i",
+"page": 34,
+"text": "The team delivery rotation, skip and vice-skip positions, alternate player (where applicable), and coach are listed on the Original Team Line-up form, and submitted to the Chief Umpire at the start of the Team Meeting. The team leader/national coach/translator, if appropriate, are also listed. A game team line-up form (paper or electronic) must be submitted to the Chief Umpire at least 45 minutes prior to game time to either confirm the original team line-up or to indicate a change."
+},
+{
+"rule": "C2",
+"title": "Participating Teams",
+"letter": "j",
+"page": 34,
+"text": "A team must start every game with four players (two for Mixed Doubles) delivering stones. A team will forfeit each game where they cannot start the game with four players (2 for Mixed Doubles). In extenuating circumstances, and with approval from a panel of three persons (World Curling Head of Competitions or Representative, event Technical Delegate and event Chief Umpire) a team may be allowed to start a game with three players. If required, an appeal would be heard by the World Curling President or his/her representative."
+},
+{
+"rule": "C2",
+"title": "Participating Teams",
+"letter": "k",
+"page": 34,
+"text": "While a game is in progress, the team members in the team official field of play may, if the venue layout allows, communicate with their team from their position outside the athletes field of play. This only applies when a team is the non-delivering team. Yelling is not allowed, and the team must not distract the delivering team and must be aware of the players’ positions’ as the non-delivering team (rule R4). The alternate player, and two team officials may participate in the pre- event and the pre-game practices. Communication with their team during the LSD delivery is not allowed; between the two LSD stones, communication is allowed. Only team members from the team official field of play may watch the broadcast of their own game, with no sound (including the use of headsets). For any violation, the offending person will be removed from the team official field of play for that game. Any further violation will result in the team no longer having anyone in the team officials’ field of play for the remainder of the event."
+},
+{
+"rule": "C3",
+"title": "Uniforms / Equipment",
+"letter": "a",
+"page": 35,
+"text": "All team members wear identical uniforms and appropriate footwear when accessing the field of play for games or practice sessions. The team wears light-coloured playing uniforms when assigned stones with light-coloured handles and wears dark-coloured playing uniforms when assigned stones with dark-coloured handles. The colour and design of these garments shall be registered with and approved by World Curling. Detailed specifications for team uniforms, the approval process, etc. can be found in the World Curling Uniform Policy."
+},
+{
+"rule": "C3",
+"title": "Uniforms / Equipment",
+"letter": "b",
+"page": 35,
+"text": "Advertising is permitted on a player's clothing or equipment strictly in accordance with the current guidelines issued by World Curling. World Curling may, in its sole discretion, forbid the use of any clothing or equipment that it feels is unacceptable or unsuitable for World Curling competition play."
+},
+{
+"rule": "C3",
+"title": "Uniforms / Equipment",
+"letter": "c",
+"page": 35,
+"text": "A team member with an improper uniform shall be denied access to the field of play."
+},
+{
+"rule": "C3",
+"title": "Uniforms / Equipment",
+"letter": "d",
+"page": 35,
+"text": "Awareness ribbons, armbands or any other awareness symbols are prohibited in the field of play."
+},
+{
+"rule": "C3",
+"title": "Uniforms / Equipment",
+"letter": "e",
+"page": 35,
+"text": "Each player must declare an approved sweeping device at the start of a game, and only that player can use that device for sweeping during the game. Exception: Paragraph (g). Penalty: If a player sweeps with another person’s sweeping device one of their own stones, the stone must be removed from play. If a player sweeps with another person’s sweeping device a stone belonging to the opponent, the stone must be replaced by the non-offending team where it would have come to rest, had the violation not occurred."
+},
+{
+"rule": "C3",
+"title": "Uniforms / Equipment",
+"letter": "f",
+"page": 35,
+"text": "Players may not change their brush heads during a game unless the Chief Umpire grants special permission. Penalty: If a change is made without permission, the team will forfeit the game. 36"
+},
+{
+"rule": "C3",
+"title": "Uniforms / Equipment",
+"letter": "g",
+"page": 36,
+"text": "If an alternate player comes into a game, all players must use the brush heads that were previously used for the same position and function. Penalty: If a new brush head is brought into the game or if the brushes are not used in the same positions / functions as before the line-up was changed, the team will forfeit the game."
+},
+{
+"rule": "C3",
+"title": "Uniforms / Equipment",
+"letter": "h",
+"page": 36,
+"text": "All field of play equipment used at World Curling competitions must meet the World Curling Statement of Principles for Competition Equipment, as defined and published on the World Curling website. Reasons for equipment being considered non-approved include, but not restricted to: damage to the ice surface, non-conformance with existing rules or standards (i.e. - electronic communication devices), performance testing results that give an unfair advantage, failing to register equipment with the World Curling office by the deadline date."
+},
+{
+"rule": "C3",
+"title": "Uniforms / Equipment",
+"letter": "i",
+"page": 36,
+"text": "The penalty for using equipment in World Curling competitions that does not conform with the Statement of Principles for Competition Equipment established by World Curling: I. First team offence during a competition – the player is disqualified from the competition and the team forfeits the game. II. Second team offence during a competition – the team is disqualified from the competition and all players are not permitted to play in World Curling competitions for a 12-month period."
+},
+{
+"rule": "C3",
+"title": "Uniforms / Equipment",
+"letter": "j",
+"page": 36,
+"text": "For Wheelchair Curling equipment please refer to the Wheelchair Curling Policy."
+},
+{
+"rule": "C4",
+"title": "Pre-Game Practice",
+"letter": "a",
+"page": 36,
+"text": "Prior to the start of every game at World Curling competitions, each team is allowed a pre-game practice on the sheet on which it will be playing."
+},
+{
+"rule": "C4",
+"title": "Pre-Game Practice",
+"letter": "b",
+"page": 36,
+"text": "The duration of the pre-game practice is 7 minutes for Mixed Doubles and 9 minutes for any other event. The start-time of the pre-game practice will be communicated at the Team Meeting."
+},
+{
+"rule": "C4",
+"title": "Pre-Game Practice",
+"letter": "c",
+"page": 37,
+"text": "The schedule for pre-game practices during the round robin will be predetermined as much as possible, based on the criterion that each team has first and second practice an equal number of times. For the round robin games where this cannot be predetermined the winner of a coin toss will have the choice of first or second practice."
+},
+{
+"rule": "C4",
+"title": "Pre-Game Practice",
+"letter": "d",
+"page": 37,
+"text": "In post round robin games, when the Last Stone First End has been pre-determined, the team delivering the last stone in the first end practices first."
+},
+{
+"rule": "C4",
+"title": "Pre-Game Practice",
+"letter": "e",
+"page": 37,
+"text": "If the Chief Ice Technician deems it necessary, the ice will be cleaned, and the slide path re-pebbled, after the pre-game practice."
+},
+{
+"rule": "C5",
+"title": "Length Of Games",
+"letter": "a",
+"page": 37,
+"text": "In competitions in which 10 ends are scheduled, a minimum of 8 ends must be completed in play-off games and a minimum of 6 ends must be completed in all other games."
+},
+{
+"rule": "C5",
+"title": "Length Of Games",
+"letter": "b",
+"page": 37,
+"text": "In competitions in which 8 ends are scheduled, a minimum of 6 ends must be completed."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "a",
+"page": 37,
+"text": "Each team receives a designated amount of thinking time, which is recorded and visible to the teams throughout the game: I. For 10-end games: 38 minutes. II. For 8-end games: 30 minutes. III. For wheelchair curling: 38 minutes. IV. For wheelchair mixed doubles curling: 26 minutes. V. For mixed doubles curling: 22 minutes. 38"
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "b",
+"page": 38,
+"text": "When a team delays the start of a game, the thinking time allotted to each team is reduced by the designated amount for each end which was considered completed (rule R12(k) applies): I. For 10-end and 8-end games: 3 minutes 45 seconds. II. For wheelchair curling: 4 minutes 45 seconds. III. For wheelchair mixed doubles curling: 3 minutes 15 seconds. IV. For mixed doubles curling: 2 minutes 45 seconds."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "c",
+"page": 38,
+"text": "When extra ends are required, the game clocks are reset and each team receives: I. For 10-end and 8-end games: 4 minutes 30 seconds. II. For wheelchair curling: 6 minutes. III. For wheelchair mixed doubles curling: 4 minutes. IV. For mixed doubles curling: 3 minutes."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "d",
+"page": 38,
+"text": "The game and each end start when the allotted break time expires. The delivering team’s game clock will not run during the start of the game/end unless that team is delaying the start (no forward motion from the hack, or the stone not released from the delivery stick), then its game clock will be started. If there is no delay, the first game clock to start in each end will be that of the team delivering the second stone."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "e",
+"page": 38,
+"text": "Once all of the criteria below are met, the non-delivering team becomes the delivering team, and its game clock is started: I. all stones have come to rest or have crossed the back line; and II. stones that are displaced due to violations by the delivering team, and require repositioning, are returned to their positions prior to the violation; and III. the playing area has been relinquished to the other team, the person in charge of the house has moved behind the back line and the deliverer and sweepers have moved to the sides of the sheet."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "f",
+"page": 39,
+"text": "A team’s game clock stops once the stone has reached the tee line (hog line in wheelchair curling) at the delivery end."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "g",
+"page": 39,
+"text": "A team delivers stones only when its game clock is running or scheduled to be running."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "h",
+"page": 39,
+"text": "If stones need to be repositioned due to a violation caused by an external force both game clocks are stopped."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "i",
+"page": 39,
+"text": "Game clocks are stopped at any time an umpire intervenes."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "j",
+"page": 39,
+"text": "After the teams have agreed on the score for an end, a break occurs, when neither game clock is running. If a measurement is required, the break begins at the completion of that measurement. The length of the break between ends, which may vary due to television requirements or to other external factors, is determined for each competition and explained at the Team Meeting. When a break is of 3 minutes or more, the teams are informed when 1 minute of the break remains. Teams should not deliver the first stone of the next end before the end of a break. If the first stone of any end is delivered within 10 seconds after the break has elapsed, the game clock will not start. The delivering team’s game clock will start at the conclusion of the break unless the player is in the process of delivery. The length of the break will normally be: I. 1 minute at the completion of each end, except as noted in II below. In Mixed Doubles, when players are responsible for placing the stationary stones before each end, 30 seconds will be added to the time between ends. During these breaks, players can communicate with the team members in the team official field of play, if the venue layout allows. II. 5 minutes (7 minutes in Wheelchair Mixed Doubles) at the completion of the end that defines the halfway point in the game. Teams are allowed to meet, within the field of play, with any player and team official that is authorised to be in the team official field of play for that game. 40"
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "k",
+"page": 40,
+"text": "If a player is allowed to redeliver a stone, the umpire decides if the time required is to be deducted from the game time for that team."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "l",
+"page": 40,
+"text": "If an end is to be replayed, the game clocks are reset to the time recorded at the completion of the previous end."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "m",
+"page": 40,
+"text": "If an umpire determines that a team is unnecessarily delaying a game, the umpire notifies the skip of the offending team and, after that notification, if the next stone to be delivered has not reached the tee line (hog line in wheelchair curling) at the delivery end within 45 seconds, the stone is removed from play immediately."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "n",
+"page": 40,
+"text": "Each team must complete its part of a game within the time given or forfeit the game. If a stone reaches the tee line (hog line in wheelchair curling) at the delivery end before time expires, the stone is considered delivered in time."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "o",
+"page": 40,
+"text": "A team whose clock has run due to a timing error (wrong clock running) will have double the agreed error time added back to its clock."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "p",
+"page": 40,
+"text": "A team whose time clock did not run due to a timing error (no clock running) will not have time deducted from its time clock, but the appropriate amount of time will be added to the other team’s time clock."
+},
+{
+"rule": "C6",
+"title": "Game Timing",
+"letter": "q",
+"page": 40,
+"text": "A team whose clock did not stop due to a timing error (clock running too long) will have the agreed time added back to its clock."
+},
+{
+"rule": "C7",
+"title": "Team Time-Outs / Technical Time-Outs",
+"letter": "a",
+"page": 40,
+"text": "Team time-outs will be allowed at all World Curling events, with or without time clocks being used."
+},
+{
+"rule": "C7",
+"title": "Team Time-Outs / Technical Time-Outs",
+"letter": "b",
+"page": 40,
+"text": "Each team may call one 60 second team time-out during each game and one 60 second team time-out in each extra end."
+},
+{
+"rule": "C7",
+"title": "Team Time-Outs / Technical Time-Outs",
+"letter": "c",
+"page": 40,
+"text": "Procedures for a team time-out are as follows: I. Only the players on the ice may call a team time-out. II. Team time-outs may be called by any on-ice team player only when that team’s game clock is running. Players signal a team time-out by using a “T” hand signal. III. A team time-out (when the game clock is stopped) starts as soon as the time-out is called and consists of “travel time” to get to the team plus 60 seconds. The amount of travel time will be determined at each event by the Chief Umpire, and is given to all teams, whether or not they have a registered team official, and whether or not a team member from the team official field of play is coming to the athlete field of play. If the team official field of play is located at one end, separate travel times will be defined for home and away end. If the team official field of play is located at opposite ends of the ice, the travel time will be the same for home and away end. IV. Only one team member in the team official field of play and a translator, if required, of the delivering team is allowed to meet with the team. To attend the time-out, a translator must be one of the team members in the team official field of play. These person(s) must use the designated route to the team. Where walkways are beside the sheet, the person(s) must not stand on the playing ice surface. If the venue layout allows, the team members in the team official field of play of the non-delivering team are allowed to communicate from their position with their team during the travel time and the actual 60 seconds time-out, but they have to stop communicating as soon as the delivering team resumes the game. V. The team is notified when there are 10 seconds remaining in the team time-out. VI. When the team time-out has expired, the person(s) from the team official field of play must stop conferring with the team and leave the playing area immediately."
+},
+{
+"rule": "C7",
+"title": "Team Time-Outs / Technical Time-Outs",
+"letter": "d",
+"page": 41,
+"text": "A technical time-out may be called by a team to request a ruling, for an injury or in other extenuating circumstances. Game clocks will be stopped during technical time-outs. Only the players on the ice can attend a technical time-out. Team officials or alternate players can only attend at the discretion (invitation) of the Chief Umpire. 42"
+},
+{
+"rule": "C8",
+"title": "Stone Assignment / Last Stone Draw",
+"letter": "a",
+"page": 42,
+"text": "The team listed first in the draw schedule for the round robin games will play the stones with the dark-coloured handles; the team listed second will play with the stones with the light-coloured handles."
+},
+{
+"rule": "C8",
+"title": "Stone Assignment / Last Stone Draw",
+"letter": "b",
+"page": 42,
+"text": "For games requiring Last Stone Draws (LSD), at the conclusion of each team’s pre-game practice, two stones will be delivered to the tee at the home end, by different players – the first stone with a clockwise and the second with a counter-clockwise rotation. Teams are given a maximum of 60 seconds to deliver each LSD stone. If the stone is delivered before the official announcement, has not reached the tee line at the delivery end within 60 seconds (observed by an umpire), or is delivered with the wrong rotation, it will be recorded as maximum distance (1.996 m). A player (alternate) that delivers or sweeps an LSD stone does not have to play in that game. Any of the five players can deliver and/or sweep or hold the brush for any LSD stone(s) as long as there is a maximum of 4 players on the ice during the LSDs. Sweeping is allowed (except in wheelchair curling). The brush pads that will be used during the game must also be used for sweeping an LSD stone. When an alternate delivers or sweeps an LSD stone, they must use the brush pad of the player they replace during the LSD. In Mixed Doubles both players must be on the ice, and in all other events a minimum of 3 players must be on the ice. If that is not the case, the LSD stone(s) would be recorded with the maximum distance. In Wheelchair Curling: If a team has 4 players of one gender on the ice during the LSD(s), the LSD(s) result(s) will be recorded with the maximum distance. The first stone will be measured and removed from play before the second stone is delivered. The distances recorded for each stone will be added together to give the team its LSD total for that game. The team with the lesser LSD total will have the choice of delivering the first or second stone in the first end of that game. If the LSD totals for both teams are the same, the individual LSD stones are compared, and the best non-equal LSD has the choice of delivering first or second stone in the first end. When both teams have the exact same individual LSD stone distances, a coin toss will be used to determine that choice."
+},
+{
+"rule": "C8",
+"title": "Stone Assignment / Last Stone Draw",
+"letter": "c",
+"page": 43,
+"text": "LSD distances will be measured and recorded in the following manner: I. All single measurements will be from the tee to the nearest part of the stone, but the LSD distances will be displayed in centimetres as the distance from the tee to the centre of the stone. II. The official radius to be used in World Curling championships is 142 mm. III. To any result measured, the radius of 142 mm has to be added. This means that the distance for stones not in the house is 1.854 m + 142 mm = 1.996 m. IV. Stones covering the tee will be measured from two locations (holes) at the edge of the 4 ft. circle. These two locations make a 90-degree angle with the centre hole and are 610 mm (2 ft.) from the centre hole."
+},
+{
+"rule": "C8",
+"title": "Stone Assignment / Last Stone Draw",
+"letter": "d",
+"page": 43,
+"text": "The number of LSD stones, and the number of clockwise and counter- clockwise deliveries for each player, will be determined at each competition depending upon the number of games in the round robin. Based on the Original Team Line-up form, the four players (2 in Mixed Doubles) have to fulfil the minimum number of LSD deliveries. If there is a violation where the minimum requirements are not fulfilled, the appropriate LSD(s) will be recorded as 1.996 m. I. LSD stones delivered by the alternate can be combined at the end of the games that are considered in the calculation of the DSC with only one other player, so that this player fulfils the minimum required number of LSD stones. II. Where a team starts a competition with a complete team but then, for any reason, a player cannot fulfil their minimum LSD requirements, the maximum of 1.996 m will be recorded for each of their missed LSD stones. 44 Considered Round robin games Considered Number of LSD stones Minimum for each player 3 6 1 stone Of the 4 required stones per team 2 must be clockwise and 2 counter- clockwise 4 8 2 stones, 1 clockwise + 1 counter- clockwise 5 10 2 stones, 1 clockwise + 1 counter- clockwise 6 12 2 stones, 1 clockwise + 1 counter- clockwise 7 14 3 stones, minimum 1 clockwise + minimum 1 counter-clockwise 8 16 3 stones, minimum 1 clockwise + minimum 1 counter-clockwise 9 18 4 stones, 2 clockwise + 2 counter- clockwise 10 20 4 stones, 2 clockwise + 2 counter- clockwise 11 22 4 stones, 2 clockwise + 2 counter- clockwise 12 24 5 stones, minimum 2 clockwise + minimum 2 counter-clockwise 13 26 6 stones minimum 3 clockwise + minimum 3 counter-clockwise"
+},
+{
+"rule": "C8",
+"title": "Stone Assignment / Last Stone Draw",
+"letter": "e",
+"page": 45,
+"text": "For Mixed Doubles and Wheelchair Mixed Doubles, each player delivers an equal number of clockwise and counter-clockwise LSD stones. If there are an odd number of games a variation of one rotation per player has to occur."
+},
+{
+"rule": "C8",
+"title": "Stone Assignment / Last Stone Draw",
+"letter": "f",
+"page": 45,
+"text": "When round robin play (one group) is used at World Curling competitions, with each competing team playing all other teams, stone colour and last stone in the first end of post round robin games is determined as follows: I. The team with the better win/loss record has the choice of stone colour and playing last stone in the first end. II. If the teams have the same win/loss record, the higher ranked team has the choice of stone colour or last stone in the first end."
+},
+{
+"rule": "C8",
+"title": "Stone Assignment / Last Stone Draw",
+"letter": "g",
+"page": 45,
+"text": "At World Curling competitions when teams play a round robin in separate groups, for the post round robin games, the choices for stone handle colour and playing last in the first end are determined as follows: I. When a higher ranked team from any group plays a lower ranked team, the higher ranked team has the choice of stone colour and playing last stone in the first end. II. When two teams with the same “group rank” play each other, the team with the lesser DSC has the choice of either the first or second practice or stone handle colour. The regular LSD procedures (without minimum requirements) will determine which team has the choice of delivering the last stone in the first end."
+},
+{
+"rule": "C8",
+"title": "Stone Assignment / Last Stone Draw",
+"letter": "h",
+"page": 45,
+"text": "When a double round robin in one group is played at World Curling competitions, the stone colour and last stone in the first end of post round robin games is determined as follows: I. The team with the better win/loss record has the choice of stone colour and playing last stone in the first end. II. If the two teams have the same win/loss record, and one team has won both round robin games between the two teams, that team has the choice of stone colour and playing last stone in the first end. 46 III. If the two teams have the same win/loss record, but each team has won one of the round robin games between them, the team with the lesser DSC has the choice of either stone colour or playing last stone in the first end."
+},
+{
+"rule": "C9",
+"title": "Team Ranking Procedure / Draw Shot",
+"letter": "a",
+"page": 46,
+"text": "During the round robin portion of an event, teams with the same win- loss record will be ranked equal and listed alphabetically, by their three-letter code. Teams which did not play yet are listed last with no rank, ordered by their three-letter code."
+},
+{
+"rule": "C9",
+"title": "Team Ranking Procedure / Draw Shot",
+"letter": "b",
+"page": 46,
+"text": "The following criteria (in order) will be used to rank the teams within each group at the completion of the round robin: I. Teams will be ranked according to their win/loss record. II. If two teams are tied, the team that won their round robin game will be ranked higher. III. Where three or more teams are tied, the record of the games between the tied teams shall provide the ranking (should this procedure provide a ranking for some teams but not all, then the record of the games between the remaining teams that are still tied shall determine the ranking). IV. For all remaining teams, whose ranking cannot be determined by (I) or (II) or (III), ranking is determined using the Draw Shot Challenge (DSC) described in (f)."
+},
+{
+"rule": "C9",
+"title": "Team Ranking Procedure / Draw Shot",
+"letter": "c",
+"page": 46,
+"text": "When teams compete in separate groups and the merged group ranking is used to determine the ranking at the end of the round robin (for final ranking or for post round robin games), the ranking will be determined by comparing the DSCs from the teams in all groups with the same ranking, with the best DSC being ranked highest."
+},
+{
+"rule": "C9",
+"title": "Team Ranking Procedure / Draw Shot",
+"letter": "d",
+"page": 47,
+"text": "The following criteria will be used to rank the teams at the completion of the event: I. In events without any play-off, the final ranking is determined by what is described in (b), and if necessary, by (c). II. In events with a play-off, the final ranking is determined by the play-off system used and what is described in d (III), (IV) and (c). III. In events without Olympic or Paralympic Qualification points where a single loss eliminates a team from the event, teams eliminated during the same session will be ranked equally and listed alphabetically, by their three-letter code. IV. In events with Olympic or Paralympic Qualification points where a single loss eliminates a team from the event, teams eliminated during the same session will be ranked as follows: • If all teams are from the same group, the teams will be ranked in the same individual order as after the round robin. • If the teams are from different groups, the teams will play one or more ranking games, depending on the number of teams involved, to determine the final ranking. • In the case where the session is for relegation from the event, no further ranking games will be played, and the team’s final rankings will be determined as described in (c)."
+},
+{
+"rule": "C9",
+"title": "Team Ranking Procedure / Draw Shot",
+"letter": "e",
+"page": 47,
+"text": "If one or more teams cannot start, finish or are disqualified from an event, the following will be applied: I. A team does not start (DNS) • If the draw is re-worked, the team is not listed anywhere. • If the draw cannot be re-worked, the team is listed last with the comment 'DNS'. If there is more than one team that did not start, the teams will be listed alphabetically, by their three- letter code. 48 II. If a post round robin game which determines final ranking cannot be played as both teams are unavailable to compete, the teams will be ranked equally in the lower position and listed by their 3-letter code. The only exception to this would be when the rank also determines promotion / relegation. In that case the teams would still be ranked equally in the lower position, but the decision of promotion / relegation will be based on which team was ranked higher at the end of the round robin portion of the event. III. A team does not finish the competition (DNF) • During the round robin, if a team does not finish all their scheduled games, all played games keep their results, any subsequent games are forfeited, and the team is ranked per Rule C9. • After the end of the round robin, all played games keep their results. If the team has qualified for the start of the play-offs, the team assumes the ranking of the highest ranked team outside the play-offs and other teams above that position move up to fill the gap(s). This recalibration needs to occur at least 2 hours before the scheduled play-off game time. If that cannot be arranged, their next opponent will win the game by forfeit. • During the play-offs, the team forfeits the game(s) and is ranked accordingly. IV. A team is disqualified from a competition, disqualified (DSQ) or disqualified for unsportsmanlike behaviour (DQB) • During the round robin, all results from a DSQ or DQB team will be removed, the team is listed last with the comment 'DSQ' or 'DQB'. • After the end of the round robin, all results from a DSQ or DQB team will be removed. The team is listed last with the comment 'DSQ' or 'DQB'. • During the play-offs, the team forfeits the game, and is listed last with the comment 'DSQ' or 'DQB'. The final result of their last game is changed to W/L. • After the competition, the team is listed last with the comment 'DSQ' or 'DQB'. The final result of their last game is changed to W/L. • If there is more than one team that is disqualified, the teams will be listed last, alphabetically, by their three-letter code. V. If there are more than one team that is listed by (I), (III) or (IV) teams will be listed by the following order: DNS, DSQ and DQB. VI. Teams that are DNF will be allocated world ranking or qualification points as per their final rankings. Teams that are DNS, DSQ or DQB will receive no points."
+},
+{
+"rule": "C9",
+"title": "Team Ranking Procedure / Draw Shot",
+"letter": "f",
+"page": 49,
+"text": "The Draw Shot Challenge (DSC) is the average distance of all the individual Last Stone Draw stones, which were delivered by a team during the round robin excluding the least favourable result(s) as detailed in (II) and (III) below. I. The team with the lesser DSC receives the higher ranking. If the DSCs are equal, then the team with the best non-equal counting LSD receives the higher ranking. In the case where all counting LSDs are equal the member association ranked higher in the official World Curling World Rankings is ranked higher. II. Where a total of 11 or fewer individual stones will be considered, the single least favourable result is automatically eliminated when calculating the average distance. Where more than 11 individual stones will be considered, the two least favourable results will be eliminated when calculating the average distance. III. Where there is more than one group and these groups are of differing sizes, to ensure the DSC is calculated in the same way, only the LSDs from the first 'equal number' of games will be used. Based on the Original Team Line-up form, the four players (2 in Mixed Doubles) have to fulfil the minimum number of LSD stones within the first 'equal number' of games. 50"
+},
+{
+"rule": "C10",
+"title": "Umpires",
+"letter": "a",
+"page": 50,
+"text": "World Curling appoints a Chief Umpire and the Deputy Chief Umpire(s) for every World Curling competition. These officials should include both men and women."
+},
+{
+"rule": "C10",
+"title": "Umpires",
+"letter": "b",
+"page": 50,
+"text": "The umpire determines any matter in dispute between teams, whether or not the matter is covered by the rules."
+},
+{
+"rule": "C10",
+"title": "Umpires",
+"letter": "c",
+"page": 50,
+"text": "An umpire may intervene at any time during a competition, and give directions concerning the placement of stones, the conduct of players and adherence to the rules."
+},
+{
+"rule": "C10",
+"title": "Umpires",
+"letter": "d",
+"page": 50,
+"text": "The Chief Umpire, when authorised, may intervene at any time in any game and give such directions concerning the conduct of the game as is considered proper."
+},
+{
+"rule": "C10",
+"title": "Umpires",
+"letter": "e",
+"page": 50,
+"text": "An umpire may delay a game for any reason and determine the length of the delay."
+},
+{
+"rule": "C10",
+"title": "Umpires",
+"letter": "f",
+"page": 50,
+"text": "All matters pertaining to the rules are adjudicated by an umpire. In the event that there is an appeal against an umpire's decision, the decision of the Chief Umpire (or in their absence the official delegated to act as Chief Umpire) is final."
+},
+{
+"rule": "C10",
+"title": "Umpires",
+"letter": "g",
+"page": 50,
+"text": "The Chief Umpire may eject any team member from a game for what is considered to be unacceptable conduct or language. The ejected person must leave the competition area and take no further part in that game. When a player is ejected from a game, an alternate player may not be used in that game, for that player and the team will immediately forfeit the game."
+},
+{
+"rule": "C10",
+"title": "Umpires",
+"letter": "h",
+"page": 50,
+"text": "The Chief Umpire may recommend to the curling organisation having jurisdiction the disqualification, or suspension, of any player or team official from present or future competitions."
+},
+{
+"rule": "MS",
+"title": "Minimum Standards",
+"letter": "1",
+"page": 51,
+"text": "Curling Season: A minimum of three months."
+},
+{
+"rule": "MS",
+"title": "Minimum Standards",
+"letter": "2",
+"page": 51,
+"text": "Standard of Play: World Curling may judge if the standard of play of a Member Association is adequate to enter the World Curling Championships."
+},
+{
+"rule": "MS",
+"title": "Minimum Standards",
+"letter": "3",
+"page": 51,
+"text": "Qualification: No Member Association, whose Annual Subscription and arrears to World Curling are not paid by 1 September of any year, is eligible to enter the World Curling Championships the following year."
+},
+{
+"rule": "EL",
+"title": "Eligibility",
+"letter": "1",
+"page": 51,
+"text": "For an athlete to be eligible to compete in any World Curling governed event, they must have: • A passport of the country they are representing • or, if that country (Member Association / NOC / NPC) allows, have a parent or grandparent from that country • or have a minimum of 2 years consecutive residency in that country prior to the start of the event Proof with submitting official papers (passport copy, birth certificate or an official residency confirmation) is required. (Exception: athletes who have played in a World Curling event prior to the implementation of this rule in July 2024, are allowed to keep representing that Member Association in future events)."
+},
+{
+"rule": "EL",
+"title": "Eligibility",
+"letter": "2",
+"page": 51,
+"text": "An Association’s team is made up of curlers who are bona fide members of that Association and who fulfil the eligibility criteria for playing for that Association. 52"
+},
+{
+"rule": "EL",
+"title": "Eligibility",
+"letter": "3",
+"page": 52,
+"text": "If an athlete has represented a country in any World Curling competition or any other International event (e.g. Olympic / Youth Olympic Games, Paralympic Games, University Games) that athlete may not represent another country in any World Curling competition until the athlete fulfils one of the above criteria AND a period of two consecutive years has elapsed."
+},
+{
+"rule": "EL",
+"title": "Eligibility",
+"letter": "4",
+"page": 52,
+"text": "This eligibility does not apply to competing in the Olympic / Paralympic Winter Games, which are governed by the regulations of the International Olympic / Paralympic Committee."
+},
+{
+"rule": "EL",
+"title": "Eligibility",
+"letter": "5",
+"page": 52,
+"text": "The World Curling Board shall resolve any dispute relating to the determination of the World Curling Member Association that an athlete may represent in a World Curling competition."
+},
+{
+"rule": "EL",
+"title": "Eligibility",
+"letter": "6",
+"page": 52,
+"text": "To be eligible to play in any World Curling Junior events, a player must be no less than 12 years of age and less than 21 years of age by the end of the 30th day of June preceding the event. For all other events, with the exception of WSCC which is regulated below in (h), a player must be no less than 16 years of age by the end of the 30th day of June preceding the event. (Exception: athletes who have played in a World Curling event prior to the implementation of this rule in July 2024, must be no less than 14 years of age on the 30th of June preceding the event. This does not include previous participation in a World Curling Junior event)."
+},
+{
+"rule": "EL",
+"title": "Eligibility",
+"letter": "7",
+"page": 52,
+"text": "To be eligible to play in the World Senior Curling Championships (WSCC) and qualifying events, a player must be not less than 50 years of age by the end of the 30th day of June of the year immediately preceding the year in which the championship is to take place."
+},
+{
+"rule": "EL",
+"title": "Eligibility",
+"letter": "8",
+"page": 52,
+"text": "To be eligible to play in the World Wheelchair Curling Championships (WWhCC & WWhMDCC) and qualifying events, a player must fulfil the eligibility criteria as per the World Curling Classification rules."
+},
+{
+"rule": "EL",
+"title": "Eligibility",
+"letter": "9",
+"page": 52,
+"text": "To be eligible to be a team official at any World Curling competition, an official must be not less than 16 years of age by the end of the 30th day of June of the year immediately preceding the year in which the competition is to take place."
+}
+]

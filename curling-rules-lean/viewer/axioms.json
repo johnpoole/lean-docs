@@ -1,0 +1,39 @@
+{
+ "lean": "4.36.0",
+ "axioms": {
+  "catalogue_size": [],
+  "count_firm": [],
+  "count_may": [],
+  "count_plain": [],
+  "count_must_and_shall": [],
+  "count_forfeit": [],
+  "letters_run_in_order": [],
+  "dangling_count": [],
+  "contents_pages_are_right": [],
+  "two_conversions_disagree": [],
+  "substitution_tables_add_up": [],
+  "reduction_is_a_fair_share_except_in_ten_end_games": [],
+  "lsd_table_is_feasible": [],
+  "no_slack_with_four_games": [],
+  "scoring_is_worded_two_ways": [],
+  "no_tick_zone_is_used_but_not_defined": [],
+  "house_and_hack_fit_the_smallest_sheet": [],
+  "at_most_one_team_scores": [
+   "propext",
+   "Quot.sound"
+  ],
+  "equal_closest_stones_blank_the_end": [
+   "propext",
+   "Quot.sound"
+  ],
+  "the_two_wordings_differ_on_a_biter": [],
+  "blank_ends_differ_between_the_games": [],
+  "the_late_table_follows_from_one_rule": [],
+  "competition_start_rule_is_stricter": [
+   "propext",
+   "Quot.sound"
+  ],
+  "r16b_sentences_disagree_if_read_literally": [],
+  "free_guard_zone_restricts_the_first_team_more": []
+ }
+}

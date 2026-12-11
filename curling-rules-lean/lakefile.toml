@@ -1,0 +1,5 @@
+name = "Curling"
+defaultTargets = ["Curling"]
+
+[[lean_lib]]
+name = "Curling"
