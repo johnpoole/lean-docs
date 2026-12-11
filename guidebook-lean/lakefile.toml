@@ -1,0 +1,5 @@
+name = "Guidebook"
+defaultTargets = ["Guidebook"]
+
+[[lean_lib]]
+name = "Guidebook"

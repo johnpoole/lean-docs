@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>North Star Lean results</title>
+<meta name="claude:search" content="An interactive viewer for a Lean 4 formalization of Canada's North Star foreign policy document. It shows every catalogued commitment as a dot by page, which results Lean proved, and which results depend on outside assumptions. A proof-results dashboard with a dot strip, a dependency diagram and a table view.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one reading column, summary first, then the commitments strip, then results and what they rest on. */
+:root{--bg:#f4f6f8;--panel:#ffffff;--ink:#16202b;--muted:#5a6876;--line:#d5dce3;--accent:#1b64be;
+  --plain:#8a97a5;--cond:#257de0;--neg:#f47230;--good:#0aac23;--warn:#b76e00;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#12171d;--panel:#1a222b;--ink:#e8edf2;--muted:#9aa7b4;--line:#33404d;--accent:#6aabf1;--plain:#748290;--cond:#338ced;--neg:#e76624;--good:#0aac23;--warn:#fbb315}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#12171d;--panel:#1a222b;--ink:#e8edf2;--muted:#9aa7b4;--line:#33404d;--accent:#6aabf1;--plain:#748290;--cond:#338ced;--neg:#e76624;--good:#0aac23;--warn:#fbb315}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--sans)}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 56px;display:flex;flex-direction:column;gap:28px}
+h1,h2,h3{text-wrap:balance;margin:0;font-weight:600}
+h2{font-size:1.25rem}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px}
+.muted{color:var(--muted)} .mono{font-family:var(--mono);font-size:.85em}
+button{font:inherit;color:inherit} :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.head{display:flex;flex-direction:column;gap:10px}
+.head h1{font-size:1.75rem;line-height:1.2}
+.status{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:.85rem;background:var(--panel)}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:var(--good)}
+.caveat{border-left:3px solid var(--warn);padding:2px 0 2px 12px;max-width:65ch}
+</style>
+<header class="head">
+  <h1 id="title">North Star in Lean</h1>
+  <div class="muted" id="subtitle"></div>
+  <div class="status" id="status"></div>
+  <p class="caveat" id="caveat" style="margin:0"></p>
+</header>
+
+<style>
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.tile b{font-size:2rem;line-height:1.1;font-weight:600;font-variant-numeric:tabular-nums}
+.tile span{font-size:.9rem;color:var(--muted)}
+</style>
+<section class="tiles" id="tiles" aria-label="Headline counts"></section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.filters button{border:1px solid var(--line);background:var(--panel);border-radius:4px;padding:4px 10px;cursor:pointer;font-size:.9rem}
+.filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.85rem;color:var(--muted);margin-bottom:4px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+#strip{width:100%;display:block}
+#strip text{fill:var(--muted);font:12px var(--sans)}
+#strip .mark{cursor:pointer;stroke:var(--panel);stroke-width:2}
+#strip .mark.off{opacity:.15}
+#strip .mark.sel{stroke:var(--ink);stroke-width:2.5}
+#strip .ring{fill:none;stroke:var(--ink);stroke-width:1.5;pointer-events:none}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;border-radius:4px;font-size:.85rem;max-width:300px;z-index:5;display:none}
+.detail{border-top:1px solid var(--line);margin-top:12px;padding-top:12px;display:flex;flex-direction:column;gap:6px}
+.detail q{font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);border-radius:4px;padding:1px 8px;font-size:.8rem}
+.chip.out{border-style:dashed;border-color:var(--warn)}
+details summary{cursor:pointer;color:var(--accent);margin-top:12px}
+.tablewrap{overflow-x:auto;margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:500;white-space:nowrap}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+</style>
+<section class="panel">
+  <h2>Every commitment, by page</h2>
+  <p class="muted" style="margin:4px 0 0;max-width:65ch">One mark per commitment, stacked on the page where it appears. Grey marks are plain promises. Select a mark to read it.</p>
+  <div class="filters" id="filters" role="group" aria-label="Filter commitments"></div>
+  <div class="legend" id="legend"></div>
+  <svg id="strip" role="img" aria-label="Commitments by page"></svg>
+  <div class="detail" id="detail" aria-live="polite"></div>
+  <details>
+    <summary>Show all commitments as a table</summary>
+    <div class="tablewrap"><table id="table"></table></div>
+  </details>
+</section>
+
+<style>
+.results{display:flex;flex-direction:column;gap:20px}
+.part h3{font-size:1rem;margin-bottom:2px}
+.part+.part{margin-top:22px}
+.rows{display:flex;flex-direction:column;margin-top:8px}
+.row{display:grid;grid-template-columns:22px 1fr;gap:4px 10px;padding:10px 6px;border-top:1px solid var(--line);cursor:pointer;border-radius:4px}
+.row:hover,.row.on{background:color-mix(in srgb,var(--accent) 9%,transparent)}
+.row .ck{color:var(--good);font-weight:600}
+.row .meta{grid-column:2;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.8rem;color:var(--muted)}
+</style>
+<section class="panel results">
+  <div>
+    <h2>What Lean proved</h2>
+    <p class="muted" style="margin:4px 0 0;max-width:65ch">Each line is a theorem the build checked. Dashed chips are outside assumptions the result needs. Select a line to see what it rests on in the diagram below.</p>
+  </div>
+  <div id="parts"></div>
+</section>
+
+<style>
+#deps{width:100%;display:block}
+#deps text{font:13px var(--sans);fill:var(--ink)}
+#deps .lnk{fill:none;stroke:var(--line);stroke-width:1.5}
+#deps .lnk.on{stroke:var(--accent);stroke-width:2.5}
+#deps .lnk.dim,#deps g.dim{opacity:.2}
+#deps rect{fill:var(--panel);stroke:var(--line)}
+#deps g.assume rect{stroke:var(--warn);stroke-dasharray:5 3}
+#deps g.on rect{stroke:var(--accent);stroke-width:2;stroke-dasharray:none}
+#deps g{cursor:pointer}
+.atext{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.atext div{border-left:3px dashed var(--warn);padding-left:12px;max-width:70ch}
+</style>
+<section class="panel">
+  <h2>What each result rests on</h2>
+  <p class="muted" style="margin:4px 0 8px;max-width:65ch">Left: where the premises come from. Right: results. A result linked to a dashed box holds only if that outside assumption is added.</p>
+  <svg id="deps" role="img" aria-label="Which results depend on which premises"></svg>
+  <div class="atext" id="atext"></div>
+</section>
+
+<style>
+.foot{font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:6px;max-width:75ch}
+</style>
+<footer class="foot" id="foot"></footer>
+
+</main>
+<div class="tip" id="tip"></div>
+
+<!-- TEMPLATE DATA: replace this one JSON block to show another Lean project. -->
+<script type="application/json" id="lean-data">__DATA__</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+const D = JSON.parse(document.getElementById('lean-data').textContent);
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const FORM = { plain: {label: 'Plain promise', color: 'var(--plain)', sym: d3.symbolCircle},
+               conditional: {label: 'Conditional', color: 'var(--cond)', sym: d3.symbolDiamond},
+               negation: {label: 'Negative', color: 'var(--neg)', sym: d3.symbolSquare} };
+
+// Header
+$('title').textContent = D.meta.title;
+$('subtitle').textContent = D.meta.subtitle;
+const st = $('status');
+const p1 = el('span', 'pill'); p1.append(el('span', 'dot'), document.createTextNode(D.meta.buildStatus)); st.append(p1);
+D.meta.pills.forEach(t => st.append(el('span', 'pill', t)));
+$('caveat').textContent = D.meta.caveat;
+
+// Tiles
+D.tiles.forEach(t => { const d = el('div', 'tile'); d.append(el('b', null, t.value), el('span', null, t.label)); $('tiles').append(d); });
+
+// ---------- Commitments strip ----------
+const E = D.entries;
+const FILTERS = [
+  {id: 'all', label: 'All', test: () => true},
+  {id: 'structured', label: 'Conditional or negative', test: e => e.form !== 'plain'},
+  {id: 'measurable', label: 'States a number or date', test: e => e.number || e.date},
+  {id: 'counterpart', label: 'Names a counterpart', test: e => e.counterpart}
+];
+let activeFilter = FILTERS[0], selected = E.find(e => e.n === D.defaultEntry) || E[0];
+FILTERS.forEach(f => {
+  const b = el('button', null, `${f.label} (${E.filter(f.test).length})`);
+  b.type = 'button'; b.setAttribute('aria-pressed', f === activeFilter);
+  b.onclick = () => { activeFilter = f; [...$('filters').children].forEach(c => c.setAttribute('aria-pressed', c === b)); drawStrip(); };
+  $('filters').append(b);
+});
+Object.values(FORM).forEach(f => {
+  const s = el('span');
+  s.innerHTML = `<svg width="16" height="16" viewBox="-8 -8 16 16"><path d="${d3.symbol(f.sym, 90)()}" fill="${f.color}"/></svg>`;
+  s.append(f.label); $('legend').append(s);
+});
+{ const s = el('span'); s.innerHTML = '<svg width="18" height="18" viewBox="-9 -9 18 18"><circle r="7.5" fill="none" stroke="var(--ink)" stroke-width="1.5"/></svg>'; s.append('States a number or date'); $('legend').append(s); }
+
+const pages = d3.range(1, d3.max(E, e => e.page) + 1);
+const byPage = d3.group(E, e => e.page);
+const maxStack = d3.max(pages, p => (byPage.get(p) || []).length);
+const tip = $('tip');
+function showTip(ev, e) {
+  tip.textContent = `p.${e.page} · ${FORM[e.form].label}: ${e.quote}`;
+  tip.style.display = 'block';
+  const w = tip.offsetWidth, x = Math.min(window.innerWidth - w - 8, Math.max(8, ev.clientX + 12));
+  tip.style.left = x + 'px'; tip.style.top = (ev.clientY + 14) + 'px';
+}
+function drawStrip() {
+  const svg = d3.select('#strip'), W = $('strip').clientWidth || 600;
+  const m = {l: 8, r: 8, t: 10, b: 34};
+  const step = (W - m.l - m.r) / pages.length, r = Math.max(4, Math.min(8, step / 2 - 2)), dy = r * 2 + 3;
+  const H = m.t + maxStack * dy + m.b;
+  svg.attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).selectAll('*').remove();
+  const x = p => m.l + (p - 0.5) * step, base = H - m.b;
+  svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', base + 4).attr('y2', base + 4).attr('stroke', 'var(--line)');
+  const every = step < 26 ? 2 : 1;
+  svg.selectAll('text.pg').data(pages.filter(p => (p - 1) % every === 0)).join('text').attr('class', 'pg')
+    .attr('x', x).attr('y', base + 19).attr('text-anchor', 'middle').text(p => p);
+  svg.append('text').attr('x', W / 2).attr('y', H - 2).attr('text-anchor', 'middle').text('Page of the document');
+  const pos = e => { const i = byPage.get(e.page).indexOf(e); return [x(e.page), base - r - 2 - i * dy]; };
+  const g = svg.selectAll('g.e').data(E).join('g').attr('class', 'e').attr('transform', e => `translate(${pos(e)})`);
+  g.append('path').attr('class', e => 'mark' + (activeFilter.test(e) ? '' : ' off') + (e === selected ? ' sel' : ''))
+    .attr('d', e => d3.symbol(FORM[e.form].sym, Math.PI * r * r * (e.form === 'plain' ? 0.9 : 1.05))())
+    .attr('fill', e => FORM[e.form].color).attr('tabindex', 0).attr('role', 'button')
+    .attr('aria-label', e => `Page ${e.page}, ${FORM[e.form].label}: ${e.quote}`)
+    .on('mousemove', showTip).on('mouseleave', () => tip.style.display = 'none')
+    .on('click', (ev, e) => { selected = e; drawStrip(); showDetail(); })
+    .on('keydown', (ev, e) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); selected = e; drawStrip(); showDetail(); } });
+  g.filter(e => (e.number || e.date) && activeFilter.test(e)).append('circle').attr('class', 'ring').attr('r', r + 2.5);
+}
+function showDetail() {
+  const e = selected, d = $('detail'); d.textContent = '';
+  d.append(el('div', 'muted', `Entry ${e.n} of ${E.length} · page ${e.page}`));
+  d.append(el('q', null, e.quote));
+  const c = el('div', 'chips');
+  c.append(el('span', 'chip', FORM[e.form].label + (e.alsoNegation ? ' with a negation' : '')));
+  if (e.number) c.append(el('span', 'chip', 'States a number'));
+  if (e.date) c.append(el('span', 'chip', 'States a date'));
+  if (e.counterpart) c.append(el('span', 'chip', 'Names a counterpart'));
+  if (!e.will) c.append(el('span', 'chip', 'Not phrased with "will"'));
+  d.append(c);
+}
+// Table view
+{ const t = $('table');
+  t.innerHTML = '<thead><tr><th>#</th><th>Page</th><th>Quote</th><th>Form</th><th>Number or date</th><th>Counterpart</th></tr></thead>';
+  const tb = el('tbody');
+  E.forEach(e => { const tr = el('tr');
+    tr.append(el('td', 'n', e.n), el('td', 'n', e.page), el('td', null, e.quote), el('td', null, FORM[e.form].label),
+              el('td', null, (e.number || e.date) ? 'Yes' : ''), el('td', null, e.counterpart ? 'Yes' : ''));
+    tb.append(tr); });
+  t.append(tb); }
+
+// ---------- Results ----------
+const inputById = new Map(D.inputs.map(i => [i.id, i]));
+let activeResult = null;
+D.parts.forEach(part => {
+  const wrap = el('div', 'part');
+  wrap.append(el('h3', null, part.title), el('div', 'muted', part.note));
+  const rows = el('div', 'rows');
+  D.results.filter(r => r.part === part.id).forEach(r => {
+    const row = el('div', 'row'); row.tabIndex = 0; row.dataset.id = r.id;
+    row.append(el('span', 'ck', '✓'), el('span', null, r.text));
+    const meta = el('div', 'meta');
+    meta.append(el('span', 'mono', r.name));
+    r.uses.filter(u => inputById.get(u).kind === 'assumption').forEach(u => meta.append(el('span', 'chip out', 'Needs ' + inputById.get(u).short)));
+    meta.append(el('span', null, r.axioms == null ? 'Lean axioms: not printed' : r.axioms.length ? 'Lean axioms: ' + r.axioms.join(', ') : 'Lean axioms: none'));
+    row.append(meta);
+    const pick = () => { activeResult = activeResult === r.id ? null : r.id; markActive(); };
+    row.onclick = pick; row.onkeydown = ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); pick(); } };
+    rows.append(row);
+  });
+  wrap.append(rows); $('parts').append(wrap);
+});
+
+// ---------- Dependency diagram ----------
+function wrapText(sel, width) {
+  sel.each(function() {
+    const t = d3.select(this), words = t.text().split(/\s+/), x = t.attr('x'); let line = [], n = 0;
+    t.text(null); let ts = t.append('tspan').attr('x', x).attr('dy', 0);
+    for (const w of words) { line.push(w); ts.text(line.join(' '));
+      if (ts.node().getComputedTextLength() > width && line.length > 1) { line.pop(); ts.text(line.join(' ')); line = [w]; ts = t.append('tspan').attr('x', x).attr('dy', 16).text(w); n++; } }
+    t.attr('data-lines', n + 1);
+  });
+}
+function drawDeps() {
+  const svg = d3.select('#deps'), W = $('deps').clientWidth || 600;
+  svg.selectAll('*').remove();
+  const narrow = W < 560, lw = narrow ? W * 0.34 : 230, rw = narrow ? W * 0.52 : Math.min(420, W - lw - 120);
+  const lx = 2, rx = W - rw - 2, pad = 9, gap = 10;
+  function column(items, x, w, label, cls) {
+    let y = 4; const boxes = new Map();
+    items.forEach(it => {
+      const g = svg.append('g').attr('class', cls(it)).attr('data-id', it.id);
+      const rect = g.append('rect').attr('x', x).attr('y', y).attr('width', w).attr('rx', 4);
+      const t = g.append('text').attr('x', x + pad).attr('y', y + pad + 12).text(label(it)).call(wrapText, w - pad * 2);
+      const h = pad * 2 + 16 * (+t.attr('data-lines'));
+      rect.attr('height', h); boxes.set(it.id, {x, y, w, h, g}); y += h + gap;
+      g.on('click', () => { activeResult = it.resultId ? (activeResult === it.id ? null : it.id) : null; markActive(); });
+    });
+    return {boxes, height: y};
+  }
+  const L = column(D.inputs, lx, lw, i => i.label, i => i.kind === 'assumption' ? 'in assume' : 'in');
+  const R = column(D.results.map(r => ({...r, resultId: true})), rx, rw, r => r.short, () => 'res');
+  const off = Math.max(0, (R.height - L.height) / 2);
+  L.boxes.forEach(b => { b.y += off; b.g.attr('transform', `translate(0,${off})`); });
+  const H = Math.max(L.height + off, R.height);
+  svg.attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
+  const links = svg.insert('g', ':first-child');
+  D.results.forEach(r => r.uses.forEach(u => {
+    const a = L.boxes.get(u), b = R.boxes.get(r.id), x1 = a.x + a.w, y1 = a.y + a.h / 2, x2 = b.x, y2 = b.y + b.h / 2, mx = (x1 + x2) / 2;
+    links.append('path').attr('class', 'lnk').attr('data-r', r.id).attr('data-u', u).attr('d', `M${x1},${y1}C${mx},${y1} ${mx},${y2} ${x2},${y2}`);
+  }));
+  markActive();
+}
+function markActive() {
+  document.querySelectorAll('.row').forEach(n => n.classList.toggle('on', n.dataset.id === activeResult));
+  const r = D.results.find(x => x.id === activeResult), svg = d3.select('#deps');
+  svg.selectAll('.lnk').classed('on', function() { return r && this.dataset.r === r.id; }).classed('dim', function() { return r && this.dataset.r !== r.id; });
+  svg.selectAll('g.res').classed('on', function() { return r && this.dataset.id === r.id; }).classed('dim', function() { return r && this.dataset.id !== r.id; });
+  svg.selectAll('g.in').classed('on', function() { return r && r.uses.includes(this.dataset.id); }).classed('dim', function() { return r && !r.uses.includes(this.dataset.id); });
+}
+D.inputs.filter(i => i.kind === 'assumption').forEach(i => { const d = el('div'); d.append(el('strong', null, i.short + '. '), document.createTextNode(i.text)); $('atext').append(d); });
+D.footnotes.forEach(t => $('foot').append(el('div', null, t)));
+
+drawStrip(); showDetail();
+(document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(drawDeps);
+let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { drawStrip(); drawDeps(); }, 120); });
+</script>
+</body>
+</html>
