@@ -68,7 +68,55 @@ def data(BUILT):
  footnotes=[
   "Where the data comes from: the policy list is the table in viewer/table.py, which also generates Guidebook/Catalogue.lean. A script checked that every quote appears in the PDF text. The plain-language wording of each result was written by hand.",
   "The proved status and axiom lists come from the lake build log for this project, saved in viewer/axioms.json.",
-  "To reuse this page for another Lean project, replace the JSON block marked TEMPLATE DATA."])
+  "To reuse this page for another Lean project, replace the JSON block marked TEMPLATE DATA."],
+ plain=dict(
+  title="The Guidebook for Great Communities: what a line-by-line check found",
+  lead=f"The Guidebook for Great Communities is a planning document the City of Calgary proposed in March 2020. This page reports a mechanical check of it: every one of its {ST['N']} lettered policies (called rules on this page) was pulled out, sorted by how firm it is, and tested for places where the document disagrees with itself.",
+  statusOk="All the checks below were run by computer and passed.",
+  statusWait="The computer checks have not been run yet. Treat everything below as provisional.",
+  short=[
+   f"Very little of the Guidebook is a firm requirement. {ST['strict']} of {ST['N']} rules use “shall”, “must” or “require”. {ST['shouldOnlyClass']} say “should”, which the Guidebook says can be set aside where a rule is not reasonable, practical or feasible.",
+   f"{ST['undefinedStrictReading']} rules use wording such as “may”, “encouraged” or “consider”. The Guidebook does not say how firm those are.",
+   "The check found a few loose ends: two references to rules that do not exist, introductions that sound firmer than the rules under them, and one rule that can be read two ways.",
+   "This is a check of wording and numbers. It says nothing about whether the Guidebook is a good one."],
+  kindsTitle="How firm are the rules?",
+  kindsNote="The Guidebook says what its own words mean in policy 4.4. Every rule was sorted by the strongest of those words it uses.",
+  kinds=[dict(form="mandatory", label="say “shall”, “must” or “require”", explain="Required. The Guidebook says these apply in every situation, without exception."),
+         dict(form="should", label="say “should”", explain="Expected. These apply unless it is clearly shown that the rule is not reasonable, practical or feasible."),
+         dict(form="other", label="use neither", explain="They say “may”, “encouraged”, “consider” or give a bare instruction. The Guidebook does not say how firm these are.")],
+  issuesNote="None of these is a contradiction between two rules. They are places where the document is inconsistent or unclear.",
+  findings=[
+   dict(title="Two references point to rules that do not exist",
+        text="The text cites “policies 2.32” and “policies 2.31”. Chapter 2 ends at 2.30. The other 37 references to rule numbers lead to real rules.",
+        where="Pages 58 and 78"),
+   dict(title="Introductions sound firmer than the rules under them",
+        text=f"In {IST['weaker']} places an introduction says something “must” happen or is “required”, and the rule on the same subject says “should”. The Guidebook says the rule wins, so those requirements are not firm. One more requirement in an introduction has no rule at all."),
+   dict(title="The word “will” could change the count",
+        text=f"The Guidebook lists “will” beside “shall” and “must” as a word with no exceptions. {ST['will']} rules use “will”, mostly to describe an area and not to give an order. Taken literally, the number of firm rules rises from {ST['strict']} to {ST['literal']}.",
+        where="Policy 4.4 n"),
+   dict(title="One rule can be read two ways",
+        text="The rule on approving buildings taller than their height limit strings its conditions together with both “or” and “and”. The two ways of reading it give different answers for a building that has site constraints and nothing else.",
+        where="Policy 2.27 a"),
+   dict(title="One rule is worded more widely than the lists beside it",
+        text="A rule says the Commercial Flex label applies to Neighbourhood Commercial areas, which would take in the Local kind. The lists and the summary chart limit it to Major and Minor.",
+        where="Policy 2.17 a and Figure 30"),
+   dict(title="Two worked examples do not follow the rules",
+        text="Of eight examples in Appendix 1, one puts a vehicle-oriented label on a high-activity area, where the rule says lower activity, and one names a category that is not among the fourteen. The appendix is not a binding part of the document.",
+        where="Appendix 1"),
+   dict(ok=True, title="The chart of which label applies where agrees with the text",
+        text="The category pages, the label pages and the summary chart all agree on which labels can be attached to which kinds of area."),
+   dict(ok=True, title="Height limits are consistent",
+        text="The five height bands leave no gap between 1 and 100 storeys, the top two meet at 26 and 27 without overlapping, and each figure is the same wherever it appears."),
+   dict(ok=True, title="Transit distances add up",
+        text="The 300 metre inner zone and the 300 metre outer zone add up to the 600 metres used elsewhere.")],
+  limits=[
+   "It checks wording and numbers, not meaning. Two rules can pull against each other in practice without using words a computer would flag.",
+   "Most rules say “should” or something looser. Loosely worded rules rarely contradict each other on paper, so finding no contradiction is weak evidence that the document is coherent.",
+   "The checking program (Lean) confirms the counting and comparing were done correctly. It cannot confirm that each rule was read off the page correctly. Which words each rule uses, and which introduction goes with which rule, were recorded by hand.",
+   "Which kinds of check to run was chosen by the AI that did this work, not by the City and not by the person who asked for it."],
+  lookupTitle="Look up a rule",
+  lookupNote="Type a word or a rule number to see a short quote from matching rules and how firm each one is.",
+  lookupPlaceholder="For example: parking, heritage, 2.14"))
 
 TITLE = 'Guidebook Lean results'
 SEARCH = "An interactive viewer for a Lean 4 formalization of Calgary's Guidebook for Great Communities. It shows every lettered policy as a mark by policy section, sorted by whether it applies without exception, and lists the consistency checks Lean ran. A proof-results dashboard with a dot strip, a dependency diagram and a table view."

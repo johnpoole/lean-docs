@@ -13,6 +13,10 @@ Each project supplies <project>/viewer/viewer_data.py with:
     TITLE   - the page title
     SEARCH  - a short description of the page
     data(built) -> dict   - everything the template shows
+
+If the data has a "plain" key, the page gets a second view written for
+readers who do not know Lean, with a switch between the two, and the script
+also writes viewer/plain.html, which opens on that view.
 """
 import importlib.util, io, contextlib, json, os, re, sys
 
@@ -56,8 +60,12 @@ def main():
         r['axioms'] = rec['axioms'].get(r['name']) if built else None
     html = open(os.path.join(ROOT, 'tools', 'template.html'), encoding='utf-8').read()
     html = html.replace('__TITLE__', mod.TITLE).replace('__SEARCH__', mod.SEARCH)
-    html = html.replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
-    open(os.path.join(vdir, 'index.html'), 'w', encoding='utf-8').write(html)
+    def page(d):
+        return html.replace('__DATA__', json.dumps(d, ensure_ascii=False).replace('</', '<\\/'))
+    open(os.path.join(vdir, 'index.html'), 'w', encoding='utf-8').write(page(data))
+    if data.get('plain'):      # the same page, opening on the plain-language view
+        data['meta']['defaultView'] = 'plain'
+        open(os.path.join(vdir, 'plain.html'), 'w', encoding='utf-8').write(page(data))
     missing = [r['name'] for r in data['results'] if built and r['axioms'] is None]
     print(f"wrote {os.path.relpath(os.path.join(vdir, 'index.html'), ROOT)}: {len(data['entries'])} entries, built = {built}")
     if missing:

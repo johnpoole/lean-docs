@@ -1,0 +1,24 @@
+{
+ "lean": "4.36.0",
+ "axioms": {
+  "catalogue_size": [],
+  "count_must": [],
+  "count_should": [],
+  "count_may": [],
+  "count_no_defined_word": [],
+  "count_must_and_should": [],
+  "count_must_with_condition": [],
+  "sections_not_starting_at_a": [],
+  "dangling_count": [],
+  "skeletal_roads_cites_two_maps": [],
+  "two_areas_have_two_names": [],
+  "minimum_density_agrees": [],
+  "scales_overlap_as_worded": [],
+  "park_target_is_below_the_policy": [],
+  "indicators_move_one_way": [],
+  "one_pair_differs_in_strength": [
+   "propext"
+  ],
+  "intro_must_without_must_policy": []
+ }
+}

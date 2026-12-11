@@ -1,0 +1,99 @@
+# The Calgary Plan in Lean
+
+A Lean 4 formalization of *The Calgary Plan*, Draft, May 2026 (City of
+Calgary's proposed Municipal Development Plan; 96-page PDF dated 2026-05-20).
+
+## Scope, and what the formalizer chose
+
+This is a neutral pass. No question was picked in advance. The unit is the
+document's own: one catalogue entry per lettered policy, 2.1.1 a to 5.3.2 b.
+
+Chosen by the formalizer (Claude), not by the document or by John:
+
+- sorting each policy by the first of must, should or may that it uses;
+- the kinds of mechanical check in `CalgaryPlan/Checks.lean`;
+- the 60% shared-words threshold for "near-identical" policies;
+- the list of conditional phrases ("where feasible", "if applicable", ...).
+
+There is no targeted or assumption-based material in this project.
+
+## Status
+
+Built with Lean 4.36.0 in the Linux sandbox on the laptop
+(`tools/local_build.sh calgary-plan-lean`): build completed successfully.
+One headline theorem uses `propext`; the rest use no axioms.
+
+## What Lean checks, and what it does not
+
+Lean checks that the counts and comparisons follow from the catalogue and the
+typed figures. It does not check that the catalogue matches the PDF.
+
+- **By script:** finding the policies (`viewer/extract.py`, from word
+  positions, because the two-column layout and DRAFT watermark scramble plain
+  text extraction); coding their wording and checking every quote against the
+  PDF text (`viewer/verify.py`); finding cross-references, name variants,
+  near-identical pairs and unlettered "must" sentences (`viewer/cp_lean.py`).
+  A completeness check confirms each of the 47 sections holds exactly its
+  expected run of letters.
+- **By hand:** the section titles and expected letter ranges; the stated
+  numbers in Checks section 3 (densities, distances, storeys, indicators);
+  which section each unlettered "must" sentence introduces.
+- **Read but not formalized:** the narrative text, figures, maps and the
+  glossary, other than the items listed below. OCR was compared with the
+  extracted text; the only text the extraction missed is on map and figure
+  pages.
+
+## Results
+
+Catalogue (`CalgaryPlan/Catalogue.lean`):
+
+| Theorem | Result |
+| --- | --- |
+| `catalogue_size`, `section_count` | 406 lettered policies in 47 sections (164, 110, 57 and 75 in Chapters 2 to 5) |
+| `count_must` | 48 lead with "must" |
+| `count_should` | 318 lead with "should" |
+| `count_may` | 36 lead with "may" |
+| `count_no_defined_word` | 4 use none of the three: 2.2.5 n, 2.3.4 g, 5.1.1 j, 5.1.1 o |
+| `count_must_and_should` | 4 use both: 3.1.3 j, 4.6 e, 5.1.1 d, 5.1.4 a |
+| `count_must_with_condition` | 4 "must" policies carry a conditional phrase: 4.6 e, 5.1.1 e, 5.1.2 a, 5.1.4 d |
+| `count_should_with_condition` | 18 "should" policies carry one |
+| `letters_run_in_order`, `sections_not_starting_at_a` | no letter is skipped; one section, 2.2.5, starts at g and not a |
+
+Checks (`CalgaryPlan/Checks.lean`):
+
+| Theorem | Result |
+| --- | --- |
+| `dangling_count` | of 28 cross-references, 2 do not resolve in the file: both cite Appendix A (page 5), which the PDF does not contain |
+| `skeletal_roads_cites_two_maps` | the glossary entry for skeletal roads cites "Map 5 6" |
+| `two_areas_have_two_names` | "Light Activity" (9 uses) is also "Low Activity" (3); "Industrial – Mixed" (10) is also "Industrial – Mixed Use" (1) |
+| `six_areas_add_up` | page 14's "six land use and built form areas" matches the 4 + 2 it names |
+| `minimum_density_agrees`, `station_distance_agrees`, `building_scales_agree`, `park_distance_agrees` | figures stated in more than one place agree |
+| `no_gap_in_scales`, `scales_overlap_as_worded` | building scales cover every height; as worded the first four overlap |
+| `park_target_is_below_the_policy` | 4.1 c says parks within 400 m of all housing units; the 2050 indicator target is 75% |
+| `indicators_move_one_way` | each indicator moves one way from baseline to 2030 to its later target |
+| `near_identical_pairs`, `one_pair_differs_in_strength` | 24 near-identical pairs; one differs in strength (5.1.4 e "must not", 5.1.4 h "should not") |
+| `unlettered_must_count`, `intro_must_without_must_policy` | 11 "must" sentences outside lettered policies; two introduce sections with no "must" policy (2.1.2, 4.1) |
+
+## Limits
+
+- 318 of 406 policies say "should". Loosely worded text rarely contradicts
+  itself formally, so the absence of a contradiction here is weak evidence.
+- No general contradiction search was run. Policies were compared only where
+  their wording is near-identical or they state the same number.
+- Quotes are the opening words of each policy, not the full text.
+- Maps were not checked. Appendix A was not available.
+- Observed but not in Lean: the 50% redeveloping-area housing target appears
+  in an introduction (page 10) and in the indicator table (page 80) but in no
+  lettered policy; the rental market indicator's target on page 80 reads
+  "Vacancy trending significantly above" and stops there.
+
+## Files
+
+- `CalgaryPlan/Catalogue.lean`, `CalgaryPlan/Checks.lean`: generated; do not edit by hand.
+- `viewer/extracted.json`: the catalogue table (full policy text).
+- `viewer/calgary-plan-text.txt`: the PDF text used to verify quotes.
+- `viewer/index.html`: the results page; `viewer/plain.html` opens on the plain-language view.
+
+To regenerate: `python viewer/extract.py words.tsv` (needs `pdftotext -tsv`
+output from the PDF), `python viewer/cp_lean.py`, build, then
+`python tools/build_viewer.py calgary-plan-lean build.log`.

@@ -9,3 +9,4 @@ scripts.
 | --- | --- |
 | `north-star-lean` | North Star: Canada's Foreign Policy (Global Affairs Canada, December 2026) |
 | `guidebook-lean` | The Guidebook for Great Communities (City of Calgary, proposed March 2020) |
+| `calgary-plan-lean` | The Calgary Plan, Draft, May 2026 (City of Calgary's proposed Municipal Development Plan) |
