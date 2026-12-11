@@ -29,6 +29,19 @@
   "every_required_item_has_a_section": [],
   "no_policy_names_sour_gas": [],
   "reserve_within_cap_but_firmer": [],
-  "the_city_must_count": []
+  "the_city_must_count": [],
+  "should_is_must_on_fewer_sites": [],
+  "must_if_feasible_is_should": [],
+  "location_does_not_settle_the_target": [],
+  "light_density_follows_from_asp_density": [],
+  "plan_density_meets_guidebook": [
+   "propext",
+   "Quot.sound"
+  ],
+  "guidebook_density_is_not_enough": [],
+  "plan_station_target_meets_guidebook": [
+   "propext",
+   "Quot.sound"
+  ]
  }
 }

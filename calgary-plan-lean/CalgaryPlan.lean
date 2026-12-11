@@ -2,6 +2,7 @@ import CalgaryPlan.Catalogue
 import CalgaryPlan.Checks
 import CalgaryPlan.AppendixA
 import CalgaryPlan.MGA
+import CalgaryPlan.Decomposed
 
 /-!
 # The Calgary Plan (City of Calgary, Draft, May 2026)
@@ -43,3 +44,10 @@ formalization faithfully captures the document. See README.md.
 #print axioms CalgaryPlan.MGA.no_policy_names_sour_gas
 #print axioms CalgaryPlan.MGA.reserve_within_cap_but_firmer
 #print axioms CalgaryPlan.MGA.the_city_must_count
+#print axioms CalgaryPlan.Decomposed.should_is_must_on_fewer_sites
+#print axioms CalgaryPlan.Decomposed.must_if_feasible_is_should
+#print axioms CalgaryPlan.Decomposed.location_does_not_settle_the_target
+#print axioms CalgaryPlan.Decomposed.light_density_follows_from_asp_density
+#print axioms CalgaryPlan.Decomposed.plan_density_meets_guidebook
+#print axioms CalgaryPlan.Decomposed.guidebook_density_is_not_enough
+#print axioms CalgaryPlan.Decomposed.plan_station_target_meets_guidebook

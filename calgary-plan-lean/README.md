@@ -15,7 +15,7 @@ Chosen by the formalizer (Claude), not by the document or by John:
 - the 60% shared-words threshold for "near-identical" policies;
 - the list of conditional phrases ("where feasible", "if applicable", ...).
 
-The material outside the neutral pass is the Appendix A comparison and the Municipal Government Act comparison, each in its own file.
+The material outside the neutral pass is the Appendix A comparison, the Municipal Government Act comparison and the section 2.2 decomposition, each in its own file.
 
 ## Status
 
@@ -97,6 +97,20 @@ April 1, 2024); only sections 632 to 638.2 and 663 to 667 were read.
 | `no_policy_names_sour_gas` | s. 632(3)(d) requires sour gas policies; no lettered policy uses the words, and 5.1.5 a to d all say "should" |
 | `reserve_within_cap_but_firmer` | s. 666: "may require", capped at 10%; plan 5.1.4 a: "must require" 10% |
 | `the_city_must_count` | s. 637: adoption does not require the municipality to undertake projects; 3 policies begin "The City must" |
+
+Section 2.2 decomposed (`CalgaryPlan/Decomposed.lean`). A test of a deeper
+method, not part of the neutral pass. Hand-written. A few policies that state
+numbers are written as rules (where it applies, what it requires) and the
+page 5 definitions of must and should are written as logic. These are proofs,
+not counts, and they hold for the readings stated in the file.
+
+| Theorem | Result |
+| --- | --- |
+| `must_if_feasible_is_should` | a must-rule worded "if feasible, X" is the same rule as a should requiring X |
+| `should_is_must_on_fewer_sites`, `should_is_must_when_binding` | a should is a must restricted to sites with no demonstrated exemption |
+| `location_does_not_settle_the_target` | a site 300 m from a station fits the description of both High and Moderate Activity; at 120 people and jobs/ha it fails one target and meets the other |
+| `light_density_follows_from_asp_density` | 2.2.4 a is implied by 5.1.1 b (if 5.1.1 b applies to each residential area) |
+| `plan_density_meets_guidebook`, `guidebook_density_is_not_enough`, `plan_station_target_meets_guidebook` | plan and guidebook density and station rules do not conflict; the plan's are strictly stronger |
 
 ## Limits
 
