@@ -16,7 +16,11 @@ formalization faithfully captures the document. See README.md.
 -- Printed during `lake build`: which axioms each headline result depends on.
 #print axioms Guidebook.catalogue_size
 #print axioms Guidebook.count_strict
+#print axioms Guidebook.count_should_not_strict
 #print axioms Guidebook.count_no_defined_force
+#print axioms Guidebook.count_no_defined_force_strict_reading
+#print axioms Guidebook.count_literal_mandatory
+#print axioms Guidebook.zones_add_up
 #print axioms Guidebook.dangling_count
 #print axioms Guidebook.intent_stronger_than_policy
 #print axioms Guidebook.readings_2_27_differ
