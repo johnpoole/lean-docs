@@ -21,16 +21,12 @@ were the formalizer's choices, not the requester's:
 
 ## Status
 
-**Not compiled yet.** The files were written without access to a Lean
-toolchain. Run this in the project folder:
+**Compiled.** `lake build` succeeded on 2026-12-11 with Lean 4.36.0, run by
+GitHub Actions in the `lean-docs` repository, with no errors. The headline
+results depend on no axioms or only on `propext`, one of Lean's standard
+built-in axioms. No project-specific axiom is used.
 
-```
-lake build
-```
-
-Every count below was computed by a script and is asserted as a Lean theorem,
-so the build fails if any is wrong. Nothing here counts as checked until the
-build passes.
+Every push to the repository rebuilds the project.
 
 ## What Lean does and does not check
 

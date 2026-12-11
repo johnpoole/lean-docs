@@ -1,0 +1,22 @@
+{
+ "catalogue_size": [],
+ "count_strict": [],
+ "count_should_not_strict": [],
+ "count_no_defined_force": [],
+ "count_no_defined_force_strict_reading": [],
+ "count_literal_mandatory": [],
+ "zones_add_up": [],
+ "dangling_count": [],
+ "intent_stronger_than_policy": [],
+ "readings_2_27_differ": [],
+ "applicability_sources_agree": [
+  "propext"
+ ],
+ "one_wording_mismatch": [
+  "propext"
+ ],
+ "no_gap_in_scales": [],
+ "vehicle_oriented_at_high_activity": [
+  "propext"
+ ]
+}
