@@ -1,7 +1,7 @@
 # lean-docs
 
 Lean 4 formalizations of policy documents. Each folder is its own Lake
-project with a README, and GitHub Actions runs `lake build` on every push.
+project with a README.
 
 | Folder | Document |
 | --- | --- |
