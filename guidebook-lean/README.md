@@ -21,12 +21,16 @@ were the formalizer's choices, not the requester's:
 
 ## Status
 
-**Compiled.** `lake build` succeeded on 2026-12-11 with Lean 4.36.0, run by
-GitHub Actions in the `lean-docs` repository, with no errors. The headline
-results depend on no axioms or only on `propext`, one of Lean's standard
-built-in axioms. No project-specific axiom is used.
+**Compiled.** `lake build` succeeded on 2026-12-11 with Lean 4.36.0, with no
+errors, first on GitHub Actions and then locally. The headline results depend
+on no axioms or only on `propext`, one of Lean's standard built-in axioms. No
+project-specific axiom is used.
 
-Every push to the repository rebuilds the project.
+Two tamper tests were also run on a copy: changing the stated policy count
+from 243 to 244, and marking policy 2.25 a as "must". The build failed both
+times, so the count theorems do check the catalogue.
+
+To re-check, run `lake build` in the project folder.
 
 ## What Lean does and does not check
 

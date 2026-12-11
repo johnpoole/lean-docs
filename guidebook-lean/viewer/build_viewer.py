@@ -72,11 +72,11 @@ data = dict(
 
  footnotes=[
   "Where the data comes from: the policy list is the table in viewer/table.py, which also generates Guidebook/Catalogue.lean. A script checked that every quote appears in the PDF text. The plain-language wording of each result was written by hand.",
-  "The proved status and axiom lists come from the GitHub Actions build log for this project, saved in viewer/axioms.json.",
+  "The proved status and axiom lists come from the build log for this project, saved in viewer/axioms.json.",
   "To reuse this page for another Lean project, replace the JSON block marked TEMPLATE DATA."])
 for r in data['results']:
     r['axioms'] = AXIOMS.get(r['name']) if BUILT else None
-data['meta']['pills'][0] = 'Lean 4.36.0, built by GitHub Actions' if BUILT else 'Lean 4.36.0'
+data['meta']['pills'][0] = 'Lean 4.36.0' if BUILT else 'Lean 4.36.0'
 html = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
 html = html.replace('__TITLE__', 'Guidebook Lean results').replace('__SEARCH__', "An interactive viewer for a Lean 4 formalization of Calgary's Guidebook for Great Communities. It shows every lettered policy as a mark by policy section, sorted by whether it applies without exception, and lists the consistency checks Lean ran. A proof-results dashboard with a dot strip, a dependency diagram and a table view.")
 html = html.replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
