@@ -15,7 +15,7 @@ Chosen by the formalizer (Claude), not by the document or by John:
 - the 60% shared-words threshold for "near-identical" policies;
 - the list of conditional phrases ("where feasible", "if applicable", ...).
 
-The only material outside the neutral pass is the Appendix A comparison, kept in its own file.
+The material outside the neutral pass is the Appendix A comparison and the Municipal Government Act comparison, each in its own file.
 
 ## Status
 
@@ -86,6 +86,17 @@ both. It was read in full but not catalogued policy by policy.
 | `three_matched_policies_differ_in_strength` | of 10 policies matched by hand, 3 differ in strength (5.1.1 c, 4.4 e, 5.1.3 h) |
 | `shall_is_not_defined_by_the_plan` | the guidebook uses "shall" 71 times; the plan never uses or defines it |
 | `guidebook_points_to_the_old_plans`, `guidebook_terms_absent_from_plan` | the guidebook cites the MDP 23 times and the Calgary Plan never; Activity Centre, Main Street and Balanced Growth Boundary do not appear in the plan |
+
+Municipal Government Act (`CalgaryPlan/MGA.lean`). Not part of the neutral
+pass and not a legal opinion. The Act was supplied separately (current to
+April 1, 2024); only sections 632 to 638.2 and 663 to 667 were read.
+
+| Theorem | Result |
+| --- | --- |
+| `every_required_item_has_a_section` | each of the 8 things s. 632(3) requires is answered by a plan section with policies |
+| `no_policy_names_sour_gas` | s. 632(3)(d) requires sour gas policies; no lettered policy uses the words, and 5.1.5 a to d all say "should" |
+| `reserve_within_cap_but_firmer` | s. 666: "may require", capped at 10%; plan 5.1.4 a: "must require" 10% |
+| `the_city_must_count` | s. 637: adoption does not require the municipality to undertake projects; 3 policies begin "The City must" |
 
 ## Limits
 

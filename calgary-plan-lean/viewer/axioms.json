@@ -25,6 +25,10 @@
   "guidebook_points_to_the_old_plans": [],
   "density_minimums_differ": [],
   "station_intensity_differs": [],
-  "three_matched_policies_differ_in_strength": []
+  "three_matched_policies_differ_in_strength": [],
+  "every_required_item_has_a_section": [],
+  "no_policy_names_sour_gas": [],
+  "reserve_within_cap_but_firmer": [],
+  "the_city_must_count": []
  }
 }
