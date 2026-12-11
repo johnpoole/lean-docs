@@ -15,6 +15,10 @@ The steps used for every document in this repository, in order.
    defined, wording that reads two ways, something left out, disagreement
    with another place), empty if none. A script must fail if any entry has no
    restatement. Tallying the words an entry uses is not reading it.
+   A restatement says what the entry says and adds no interpretation. For
+   each term the document uses but never defines, note whether anything
+   outside the document defines it (a statute, a manual, common usage) and
+   name that source; do not supply a meaning.
    (`curling-rules-lean/viewer/analysis.py` is the model.)
 3. **Generate the Lean project** from that table: the catalogue, counts
    asserted as theorems, and mechanical checks. Where the document has a
@@ -37,6 +41,8 @@ The steps used for every document in this repository, in order.
 6. **Publish** `<project>/viewer/index.html` as the project's artifact.
 7. **Write the README**: scope and what was chosen by the formalizer, status,
    what Lean does and does not check, results with theorem names, limits.
+   The limits, in the README and on both pages, say that every result
+   assumes Lean's own logic is sound, which Lean cannot certify from inside.
 
 ## What each project provides for the page
 
