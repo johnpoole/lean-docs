@@ -42,20 +42,15 @@ ROWS = [
   ('s. 283.1(2)', 'A written financial plan covering at least the next 3 years.', 'meets', 'The operating tables cover four years, 2027 to 2030.'),
   ('s. 283.1(3)', 'A written capital plan covering at least the next 5 years.', 'depends',
    'The capital table has columns for 2027, 2028, 2029, 2030 and “2031+”. Five years if “2031+” counts as a year, four if it does not.'),
-  ('s. 358.1(2), 2027', 'The non-residential tax rate may be no more than 5 times the residential rate.', 'meets', 'The 2027 ratio is 4.35 to 1, down from 4.63 in 2026.'),
-  ('s. 358.1(2), 2028 to 2030', 'The same limit.', 'cannot', 'The budget prints no ratio for these years.'),
-  ('ss. 3 and 248', 'A city may spend only what is in its budget, otherwise authorized by council, for an emergency, or legally required. Its purposes include services that “in the opinion of council” are necessary or desirable.', 'cannot',
-   'The Act tests whether spending was authorized, not what it is for. Anything in an adopted budget passes, so the Act gives no test for spending outside the City’s mandate.')]),
+  ('s. 358.1(2), 2027', 'The non-residential tax rate may be no more than 5 times the residential rate.', 'meets', 'The 2027 ratio is 4.35 to 1, down from 4.63 in 2026.')]),
  ('Council policy', [
   ('Debt Policy CP2020-05, 6.2.1, against budgeted revenue', 'Total debt may not exceed 1.6 times revenue.', 'meets',
    'Debt is ' + ', '.join(f"{(2000 * Y[y]['debt'] + 16 * Y[y]['revenue']) // (32 * Y[y]['revenue'])}%" for y in plan) + ' of the limit in 2027 to 2030, measured against each year’s budgeted revenue. These are the figures in the budget’s chart on page 52.'),
   ('Debt Policy 6.2.1, against audited revenue', 'The policy defines revenue as the total in the last audited financial statement, less transfers from other governments and donated assets, without ENMAX.', 'depends',
    f"Against 2025’s audited revenue (${rev25:,.0f} million, a limit of ${A[2025]['limit'] / 1000:,.0f} million), debt is within the limit in 2027, 2028 and 2029 and over it in 2030. The ${money(Y[2030]['debt'])} million planned for 2030 fits only if audited revenue reaches ${money(need2030)} million, which is ${need2030 - rev25:,.0f} million more than in 2025."),
-  ('Debt Policy 6.2.2 and 6.2.3', 'Limits on yearly debt payments.', 'cannot', 'The budget does not print yearly debt payments.'),
   ('Fiscal Stability Reserve policy CFO002, minimum', 'The reserve must be at least 5% of tax-supported operating spending, excluding utilities.', 'meets',
    f"The uncommitted balance is {Y[2026]['fsr'] / 100:.2f}% of operating spending in 2026, falling to {Y[2030]['fsr'] / 100:.2f}% in 2030: {Y[2030]['fsr'] / 100 - 5:.2f} points above the minimum."),
-  ('Fiscal Stability Reserve policy, target', 'The target is 15% of the same spending.', 'notmet', f"The highest year is {max(Y[y]['fsr'] for y in yrs) / 100:.2f}%."),
-  ('Fiscal Stability Reserve policy, clause B', 'One-time spending paid from the reserve is limited to the reserve’s projected investment income.', 'cannot', 'The budget prints neither figure.')]),
+  ('Fiscal Stability Reserve policy, target', 'The target is 15% of the same spending.', 'notmet', f"The highest year is {max(Y[y]['fsr'] for y in yrs) / 100:.2f}%.")]),
  ('Government Finance Officers Association (GFOA)', [
   ('Structurally balanced budget', 'Recurring revenue should be at least equal to recurring spending.', 'depends',
    f"If all revenue is recurring, revenue exceeds ongoing spending by ${Y[2027]['revenue'] - Y[2027]['ongoing']} million in 2027, rising to ${money(Y[2030]['revenue'] - Y[2030]['ongoing'])} million in 2030. If all of the line “All other revenue” is one-time, 2026 and 2027 fall short by ${Y[2026]['ongoing'] + Y[2026]['other'] - Y[2026]['revenue']} million and ${Y[2027]['ongoing'] + Y[2027]['other'] - Y[2027]['revenue']} million."),
@@ -140,29 +135,22 @@ tbody th{{font-weight:600}}tr.tot>*{{font-weight:700;border-top:2px solid var(--
 <h3>Spending, excluding amortization</h3><div class="wrap"><table><thead>{head3}</thead><tbody>{ba(EXP)}</tbody></table></div>
 
 <h2>PEFA scores for 2023 to 2025</h2>
-<p>PEFA is an international framework that grades how closely a government’s results match its approved budget, from A to D.</p>
+<p>PEFA is an international framework that grades how closely a government’s results match its approved budget, from A to D. The budget figures in the City’s annual reports include revisions made during the year.</p>
 <div class="wrap"><table><thead><tr><th>Test</th><th>Measured on</th><th class="n">2023</th><th class="n">2024</th><th class="n">2025</th><th>Score</th></tr></thead><tbody>''' + ''.join(
   ''.join(f'<tr><th>{e(code + ": " + name) if i == 0 else ""}{("<div class=req>" + e(bands) + "</div>") if i == 0 else ""}</th><td>{e(lbl)}</td>' + ''.join(f'<td class="n">{t / 10:.1f}%</td>' for t in S[k]['tenths']) + f'<td class="score">{S[k]["score"]}</td></tr>' for i, (lbl, k) in enumerate(variants))
   for code, name, bands, variants in PEFA) + '''</tbody></table></div>
-<p>PI-2.2 (spending by type) cannot be scored: the reports give no budget by type of spending. PI-2.3 (contingency spending) scores A if the City has no contingency vote, and cannot be scored if the Fiscal Stability Reserve counts as one.</p>
 
 <h2>Sources</h2>
 <ul>
 <li>City of Calgary, <em>2027–2030 Budget: Investing for the future</em>, C2026-0802 Attachment 2: pages 5, 52, 56 and 57.</li>
-<li>Alberta, <em>Municipal Government Act</em>, RSA 2000 c M-26: sections 3, 242 to 248, 283.1 and 358.1.</li>
-<li>City of Calgary Council Policy CP2020-05, <em>Debt Policy</em>: clauses 3.1.11 and 6.2.1 to 6.2.3.</li>
-<li>City of Calgary policy CFO002, <em>Fiscal Stability Reserve</em>: clauses B, C and D.</li>
+<li>Alberta, <em>Municipal Government Act</em>, RSA 2000 c M-26: sections 243, 283.1 and 358.1.</li>
+<li>City of Calgary Council Policy CP2020-05, <em>Debt Policy</em>: clauses 3.1.11 and 6.2.1.</li>
+<li>City of Calgary policy CFO002, <em>Fiscal Stability Reserve</em>: clauses C and D.</li>
 <li>City of Calgary Annual Financial Reports for <a href="https://www-prd.calgary.ca/content/dam/www/cfod/finance/documents/Finance-2023-Annual-Report.pdf">2023</a>, <a href="https://www-prd.calgary.ca/content/dam/www/cfod/finance/documents/Finance-2024-Annual-Report.pdf">2024</a> and <a href="https://www.calgary.ca/content/dam/www/cfod/finance/documents/2025-Annual-Financial-Report.pdf">2025</a>: budget-to-actual tables, statements of operations and debt limit notes.</li>
 <li>GFOA, <em>Achieving a Structurally Balanced Budget</em> (2012) and <em>Fund Balance Guidelines for the General Fund</em> (2015).</li>
 <li>PEFA Secretariat, <em>PEFA Framework</em> (2016), indicators PI-1 to PI-3, and <em>Guidance for Subnational Government Assessments</em> (2023).</li>
 </ul>
 
-<h2>Not covered</h2>
-<ul>
-<li>Alberta’s debt limit regulation and the City of Calgary Charter regulation, which can change how the Act applies to Calgary.</li>
-<li>The City’s Long Range Financial Plan and the credit rating agencies’ criteria.</li>
-<li>The annual reports’ budget column includes in-year revisions, so the PEFA scores are against the revised budget except where the table says revisions were removed.</li>
-</ul>
 <p class="foot">''' + ('The arithmetic behind every result on this page was checked with Lean 4 (project calgary-budget-lean).' if built else 'The Lean check of this page’s arithmetic has not passed yet.') + '''</p>
 </main></body></html>'''
 open(os.path.join(PROJ, 'viewer', 'standards.html'), 'w', encoding='utf-8').write(page)
