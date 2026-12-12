@@ -156,8 +156,12 @@ itself and got the same results, plus the further reading added as
 can stand in for GFOA's fund balance; that Calgary is not a non-conforming
 municipality under MGA 358.1. Not read: the debt limit regulation, the Calgary
 Charter regulation, the Long Range Financial Plan, rating agency methods. The
-Debt Policy, FSR policy and annual report tables were read through a fetch tool
-that quotes short phrases, so parts are paraphrase (marked in each file).
+Debt Policy, FSR policy and annual report tables were **not read from the
+documents**: a web fetch tool read the PDFs and returned short quotes and a
+summary. The PDFs could not be downloaded here (calgary.ca is not reachable
+from the workspace, and the cloud browser saves PDFs instead of showing them).
+Until they are read directly, the debt, reserve and `track_` results rest on
+secondhand text.
 
 ## Files
 

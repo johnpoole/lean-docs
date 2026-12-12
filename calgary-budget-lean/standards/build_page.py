@@ -96,7 +96,7 @@ plain = dict(
  ],
  limits=[
   "A computer program (Lean) confirms the arithmetic for each result. It cannot confirm that each figure was copied correctly, that a reading of a rule is the right one, or that a standard is the right one to use. Its own logic is assumed to be sound, which it cannot show from inside.",
-  "The Debt Policy and Fiscal Stability Reserve policy were read through a tool that quotes at most a short phrase at a time, so parts of them are close paraphrase. The past budget-to-actual figures were read the same way; each table adds up to its printed total, which catches most copying errors.",
+  "The Debt Policy, the Fiscal Stability Reserve policy and the 2023 to 2025 budget-to-actual tables were not read from the documents themselves. A web tool read each PDF and returned short quotes and a summary, and the figures here come from that. The PDFs could not be downloaded or opened whole from where this was written. Until they are read directly, the debt, reserve and past-actuals results rest on secondhand text. (The budget-to-actual tables do add up to their printed totals, which suggests the figures were passed on correctly, but it does not show they were.)",
   "Not read: Alberta’s debt limit regulation, the City of Calgary Charter regulation (which can change parts of the Act for Calgary), the City’s Long Range Financial Plan, and the credit rating agencies’ methods.",
   "A second AI reader, which had not seen this work, re-read the rules and the budget figures and got the same results. No person has checked them.",
   "None of this says whether the spending is wise or the forecasts are right. It says how the budget compares with stated standards under stated readings."],
