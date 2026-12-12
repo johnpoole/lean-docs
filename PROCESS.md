@@ -7,8 +7,10 @@ The steps used for every document in this repository, in order.
    content. Never work from secondhand coverage.
 2. **Catalogue neutrally.** One entry per unit the document itself defines
    (a lettered policy, a commitment sentence), in document order, with page,
-   a short verbatim quote and its logical or modal form. No test cases chosen
-   in advance. Keep the catalogue as a table in `<project>/viewer/` and check
+   and a short verbatim quote. Record a strength label (must, should, may)
+   only where the document itself defines those verbs and a check uses the
+   label. Do not tally words or flag keywords: a word count says nothing
+   about the document. No test cases chosen in advance. Keep the catalogue as a table in `<project>/viewer/` and check
    by script that every quote appears verbatim in the source text.
    Then **read every entry for meaning**: give each one a restatement in
    plain, equivalent words and a list of problems found in it (a term never
@@ -20,8 +22,10 @@ The steps used for every document in this repository, in order.
    outside the document defines it (a statute, a manual, common usage) and
    name that source; do not supply a meaning.
    (`curling-rules-lean/viewer/analysis.py` is the model.)
-3. **Generate the Lean project** from that table: the catalogue, counts
-   asserted as theorems, and mechanical checks. Where the document has a
+3. **Generate the Lean project** from that table: the catalogue and
+   mechanical checks. Assert a count as a theorem only when it proves
+   coverage or carries a finding (entries catalogued, entries read, problems
+   found), computed by script so a wrong count fails the build. Where the document has a
    glossary or definitions section, one of those checks lists by script every
    named term used in the body that is missing from it, and each term on that
    list is reviewed. Anything that goes beyond a
