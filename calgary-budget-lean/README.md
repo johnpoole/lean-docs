@@ -37,11 +37,11 @@ are typed by hand in `viewer/image_tables.py`.
 
 ## Status
 
-The internal-consistency part was built locally with Lean 4.36.0. The
-outside-standards part (`Standards.lean`, `StandardsTrack.lean`,
-`StandardsPEFA.lean`, added 2026-12-12) has **not been built yet**: no build could be run from where it was
-written. Until `sh tools/local_build.sh calgary-budget-lean` passes, treat its
-results as unchecked; `viewer/standards.html` says so at the top.
+Built locally with Lean 4.36.0 on 2026-12-12: `lake build` passed (20 jobs,
+294 axiom lines, no errors, no `sorry`). This covers the internal-consistency
+files and the outside-standards files (`Standards.lean`, `StandardsTrack.lean`,
+`StandardsPEFA.lean`, `StandardsTax.lean`). `StandardsTax.lean` holds debt as a
+share of revenue and the tax increases against population growth plus inflation.
 
 Earlier build: Lean 4.36.0. `lake build` passed (12 jobs, 179 axiom
 lines, no errors). The first build failed: Lean rejected a count the script

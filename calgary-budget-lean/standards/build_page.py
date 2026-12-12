@@ -1,3 +1,4 @@
+import re
 """Write viewer/standards.html: the budget's figures set against each outside
 standard. Run from the repo root:  python3 calgary-budget-lean/standards/build_page.py
 Every number on the page is read from the files it came from: the year figures
@@ -31,6 +32,15 @@ e = html.escape
 def money(v): return f'{v:,}'
 def pct(a, b, d=1): return f'{a / b * 100:.{d}f}%'
 yrs = [2026, 2027, 2028, 2029, 2030]; plan = yrs[1:]
+TX = open(os.path.join(PROJ, 'CalgaryBudget', 'StandardsTax.lean'), encoding='utf-8').read()
+def lst(name): return [int(x) for x in re.search(r'def ' + name + r' : List Nat := \[([^\]]*)\]', TX).group(1).split(',')]
+TAX, CPI, MPI, TREV = lst('taxIncrease'), lst('popCpi'), lst('popMpi'), lst('taxRevenue')
+RES, NONRES = [155, 105, 82, 65], [144, 94, 71, 54]   # page 56, not used in any result
+def comp(l):
+    v = 1
+    for t in l: v *= 1000 + t
+    return v / 1e10 - 100
+def t1(l): return ', '.join(f'{t / 10:.1f}%' for t in l[:-1]) + f' and {l[-1] / 10:.1f}%' 
 need2030 = -(-10 * Y[2030]['debt'] // 16)
 rev25 = A[2025]['reported'] / 1000
 BADGE = dict(meets=('Meets', 'good'), depends=('Depends', 'warn'), notmet=('Not met', 'bad'), cannot=('Cannot be tested', 'mute'))
@@ -44,13 +54,16 @@ ROWS = [
    'The capital table has columns for 2027, 2028, 2029, 2030 and “2031+”. Five years if “2031+” counts as a year, four if it does not.'),
   ('s. 358.1(2), 2027', 'The non-residential tax rate may be no more than 5 times the residential rate.', 'meets', 'The 2027 ratio is 4.35 to 1, down from 4.63 in 2026.')]),
  ('Council policy', [
-  ('Debt Policy CP2020-05, 6.2.1, against budgeted revenue', 'Total debt may not exceed 1.6 times revenue.', 'meets',
-   'Debt is ' + ', '.join(f"{(2000 * Y[y]['debt'] + 16 * Y[y]['revenue']) // (32 * Y[y]['revenue'])}%" for y in plan) + ' of the limit in 2027 to 2030, measured against each year’s budgeted revenue. These are the figures in the budget’s chart on page 52.'),
-  ('Debt Policy 6.2.1, against audited revenue', 'The policy defines revenue as the total in the last audited financial statement, less transfers from other governments and donated assets, without ENMAX.', 'depends',
+  ('Debt Policy CP2020-05, 6.2.1', 'Total debt may not exceed 1.6 times revenue. The policy defines revenue as the total in the last audited financial statement, less transfers from other governments and donated assets, without ENMAX.', 'depends',
    f"Against 2025’s audited revenue (${rev25:,.0f} million, a limit of ${A[2025]['limit'] / 1000:,.0f} million), debt is within the limit in 2027, 2028 and 2029 and over it in 2030. The ${money(Y[2030]['debt'])} million planned for 2030 fits only if audited revenue reaches ${money(need2030)} million, which is ${need2030 - rev25:,.0f} million more than in 2025."),
   ('Fiscal Stability Reserve policy CFO002, minimum', 'The reserve must be at least 5% of tax-supported operating spending, excluding utilities.', 'meets',
    f"The uncommitted balance is {Y[2026]['fsr'] / 100:.2f}% of operating spending in 2026, falling to {Y[2030]['fsr'] / 100:.2f}% in 2030: {Y[2030]['fsr'] / 100 - 5:.2f} points above the minimum."),
   ('Fiscal Stability Reserve policy, target', 'The target is 15% of the same spending.', 'notmet', f"The highest year is {max(Y[y]['fsr'] for y in yrs) / 100:.2f}%.")]),
+ ('Tax increases', [
+  ('Population growth plus inflation', 'The benchmark the City uses for the growth of its own spending.', 'notmet',
+   f"The tax increase on existing properties is {t1(TAX)} in 2027 to 2030. Population growth plus inflation is {t1(CPI)}. Over the four years tax rises {comp(TAX):.1f}% and population plus inflation {comp(CPI):.1f}%. The budget says its spending increases will exceed population growth and inflation over the four years."),
+  ('A 2.5% yearly limit', 'Massachusetts law limits yearly growth in a municipality’s property tax levy to 2.5%, with new construction excluded, unless voters approve more.', 'notmet',
+   f"Every year is above 2.5%. The lowest is {min(TAX) / 10:.1f}%, in 2030.")]),
  ('Government Finance Officers Association (GFOA)', [
   ('Structurally balanced budget', 'Recurring revenue should be at least equal to recurring spending.', 'depends',
    f"If all revenue is recurring, revenue exceeds ongoing spending by ${Y[2027]['revenue'] - Y[2027]['ongoing']} million in 2027, rising to ${money(Y[2030]['revenue'] - Y[2030]['ongoing'])} million in 2030. If all of the line “All other revenue” is one-time, 2026 and 2027 fall short by ${Y[2026]['ongoing'] + Y[2026]['other'] - Y[2026]['revenue']} million and ${Y[2027]['ongoing'] + Y[2027]['other'] - Y[2027]['revenue']} million."),
@@ -99,17 +112,31 @@ tbody th{{font-weight:600}}tr.tot>*{{font-weight:700;border-top:2px solid var(--
 <h2>Result for each standard</h2>
 ''' + ''.join(f'<h3>{e(group)}</h3><div class="wrap"><table><thead><tr><th>Standard</th><th>Result</th><th>What the budget shows</th></tr></thead><tbody>' +
               ''.join(f'<tr><th>{e(n)}<div class="req">{e(req)}</div></th><td>{badge(k)}</td><td>{e(t)}</td></tr>' for n, req, k, t in rows) + '</tbody></table></div>' for group, rows in ROWS) + f'''
-<h2>Debt against the limit</h2>
-<p>The limit is 1.6 times revenue. The budget measures debt against each year’s budgeted revenue. The policy measures it against the last audited revenue.</p>
+<h2>Debt</h2>
+<p>Between 2027 and 2030 debt grows to {Y[2030]['debt'] / Y[2027]['debt']:.2f} times its 2027 level. Revenue grows to {Y[2030]['revenue'] / Y[2027]['revenue']:.2f} times.</p>
 <div class="wrap"><table><thead><tr><th></th>''' + ''.join(f'<th class="n">{y}</th>' for y in plan) + '''</tr></thead><tbody>
 <tr><th>Planned debt, $ millions</th>''' + ''.join(f"<td class='n'>{money(Y[y]['debt'])}</td>" for y in plan) + '''</tr>
 <tr><th>Budgeted revenue, $ millions</th>''' + ''.join(f"<td class='n'>{money(Y[y]['revenue'])}</td>" for y in plan) + '''</tr>
-<tr><th>Limit on budgeted revenue, $ millions</th>''' + ''.join(f"<td class='n'>{money(round(Y[y]['revenue'] * 1.6))}</td>" for y in plan) + '''</tr>
-<tr><th>Debt as a share of that limit</th>''' + ''.join(f"<td class='n'>{pct(Y[y]['debt'], Y[y]['revenue'] * 1.6, 0)}</td>" for y in plan) + f'''</tr>
+<tr><th>Debt as a share of budgeted revenue</th>''' + ''.join(f"<td class='n'>{pct(Y[y]['debt'], Y[y]['revenue'], 0)}</td>" for y in plan) + f'''</tr>
 <tr><th>Limit on 2025 audited revenue, $ millions</th>''' + ''.join(f"<td class='n'>{money(round(A[2025]['limit'] / 1000))}</td>" for y in plan) + '''</tr>
 <tr><th>Debt as a share of that limit</th>''' + ''.join(f"<td class='n {'dn' if Y[y]['debt'] * 1000 > A[2025]['limit'] else ''}'>{pct(Y[y]['debt'] * 1000, A[2025]['limit'], 0)}</td>" for y in plan) + f'''</tr>
 </tbody></table></div>
-<p>Audited revenue as the City’s reports count it was ${A[2023]['reported'] / 1000:,.0f} million in 2023, ${A[2024]['reported'] / 1000:,.0f} million in 2024 and ${A[2025]['reported'] / 1000:,.0f} million in 2025. The reports leave operating grants in that figure; the policy’s wording takes all government transfers out, which would lower 2025 to ${(A[2025]['reported'] - A[2025]['grants']) / 1000:,.0f} million.</p>
+<p>The budget’s chart on page 52 measures debt against 1.6 times each year’s budgeted revenue, which gives ''' + ', '.join(pct(Y[y]['debt'], Y[y]['revenue'] * 1.6, 0) for y in plan) + f''' of the limit. That limit rises with the budget’s own revenue. Audited revenue as the City’s reports count it was ${A[2023]['reported'] / 1000:,.0f} million in 2023, ${A[2024]['reported'] / 1000:,.0f} million in 2024 and ${A[2025]['reported'] / 1000:,.0f} million in 2025. The reports leave operating grants in that figure; the policy’s wording takes all government transfers out, which would lower 2025 to ${(A[2025]['reported'] - A[2025]['grants']) / 1000:,.0f} million.</p>
+
+<h2>Tax increases</h2>
+<p>Alberta’s Municipal Government Act sets no limit on how much a municipality may raise property tax.</p>
+<div class="wrap"><table><thead><tr><th></th>''' + ''.join(f'<th class="n">{y}</th>' for y in plan) + '''</tr></thead><tbody>
+<tr><th>Tax increase on existing properties</th>''' + ''.join(f"<td class='n'>{TAX[i] / 10:.1f}%</td>" for i in range(4)) + '''</tr>
+<tr><th>Residential</th>''' + ''.join(f"<td class='n'>{RES[i] / 10:.1f}%</td>" for i in range(4)) + '''</tr>
+<tr><th>Non-residential</th>''' + ''.join(f"<td class='n'>{NONRES[i] / 10:.1f}%</td>" for i in range(4)) + '''</tr>
+<tr><th>Population growth plus consumer inflation</th>''' + ''.join(f"<td class='n'>{CPI[i] / 10:.1f}%</td>" for i in range(4)) + '''</tr>
+<tr><th>Tax increase above that, points</th>''' + ''.join(f"<td class='n'>{(TAX[i] - CPI[i]) / 10:.1f}</td>" for i in range(4)) + '''</tr>
+<tr><th>Population growth plus the City’s own cost inflation</th>''' + ''.join(f"<td class='n'>{MPI[i] / 10:.1f}%</td>" for i in range(4)) + '''</tr>
+<tr><th>Tax increase above that, points</th>''' + ''.join(f"<td class='n'>{(TAX[i] - MPI[i]) / 10:.1f}</td>" for i in range(4)) + '''</tr>
+<tr><th>Total property tax revenue, $ millions</th>''' + ''.join(f"<td class='n'>{money(TREV[i + 1])}</td>" for i in range(4)) + '''</tr>
+<tr><th>Growth in total property tax revenue</th>''' + ''.join(f"<td class='n'>{pct(TREV[i + 1] - TREV[i], TREV[i])}</td>" for i in range(4)) + '''</tr>
+</tbody></table></div>
+<p>Compounded over the four years: tax on existing properties rises ''' + f'''{comp(TAX):.1f}%, population plus consumer inflation {comp(CPI):.1f}%, population plus the City’s own cost inflation {comp(MPI):.1f}%. Total property tax revenue was ${money(TREV[0])} million in 2026.</p>
 
 <h2>Fiscal Stability Reserve</h2>
 <p>The uncommitted balance is $319.66 million in every year. Minimum 5%, target 15%.</p>
@@ -142,11 +169,13 @@ tbody th{{font-weight:600}}tr.tot>*{{font-weight:700;border-top:2px solid var(--
 
 <h2>Sources</h2>
 <ul>
-<li>City of Calgary, <em>2027–2030 Budget: Investing for the future</em>, C2026-0802 Attachment 2: pages 5, 52, 56 and 57.</li>
+<li>City of Calgary, <em>2027–2030 Budget: Investing for the future</em>, C2026-0802 Attachment 2: pages 5, 51, 52, 55, 56 and 57.</li>
 <li>Alberta, <em>Municipal Government Act</em>, RSA 2000 c M-26: sections 243, 283.1 and 358.1.</li>
 <li>City of Calgary Council Policy CP2020-05, <em>Debt Policy</em>: clauses 3.1.11 and 6.2.1.</li>
 <li>City of Calgary policy CFO002, <em>Fiscal Stability Reserve</em>: clauses C and D.</li>
 <li>City of Calgary Annual Financial Reports for <a href="https://www-prd.calgary.ca/content/dam/www/cfod/finance/documents/Finance-2023-Annual-Report.pdf">2023</a>, <a href="https://www-prd.calgary.ca/content/dam/www/cfod/finance/documents/Finance-2024-Annual-Report.pdf">2024</a> and <a href="https://www.calgary.ca/content/dam/www/cfod/finance/documents/2025-Annual-Financial-Report.pdf">2025</a>: budget-to-actual tables, statements of operations and debt limit notes.</li>
+<li>City of Calgary, <a href="https://www.calgary.ca/CA/city-manager/Pages/Our-Finances/Financial-facts/Managing-city-finances.aspx">Managing City finances</a>: population growth plus inflation as a benchmark.</li>
+<li>Institute on Taxation and Economic Policy, <a href="https://itep.org/effects-of-property-tax-limits/">Effects of property tax limits</a>: Massachusetts Proposition 2½.</li>
 <li>GFOA, <em>Achieving a Structurally Balanced Budget</em> (2012) and <em>Fund Balance Guidelines for the General Fund</em> (2015).</li>
 <li>PEFA Secretariat, <em>PEFA Framework</em> (2016), indicators PI-1 to PI-3, and <em>Guidance for Subnational Government Assessments</em> (2023).</li>
 </ul>

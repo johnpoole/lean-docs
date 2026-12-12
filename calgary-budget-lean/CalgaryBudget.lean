@@ -5,6 +5,7 @@ import CalgaryBudget.Fees
 import CalgaryBudget.Standards
 import CalgaryBudget.StandardsTrack
 import CalgaryBudget.StandardsPEFA
+import CalgaryBudget.StandardsTax
 
 /-!
 # The City of Calgary 2027-2030 Budget, checked in Lean
@@ -307,3 +308,10 @@ framework's bands, and encodes MGA s.248(1).
 #print axioms CalgaryBudget.PEFA.pi32_own_no_enmax_raw_score_exactly_two
 #print axioms CalgaryBudget.PEFA.mga_248_budgeted_spending_allowed_whatever_its_purpose
 #print axioms CalgaryBudget.PEFA.mga_248_unbudgeted_needs_one_of_three
+#print axioms CalgaryBudget.StandardsTax.debt_to_revenue
+#print axioms CalgaryBudget.StandardsTax.debt_grows_faster_than_revenue
+#print axioms CalgaryBudget.StandardsTax.tax_increase_above_population_and_cpi
+#print axioms CalgaryBudget.StandardsTax.tax_increase_above_population_and_mpi
+#print axioms CalgaryBudget.StandardsTax.compounded_2027_to_2030
+#print axioms CalgaryBudget.StandardsTax.tax_revenue_growth
+#print axioms CalgaryBudget.StandardsTax.every_increase_above_two_and_a_half

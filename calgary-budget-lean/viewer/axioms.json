@@ -392,6 +392,13 @@
   "pi32_own_no_enmax_raw_score": [],
   "pi32_own_no_enmax_raw_score_exactly_two": [],
   "mga_248_budgeted_spending_allowed_whatever_its_purpose": [],
-  "mga_248_unbudgeted_needs_one_of_three": []
+  "mga_248_unbudgeted_needs_one_of_three": [],
+  "debt_to_revenue": [],
+  "debt_grows_faster_than_revenue": [],
+  "tax_increase_above_population_and_cpi": [],
+  "tax_increase_above_population_and_mpi": [],
+  "compounded_2027_to_2030": [],
+  "tax_revenue_growth": [],
+  "every_increase_above_two_and_a_half": []
  }
 }
