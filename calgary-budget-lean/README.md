@@ -37,7 +37,13 @@ are typed by hand in `viewer/image_tables.py`.
 
 ## Status
 
-Built locally with Lean 4.36.0. `lake build` passed (12 jobs, 179 axiom
+The internal-consistency part was built locally with Lean 4.36.0. The
+outside-standards part (`Standards.lean`, `StandardsTrack.lean`, added
+2026-12-12) has **not been built yet**: no build could be run from where it was
+written. Until `sh tools/local_build.sh calgary-budget-lean` passes, treat its
+results as unchecked; `viewer/standards.html` says so at the top.
+
+Earlier build: Lean 4.36.0. `lake build` passed (12 jobs, 179 axiom
 lines, no errors). The first build failed: Lean rejected a count the script
 had asserted, because a figure repeated on another page was being allowed a
 rounding margin. That was fixed so repeated figures must match exactly.
@@ -106,6 +112,53 @@ budgets add to zero; all 260 capital requests traced to a note naming the same
 business case, adding to $13,051 million; property tax build-up; water bills,
 cart charges and reserves.
 
+## Outside standards (targeted, added 2026-12-12)
+
+Asked for by John: test the budget against Council's own policies, the Alberta
+Municipal Government Act, the City's past actuals, and one standard from beyond
+Alberta, and answer how any city decides what the best budget is. This widens
+the project beyond the neutral pass, so it lives in separate files labelled
+targeted. Chosen by Claude: GFOA (Government Finance Officers Association of
+the United States and Canada) as the standard from beyond Alberta, and which
+sections and policies to use.
+
+Sources are copied into `standards/sources/` with where and how each was read.
+`standards/check_sources.py` checks the copied budget-to-actual tables add up.
+`standards/gen_track.py` writes `CalgaryBudget/StandardsTrack.lean`.
+`standards/build_page.py` writes `viewer/standards.html` (plain language).
+
+Results, with Lean names (all in `CalgaryBudget.Standards`):
+
+| Standard | Reading | Result | Lean |
+|---|---|---|---|
+| MGA 243(3) balance | every year / 2027 only | met, exactly | `mga_243_3_every_year`, `mga_243_3_2027_only`, `mga_243_3_exactly_balanced` |
+| MGA 283.1 financial plan, 3 years | | met (4 years) | `mga_283_1_operating_years` |
+| MGA 283.1 capital plan, 5 years | "2031+" counts / does not | met / not met | `mga_283_1_capital_years` |
+| MGA 358.1 tax ratio 5:1 | Calgary not non-conforming | 2027 met (4.35); 2028-30 not printed | `mga_358_1_tax_ratio_2027` |
+| Debt Policy 6.2.1, debt ≤ 1.6 × Revenue | same-year budgeted revenue | met; 44.7 to 79.7 % of limit | `debt_limit_reading_same_year_revenue`, `debt_limit_share_reading_same_year` |
+| | policy's audited revenue | 2030 needs ≥ $6,274M; 2025 ≈ $5,152M | `debt_limit_2030_needs_revenue`, `debt_limit_2029_needs_revenue`, `debt_limit_2030_against_2025_revenue` |
+| | page 52 chart, 2026 | 43 % printed, 46.3 % computed | `debt_limit_2026_chart_not_reproduced` |
+| FSR minimum 5 % / target 15 % | budget's uncommitted % | min met (0.19 pts in 2030); target never | `fsr_minimum_uncommitted_reading`, `fsr_target_uncommitted_reading`, `fsr_margin_shrinks` |
+| | against page 5 ongoing spending | 2030 under 5 % | `fsr_minimum_against_ongoing` |
+| GFOA structural balance | all revenue recurring / "All other revenue" one-time | met / short $42M and $40M in 2026-27 | `structural_balance_*` |
+| GFOA two months' reserve | uncommitted FSR stands in | not met any year | `gfoa_two_months_not_met` |
+| Past budget vs actual, 2023-25 | tolerance `t` left open | per line: met iff `t` ≥ stated minimum | `track_*` |
+
+Tolerance for the past-actuals check: **not chosen**. It is John's choice;
+each `track_` result holds for every tolerance, so nothing needs rebuilding
+once he picks one.
+
+Premise check: a second reader (a separate agent that had not seen the Lean)
+re-read every source rule and every budget figure used, encoded the tests
+itself and got the same results, plus the further reading added as
+`fsr_minimum_against_ongoing`. Outside assumptions, unsupported: that the
+2027-2030 budget is prepared like the 2023-2025 ones; that the uncommitted FSR
+can stand in for GFOA's fund balance; that Calgary is not a non-conforming
+municipality under MGA 358.1. Not read: the debt limit regulation, the Calgary
+Charter regulation, the Long Range Financial Plan, rating agency methods. The
+Debt Policy, FSR policy and annual report tables were read through a fetch tool
+that quotes short phrases, so parts are paraphrase (marked in each file).
+
 ## Files
 
 - `viewer/extract.py` table rows; `viewer/reqs.py` requests (from word
@@ -118,7 +171,9 @@ cart charges and reserves.
 
 - Every result assumes Lean's own logic is sound, which Lean cannot certify
   from inside.
-- A consistent budget is not a sound one. Nothing here tests a forecast.
+- A consistent budget is not a sound one. The outside-standards part tests
+  the budget against stated thresholds under stated readings; it does not say
+  whether a forecast is right or spending is wise.
 - Rows whose label wraps oddly, or tables with unusual layouts, may have been
   missed by the parser. The script reports what it parsed, not what it missed.
 - The wording findings come from one reading by Claude.

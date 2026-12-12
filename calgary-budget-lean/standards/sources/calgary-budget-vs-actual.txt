@@ -1,0 +1,30 @@
+City of Calgary Annual Financial Reports, Financial Statement Discussion and
+Analysis, "Revenues – Budget to actual comparison" and "Expenses – Budget to
+actual comparison". For the year ended December 31, in thousands of dollars.
+Read 2026-12-12 through a fetch tool that returned the tables row by row.
+The script check in standards/check_sources.py confirms each table's rows add
+to its printed total and each variance equals actual minus budget, which
+catches most copying errors but not all.
+
+2025: https://www.calgary.ca/content/dam/www/cfod/finance/documents/2025-Annual-Financial-Report.pdf (pages 14 and 16)
+2024: https://www-prd.calgary.ca/content/dam/www/cfod/finance/documents/Finance-2024-Annual-Report.pdf (pages 18 and 20)
+2023: https://www-prd.calgary.ca/content/dam/www/cfod/finance/documents/Finance-2023-Annual-Report.pdf (pages 18 and 19)
+
+Revenue line | Budget 2023 | Actual 2023 | Budget 2024 | Actual 2024 | Budget 2025 | Actual 2025
+Net taxes available for municipal purposes | 2,370,532 | 2,607,604 | 2,544,594 | 2,627,877 | 2,693,849 | 2,711,231
+Sales of goods and services | 1,394,150 | 1,359,983 | 1,377,646 | 1,341,457 | 1,444,324 | 1,481,246
+Government transfers related to operating | 145,324 | 179,306 | 152,909 | 178,613 | 171,858 | 212,595
+Investment income | 110,437 | 219,934 | 110,110 | 312,073 | 218,458 | 457,332
+Fines and penalties | 83,009 | 77,650 | 83,047 | 75,731 | 82,697 | 75,882
+Licences, permits and fees | 115,231 | 134,083 | 138,514 | 153,977 | 133,751 | 170,295
+Miscellaneous revenue | 29,870 | 43,243 | 32,366 | 44,051 | 34,149 | 43,540
+Equity in earnings (loss) of ENMAX | 275,000 | -15,608 | 353,000 | 181,248 | 357,000 | 507,117
+Total revenues (before external transfers for infrastructure) | 4,523,553 | 4,606,195 | 4,792,186 | 4,915,027 | 5,136,086 | 5,659,238
+
+Expense line (excluding amortization) | Budget 2023 | Actual 2023 | Budget 2024 | Actual 2024 | Budget 2025 | Actual 2025
+Planning and development services | 215,261 | 196,647 | 299,286 | 231,600 | 290,839 | 278,693
+Infrastructure services | 315,861 | 368,127 | 260,800 | 233,810 | 295,980 | 249,175
+Community services | 1,475,551 | 1,509,731 | 1,599,527 | 1,571,161 | 1,751,342 | 1,825,148
+Operational services | 1,413,815 | 1,513,588 | 1,574,309 | 1,711,887 | 1,767,867 | 1,710,676
+General government | 550,735 | 345,175 | 594,486 | 505,388 | 607,321 | 546,164
+Total (unlabelled in the reports) | 3,971,223 | 3,933,268 | 4,328,408 | 4,253,846 | 4,713,349 | 4,609,856

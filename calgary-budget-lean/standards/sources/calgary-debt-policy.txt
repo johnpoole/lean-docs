@@ -1,0 +1,15 @@
+City of Calgary Council Policy CP2020-05, Debt Policy. Adopted by Council
+November 2, 2020, effective January 1, 2021.
+https://www.calgary.ca/content/dam/www/ca/city-clerks/documents/council-policy-library/cp2020-05-debt-policy.pdf
+Read 2026-12-12 through a fetch tool that returns quotes of at most 125
+characters, so most clauses below are close paraphrase, not verbatim. The
+quoted parts are verbatim. A full verbatim copy has not been made.
+
+3.1.11 Revenue: "The total revenue reported in the City's last available audited annual financial statement", net of certain transfers and contributed assets; revenue of listed City authorities included; ENMAX Corporation excluded.
+3.1.19 Total Debt: all outstanding principal on borrowings made or guaranteed by the municipality, less principal the City is entitled to recover (debentures, bonds, commercial paper, leases, PPP participation, loans, loan guarantees).
+3.1.20 Total Debt Service: "All principal and interest payments with respect to debt as defined above" payable within 12 months, less recoverable amounts.
+6.2.1 "Total Debt shall not exceed 1.6 times Revenue."
+6.2.2 "Total Debt service shall not exceed 0.28 times Revenue."
+6.2.3 City tax-supported debt service at most 10% of City tax-supported gross expenditures (net of recoveries).
+6.2.4 If a limit is exceeded, Administration prepares a plan to return within the limit in the next budget cycle.
+6.5.1 Target credit ratings: AA (high) DBRS, AA+ S&P.

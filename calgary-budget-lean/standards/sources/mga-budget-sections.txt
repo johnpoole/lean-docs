@@ -1,0 +1,62 @@
+Municipal Government Act, RSA 2000, c M-26 (Alberta). Text as published by
+Alberta King's Printer, "Current as of September 01, 2026", HTML edition:
+https://kings-printer.alberta.ca/1266.cfm?page=M26.cfm&leg_type=Acts&isbncln=9780779864300&display=html
+Read in a cloud browser on 2026-12-12. Copied verbatim, section by section.
+Only the sections used by the standards check are copied here.
+
+--- Section 242 (Adoption of operating budget)
+242(1) Each council must adopt an operating budget for each calendar year by January 1 of that calendar year.
+(2) and (3): a council may adopt an interim operating budget; an interim
+budget ceases to have any effect when the operating budget is adopted.
+[(2) and (3) summarized here, not copied; they are not used by any check.]
+
+--- Section 243 (Contents of operating budget)
+243(1) An operating budget must include the estimated amount of each of the following expenditures and transfers:
+(a) the amount needed to provide for the council’s policies and programs;
+(b) the amount needed to pay the debt obligations in respect of borrowings made to acquire, construct, remove or improve capital property;
+(b.1) the amount of expenditures and transfers needed to meet the municipality’s obligations as a member of a growth management board;
+(c) the amount needed to meet the requisitions or other amounts that the municipality is required to pay under an enactment;
+(c.1) the amount of expenditures and transfers needed to meet the municipality’s obligations for services funded under an intermunicipal collaboration framework;
+(d) if necessary, the amount needed to provide for a depreciation or depletion allowance, or both, for its municipal public utilities as defined in section 28;
+(e) repealed 2022 c16 s9(54);
+(f) the amount to be transferred to the capital budget;
+(g) the amount needed to recover any shortfall as required under section 244.
+243(2) An operating budget must include the estimated amount of each of the following sources of revenue and transfers:
+(a) property tax; (b) business tax; (c) business improvement area tax;
+(c.1) community revitalization levy; (d) special tax; (e) well drilling
+equipment tax; (e.1) clean energy improvement tax; (f) local improvement tax;
+(f.1) community aggregate payment levy; (g) grants;
+(h) transfers from the municipality’s accumulated surplus funds or reserves;
+(i) any other source.
+243(3) The estimated revenue and transfers under subsection (2) must be at least sufficient to pay the estimated expenditures and transfers under subsection (1).
+
+--- Section 244 (Shortfall)
+244(1) If the accumulated surplus, net of equity in tangible capital assets, is less than zero, the municipality must include a budgeted expenditure in the next calendar year that is sufficient to recover the shortfall.
+[(2) Minister may approve recovery over more than one year; (3) Minister may
+establish the budget. Summarized, not used.]
+
+--- Section 252 (Debt limit)
+252(1) No municipality may make a borrowing if the borrowing will cause the municipality to exceed its debt limit, unless the borrowing is approved by the Minister.
+[The debt limit itself is set by regulation under section 271. The regulation
+was not read. Calgary's own Council limit (Debt Policy CP2020-05) is used
+instead; see calgary-debt-policy.txt.]
+
+--- Section 283.1 (Financial plans and capital plans)
+283.1(1) In this section, ... (b) “financial plan” means a plan referred to in subsection (2).
+(2) Each municipality must prepare a written plan respecting its anticipated financial operations over a period of at least the next 3 financial years.
+(3) Each municipality must prepare a written plan respecting its anticipated capital property additions over a period of at least the next 5 financial years.
+(4) The 3 financial years referred to in subsection (2) and the 5 financial years referred to in subsection (3) do not include the financial year in which the financial plan or capital plan is prepared.
+(5) Council may elect to include more than 3 financial years in a financial plan or more than 5 financial years in a capital plan.
+(6) Council must annually review and update its financial plan and capital plan.
+(7) The Minister may make regulations respecting financial plans and capital plans ... (b) specifying the first financial year required to be reflected in a financial plan; (c) specifying the first financial year required to be reflected in a capital plan.
+269 The financial year of a municipality is the calendar year.
+
+--- Section 358.1 (Maximum tax ratio)
+358.1(1) In this section,
+(a) “non‑conforming municipality” means a municipality that has a tax ratio greater than 5:1 as calculated using the property tax rates set out in its most recently enacted property tax bylaw as at May 31, 2016;
+(c) “tax ratio”, in respect of a municipality, means the ratio of the highest non‑residential tax rate set out in the municipality’s property tax bylaw for a year to the lowest residential tax rate set out in the municipality’s property tax bylaw for the same year.
+(2) No municipality other than a non‑conforming municipality shall in any year have a tax ratio greater than 5:1.
+(3) A non‑conforming municipality shall not in any year have a tax ratio that is greater than the tax ratio as calculated using the property tax rates set out in its most recently enacted property tax bylaw as at May 31, 2016.
+[(3.1) to (8) concern non-conforming municipalities; not used.]
+Not read: the City of Calgary Charter regulation, which can vary some of these
+sections for Calgary.

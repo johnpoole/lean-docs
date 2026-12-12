@@ -2,6 +2,8 @@ import CalgaryBudget.Relations
 import CalgaryBudget.Ratios
 import CalgaryBudget.Findings
 import CalgaryBudget.Fees
+import CalgaryBudget.Standards
+import CalgaryBudget.StandardsTrack
 
 /-!
 # The City of Calgary 2027-2030 Budget, checked in Lean
@@ -9,7 +11,10 @@ import CalgaryBudget.Fees
 Source: "2027-2030 Budget: Investing for the future", C2026-0802 Attachment 2,
 402 pages. `Relations` holds every sum and cross-page agreement that was
 tested, `Ratios` every percentage and rate, and `Findings` restates the
-places that do not agree as small named theorems.
+places that do not agree as small named theorems. `Standards` and
+`StandardsTrack` are targeted: they test the budget against standards from
+outside it (Council policy, the Municipal Government Act, the City's own past
+budget-to-actual record, and GFOA guidance), with each reading named.
 -/
 
 #print axioms CalgaryBudget.rel01_exact
@@ -191,3 +196,48 @@ places that do not agree as small named theorems.
 #print axioms CalgaryBudget.Findings.land_use_example_uses_2026_fees
 #print axioms CalgaryBudget.Findings.appendix_c_index_is_one_page_out
 #print axioms CalgaryBudget.Findings.pipe_lengths
+#print axioms CalgaryBudget.Standards.mga_243_3_every_year
+#print axioms CalgaryBudget.Standards.mga_243_3_2027_only
+#print axioms CalgaryBudget.Standards.mga_243_3_exactly_balanced
+#print axioms CalgaryBudget.Standards.mga_283_1_operating_years
+#print axioms CalgaryBudget.Standards.mga_283_1_capital_years
+#print axioms CalgaryBudget.Standards.mga_358_1_tax_ratio_2027
+#print axioms CalgaryBudget.Standards.debt_limit_reading_same_year_revenue
+#print axioms CalgaryBudget.Standards.debt_limit_share_reading_same_year
+#print axioms CalgaryBudget.Standards.debt_limit_2026_chart_not_reproduced
+#print axioms CalgaryBudget.Standards.debt_limit_2030_needs_revenue
+#print axioms CalgaryBudget.Standards.debt_limit_2029_needs_revenue
+#print axioms CalgaryBudget.Standards.debt_limit_2030_against_2025_revenue
+#print axioms CalgaryBudget.Standards.fsr_minimum_uncommitted_reading
+#print axioms CalgaryBudget.Standards.fsr_target_uncommitted_reading
+#print axioms CalgaryBudget.Standards.fsr_margin_shrinks
+#print axioms CalgaryBudget.Standards.fsr_minimum_against_ongoing
+#print axioms CalgaryBudget.Standards.structural_balance_threshold
+#print axioms CalgaryBudget.Standards.structural_balance_margins
+#print axioms CalgaryBudget.Standards.structural_balance_all_recurring
+#print axioms CalgaryBudget.Standards.structural_balance_other_revenue_one_time
+#print axioms CalgaryBudget.Standards.gfoa_two_months_not_met
+#print axioms CalgaryBudget.Standards.track_net_taxes
+#print axioms CalgaryBudget.Standards.track_net_taxes_always_above
+#print axioms CalgaryBudget.Standards.track_sales_of_goods_and_services
+#print axioms CalgaryBudget.Standards.track_operating_grants
+#print axioms CalgaryBudget.Standards.track_operating_grants_always_above
+#print axioms CalgaryBudget.Standards.track_investment_income
+#print axioms CalgaryBudget.Standards.track_investment_income_always_above
+#print axioms CalgaryBudget.Standards.track_fines_and_penalties
+#print axioms CalgaryBudget.Standards.track_fines_and_penalties_always_below
+#print axioms CalgaryBudget.Standards.track_licences_permits_and_fees
+#print axioms CalgaryBudget.Standards.track_licences_permits_and_fees_always_above
+#print axioms CalgaryBudget.Standards.track_miscellaneous_revenue
+#print axioms CalgaryBudget.Standards.track_miscellaneous_revenue_always_above
+#print axioms CalgaryBudget.Standards.track_total_revenues
+#print axioms CalgaryBudget.Standards.track_total_revenues_always_above
+#print axioms CalgaryBudget.Standards.track_planning_and_development_services
+#print axioms CalgaryBudget.Standards.track_planning_and_development_services_always_below
+#print axioms CalgaryBudget.Standards.track_infrastructure_services
+#print axioms CalgaryBudget.Standards.track_community_services
+#print axioms CalgaryBudget.Standards.track_operational_services
+#print axioms CalgaryBudget.Standards.track_general_government
+#print axioms CalgaryBudget.Standards.track_general_government_always_below
+#print axioms CalgaryBudget.Standards.track_total_expenses
+#print axioms CalgaryBudget.Standards.track_total_expenses_always_below
