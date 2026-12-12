@@ -39,6 +39,14 @@ The steps used for every document in this repository, in order.
    - a fact the document states: check it by arithmetic or against a cited
      outside source;
    - an outside assumption: give its source, or label it unsupported.
+   **Outside standards must apply to the author.** Before testing a
+   document against an outside standard, write down why that standard
+   applies to the body that wrote the document: a law that binds it, its own
+   policy or stated benchmark, or guidance written for bodies of its kind in
+   its jurisdiction. A rule that binds some other body (another province's
+   or country's law) is not a standard for this one and does not go in the
+   results, however it was found. The page script refuses a standard with no
+   stated reason.
    This check is judgement, not proof. Lean guarantees the list is complete,
    not that each item on it is right.
 4. **Build.** Run `lake build` and keep the log:

@@ -314,4 +314,3 @@ framework's bands, and encodes MGA s.248(1).
 #print axioms CalgaryBudget.StandardsTax.tax_increase_above_population_and_mpi
 #print axioms CalgaryBudget.StandardsTax.compounded_2027_to_2030
 #print axioms CalgaryBudget.StandardsTax.tax_revenue_growth
-#print axioms CalgaryBudget.StandardsTax.every_increase_above_two_and_a_half

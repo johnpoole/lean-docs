@@ -48,8 +48,4 @@ theorem compounded_2027_to_2030 :
 theorem tax_revenue_growth :
     List.zipWith (fun a b => (2000 * (b - a) + a) / (2 * a)) taxRevenue taxRevenue.tail = [168, 115, 91, 74] := by decide +kernel
 
-/-- Every year's increase is above a 2.5% levy limit. -/
-theorem every_increase_above_two_and_a_half :
-    taxIncrease.all (fun t => decide (25 < t)) = true := by decide +kernel
-
 end CalgaryBudget.StandardsTax

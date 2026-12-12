@@ -38,7 +38,7 @@ are typed by hand in `viewer/image_tables.py`.
 ## Status
 
 Built locally with Lean 4.36.0 on 2026-12-12: `lake build` passed (20 jobs,
-294 axiom lines, no errors, no `sorry`). This covers the internal-consistency
+293 axiom lines, no errors, no `sorry`). This covers the internal-consistency
 files and the outside-standards files (`Standards.lean`, `StandardsTrack.lean`,
 `StandardsPEFA.lean`, `StandardsTax.lean`). `StandardsTax.lean` holds debt as a
 share of revenue and the tax increases against population growth plus inflation.

@@ -398,7 +398,6 @@
   "tax_increase_above_population_and_cpi": [],
   "tax_increase_above_population_and_mpi": [],
   "compounded_2027_to_2030": [],
-  "tax_revenue_growth": [],
-  "every_increase_above_two_and_a_half": []
+  "tax_revenue_growth": []
  }
 }

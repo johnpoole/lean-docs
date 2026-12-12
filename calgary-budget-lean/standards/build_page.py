@@ -45,6 +45,14 @@ need2030 = -(-10 * Y[2030]['debt'] // 16)
 rev25 = A[2025]['reported'] / 1000
 BADGE = dict(meets=('Meets', 'good'), depends=('Depends', 'warn'), notmet=('Not met', 'bad'), cannot=('Cannot be tested', 'mute'))
 def badge(k): return f'<span class="b {BADGE[k][1]}">{BADGE[k][0]}</span>'
+# Why each group of standards applies to the City of Calgary. A group with no reason here stops the build.
+APPLIES = {
+ 'Alberta law: Municipal Government Act': 'law that binds the City',
+ 'Council policy': 'the City’s own policy',
+ 'Tax increases': 'the City’s own stated benchmark',
+ 'Government Finance Officers Association (GFOA)': 'guidance written for local governments in the United States and Canada',
+ 'PEFA': 'framework written for scoring any national or subnational government',
+}
 ROWS = [
  ('Alberta law: Municipal Government Act', [
   ('s. 243(3)', 'Estimated revenue and transfers must at least cover estimated spending and transfers.', 'meets',
@@ -61,9 +69,7 @@ ROWS = [
   ('Fiscal Stability Reserve policy, target', 'The target is 15% of the same spending.', 'notmet', f"The highest year is {max(Y[y]['fsr'] for y in yrs) / 100:.2f}%.")]),
  ('Tax increases', [
   ('Population growth plus inflation', 'The benchmark the City uses for the growth of its own spending.', 'notmet',
-   f"The tax increase on existing properties is {t1(TAX)} in 2027 to 2030. Population growth plus inflation is {t1(CPI)}. Over the four years tax rises {comp(TAX):.1f}% and population plus inflation {comp(CPI):.1f}%. The budget says its spending increases will exceed population growth and inflation over the four years."),
-  ('A 2.5% yearly limit', 'Massachusetts law limits yearly growth in a municipality’s property tax levy to 2.5%, with new construction excluded, unless voters approve more.', 'notmet',
-   f"Every year is above 2.5%. The lowest is {min(TAX) / 10:.1f}%, in 2030.")]),
+   f"The tax increase on existing properties is {t1(TAX)} in 2027 to 2030. Population growth plus inflation is {t1(CPI)}. Over the four years tax rises {comp(TAX):.1f}% and population plus inflation {comp(CPI):.1f}%. The budget says its spending increases will exceed population growth and inflation over the four years.")]),
  ('Government Finance Officers Association (GFOA)', [
   ('Structurally balanced budget', 'Recurring revenue should be at least equal to recurring spending.', 'depends',
    f"If all revenue is recurring, revenue exceeds ongoing spending by ${Y[2027]['revenue'] - Y[2027]['ongoing']} million in 2027, rising to ${money(Y[2030]['revenue'] - Y[2030]['ongoing'])} million in 2030. If all of the line “All other revenue” is one-time, 2026 and 2027 fall short by ${Y[2026]['ongoing'] + Y[2026]['other'] - Y[2026]['revenue']} million and ${Y[2027]['ongoing'] + Y[2027]['other'] - Y[2027]['revenue']} million."),
@@ -71,6 +77,8 @@ ROWS = [
   ('Fund balance guideline', 'A general reserve of at least two months of operating revenue or spending, about 16.7%.', 'notmet',
    f"The uncommitted Fiscal Stability Reserve is {min(Y[y]['fsr'] for y in yrs) / 100:.1f}% to {max(Y[y]['fsr'] for y in yrs) / 100:.1f}%, under one month. GFOA adds that the largest governments may need significantly less.")]),
 ]
+assert APPLIES.get('PEFA')
+for group, _ in ROWS: assert APPLIES.get(group), 'no reason given why this standard applies to the City: ' + group
 def tenths(k): return ', '.join(f'{t / 10:.1f}%' for t in S[k]['tenths'])
 PEFA = [
  ('PI-1', 'Total spending against budget', 'A: 95 to 105% in two of three years. B: 90 to 110%. C: 85 to 115%.',
@@ -175,7 +183,6 @@ tbody th{{font-weight:600}}tr.tot>*{{font-weight:700;border-top:2px solid var(--
 <li>City of Calgary policy CFO002, <em>Fiscal Stability Reserve</em>: clauses C and D.</li>
 <li>City of Calgary Annual Financial Reports for <a href="https://www-prd.calgary.ca/content/dam/www/cfod/finance/documents/Finance-2023-Annual-Report.pdf">2023</a>, <a href="https://www-prd.calgary.ca/content/dam/www/cfod/finance/documents/Finance-2024-Annual-Report.pdf">2024</a> and <a href="https://www.calgary.ca/content/dam/www/cfod/finance/documents/2025-Annual-Financial-Report.pdf">2025</a>: budget-to-actual tables, statements of operations and debt limit notes.</li>
 <li>City of Calgary, <a href="https://www.calgary.ca/CA/city-manager/Pages/Our-Finances/Financial-facts/Managing-city-finances.aspx">Managing City finances</a>: population growth plus inflation as a benchmark.</li>
-<li>Institute on Taxation and Economic Policy, <a href="https://itep.org/effects-of-property-tax-limits/">Effects of property tax limits</a>: Massachusetts Proposition 2½.</li>
 <li>GFOA, <em>Achieving a Structurally Balanced Budget</em> (2012) and <em>Fund Balance Guidelines for the General Fund</em> (2015).</li>
 <li>PEFA Secretariat, <em>PEFA Framework</em> (2016), indicators PI-1 to PI-3, and <em>Guidance for Subnational Government Assessments</em> (2023).</li>
 </ul>
