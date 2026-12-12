@@ -133,6 +133,36 @@
   "ratio07_all_reachable": [],
   "ratio08_all_reachable": [],
   "ratio09_all_reachable": [],
+  "fee_rows": [],
+  "fee_increases": [
+   "propext"
+  ],
+  "just_over_half": [
+   "propext"
+  ],
+  "decreases_only_in_2027": [
+   "propext"
+  ],
+  "yPlanningApplications2027_counts": [],
+  "yPlanningApplications2028_counts": [],
+  "yPlanningApplications2029_counts": [],
+  "yPlanningApplications2030_counts": [],
+  "ySubdivision2027_counts": [],
+  "ySubdivision2028_counts": [],
+  "ySubdivision2029_counts": [],
+  "ySubdivision2030_counts": [],
+  "yBusinessLicence2027_counts": [],
+  "yBusinessLicence2028_counts": [],
+  "yBusinessLicence2029_counts": [],
+  "yBusinessLicence2030_counts": [],
+  "yBuildingTradePermit2027_counts": [],
+  "yBuildingTradePermit2028_counts": [],
+  "yBuildingTradePermit2029_counts": [],
+  "yBuildingTradePermit2030_counts": [],
+  "yPlanningDocumentsRecords2027_counts": [],
+  "yPlanningDocumentsRecords2028_counts": [],
+  "yPlanningDocumentsRecords2029_counts": [],
+  "yPlanningDocumentsRecords2030_counts": [],
   "corporate_programs_change": [],
   "corporate_programs_change_is_not_rounding": [
    "propext",
@@ -153,6 +183,11 @@
   "tax_share": [],
   "combined_growth_rises_in_2030": [],
   "debt_per_person_uses_total_debt": [],
-  "reserve_share_base": []
+  "reserve_share_base": [],
+  "building_permit_2029_and_2030": [],
+  "planning_applications_2030": [],
+  "land_use_example_uses_2026_fees": [],
+  "appendix_c_index_is_one_page_out": [],
+  "pipe_lengths": []
  }
 }

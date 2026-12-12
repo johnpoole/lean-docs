@@ -1,6 +1,7 @@
 import CalgaryBudget.Relations
 import CalgaryBudget.Ratios
 import CalgaryBudget.Findings
+import CalgaryBudget.Fees
 
 /-!
 # The City of Calgary 2027-2030 Budget, checked in Lean
@@ -143,6 +144,30 @@ places that do not agree as small named theorems.
 #print axioms CalgaryBudget.ratio07_all_reachable
 #print axioms CalgaryBudget.ratio08_all_reachable
 #print axioms CalgaryBudget.ratio09_all_reachable
+#print axioms CalgaryBudget.Fees.fee_rows
+#print axioms CalgaryBudget.Fees.fee_increases
+#print axioms CalgaryBudget.Fees.just_over_half
+#print axioms CalgaryBudget.Fees.decreases_only_in_2027
+#print axioms CalgaryBudget.Fees.yPlanningApplications2027_counts
+#print axioms CalgaryBudget.Fees.yPlanningApplications2028_counts
+#print axioms CalgaryBudget.Fees.yPlanningApplications2029_counts
+#print axioms CalgaryBudget.Fees.yPlanningApplications2030_counts
+#print axioms CalgaryBudget.Fees.ySubdivision2027_counts
+#print axioms CalgaryBudget.Fees.ySubdivision2028_counts
+#print axioms CalgaryBudget.Fees.ySubdivision2029_counts
+#print axioms CalgaryBudget.Fees.ySubdivision2030_counts
+#print axioms CalgaryBudget.Fees.yBusinessLicence2027_counts
+#print axioms CalgaryBudget.Fees.yBusinessLicence2028_counts
+#print axioms CalgaryBudget.Fees.yBusinessLicence2029_counts
+#print axioms CalgaryBudget.Fees.yBusinessLicence2030_counts
+#print axioms CalgaryBudget.Fees.yBuildingTradePermit2027_counts
+#print axioms CalgaryBudget.Fees.yBuildingTradePermit2028_counts
+#print axioms CalgaryBudget.Fees.yBuildingTradePermit2029_counts
+#print axioms CalgaryBudget.Fees.yBuildingTradePermit2030_counts
+#print axioms CalgaryBudget.Fees.yPlanningDocumentsRecords2027_counts
+#print axioms CalgaryBudget.Fees.yPlanningDocumentsRecords2028_counts
+#print axioms CalgaryBudget.Fees.yPlanningDocumentsRecords2029_counts
+#print axioms CalgaryBudget.Fees.yPlanningDocumentsRecords2030_counts
 #print axioms CalgaryBudget.Findings.corporate_programs_change
 #print axioms CalgaryBudget.Findings.corporate_programs_change_is_not_rounding
 #print axioms CalgaryBudget.Findings.nonresidential_2029
@@ -161,3 +186,8 @@ places that do not agree as small named theorems.
 #print axioms CalgaryBudget.Findings.combined_growth_rises_in_2030
 #print axioms CalgaryBudget.Findings.debt_per_person_uses_total_debt
 #print axioms CalgaryBudget.Findings.reserve_share_base
+#print axioms CalgaryBudget.Findings.building_permit_2029_and_2030
+#print axioms CalgaryBudget.Findings.planning_applications_2030
+#print axioms CalgaryBudget.Findings.land_use_example_uses_2026_fees
+#print axioms CalgaryBudget.Findings.appendix_c_index_is_one_page_out
+#print axioms CalgaryBudget.Findings.pipe_lengths

@@ -14,12 +14,20 @@ whole document:
   tables that give a total or name a capital business case.
 - **Read by Claude for claims with figures:** pages 4 to 26, 44 to 77 and 246
   to 253.
-- **Not read for meaning:** the descriptive text on the department and
-  business unit pages (78 to 245) apart from the notes.
-- **Not checked at all:** the fee schedules, bylaw amendments and glossary
-  (pages 254 to 402), and the data in charts.
-- **No premise was checked by a second reader**, and no figure was checked
-  against an outside source.
+- **Department text (pages 78 to 245):** every sentence with a figure was
+  pulled out by script. Only three dollar figures sit outside the notes and
+  none can be traced to anything else in the document. The rest is
+  description with nothing internal to test it against.
+- **Fee schedules (pages 257 to 361):** compared year to year
+  (`CalgaryBudget/Fees.lean`). Ten of these pages are pictures and were read
+  by OCR and by eye.
+- **Not checked:** the bylaw amendments (pages 363 to 398), the glossary, and
+  charts that do not print their values.
+- **Second reader:** a separate AI agent that had not seen this work re-read
+  the 168 hand-typed figures and the figures behind each finding in the first
+  pass from the PDF. Every figure matched. The Appendix C findings were added
+  afterwards and have not had a second reading. No person has checked
+  anything, and no figure was checked against an outside source.
 
 Three tables exist in the PDF only as pictures: the financial summary on
 page 11 and the operating tables for the Calgary Police Service (page 102)
@@ -29,7 +37,7 @@ are typed by hand in `viewer/image_tables.py`.
 
 ## Status
 
-Built locally with Lean 4.36.0. `lake build` passed (10 jobs, 150 axiom
+Built locally with Lean 4.36.0. `lake build` passed (12 jobs, 179 axiom
 lines, no errors). The first build failed: Lean rejected a count the script
 had asserted, because a figure repeated on another page was being allowed a
 rounding margin. That was fixed so repeated figures must match exactly.
@@ -54,6 +62,16 @@ half-units) is the formalizer's choice.
 ## Findings
 
 Do not agree:
+
+- Appendix C: Building & Trade Permit fees for 2029 are about 7.1% above 2028
+  and the 2030 schedule equals 2029; the budget states 3.5% in each year
+  (`building_permit_2029_and_2030`). In the 2030 Planning Applications
+  schedule one fee component is unchanged in 22 places
+  (`planning_applications_2030`). Worked examples on the 2028 to 2030 Land Use
+  Amendment schedules use 2026 fees (`land_use_example_uses_2026_fees`). All 18
+  page numbers in the index on page 256 are one too low
+  (`appendix_c_index_is_one_page_out`).
+- Pages 138 and 247: pipe lengths of 16,900 km and 14,184 km (`pipe_lengths`).
 
 - Page 64: Corporate Programs "change in 2027" is printed 205; 405 less 202
   is 203 (`corporate_programs_change`).

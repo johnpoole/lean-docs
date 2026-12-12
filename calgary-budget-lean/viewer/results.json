@@ -1275,5 +1275,216 @@
 "ratio07_all_reachable",
 "ratio08_all_reachable",
 "ratio09_all_reachable"
+],
+"fees": {
+"rows": 494,
+"five": 471,
+"changes": 1844,
+"increases": 1566,
+"le4": 838,
+"decreases": 10,
+"dec2027": 10
+},
+"yearly": [
+{
+"id": "yPlanningApplications2027",
+"name": "Planning Applications",
+"year": 2027,
+"claim": 15.0,
+"n": 82,
+"at": 80,
+"unchanged": 0,
+"other": 2
+},
+{
+"id": "yPlanningApplications2028",
+"name": "Planning Applications",
+"year": 2028,
+"claim": 10.0,
+"n": 97,
+"at": 95,
+"unchanged": 0,
+"other": 2
+},
+{
+"id": "yPlanningApplications2029",
+"name": "Planning Applications",
+"year": 2029,
+"claim": 3.5,
+"n": 133,
+"at": 133,
+"unchanged": 0,
+"other": 0
+},
+{
+"id": "yPlanningApplications2030",
+"name": "Planning Applications",
+"year": 2030,
+"claim": 3.5,
+"n": 136,
+"at": 96,
+"unchanged": 22,
+"other": 18
+},
+{
+"id": "ySubdivision2027",
+"name": "Subdivision",
+"year": 2027,
+"claim": 15.0,
+"n": 33,
+"at": 33,
+"unchanged": 0,
+"other": 0
+},
+{
+"id": "ySubdivision2028",
+"name": "Subdivision",
+"year": 2028,
+"claim": 10.0,
+"n": 48,
+"at": 48,
+"unchanged": 0,
+"other": 0
+},
+{
+"id": "ySubdivision2029",
+"name": "Subdivision",
+"year": 2029,
+"claim": 3.5,
+"n": 48,
+"at": 48,
+"unchanged": 0,
+"other": 0
+},
+{
+"id": "ySubdivision2030",
+"name": "Subdivision",
+"year": 2030,
+"claim": 3.5,
+"n": 48,
+"at": 48,
+"unchanged": 0,
+"other": 0
+},
+{
+"id": "yBusinessLicence2027",
+"name": "Business Licence",
+"year": 2027,
+"claim": 3.5,
+"n": 492,
+"at": 185,
+"unchanged": 17,
+"other": 290
+},
+{
+"id": "yBusinessLicence2028",
+"name": "Business Licence",
+"year": 2028,
+"claim": 3.5,
+"n": 516,
+"at": 197,
+"unchanged": 19,
+"other": 300
+},
+{
+"id": "yBusinessLicence2029",
+"name": "Business Licence",
+"year": 2029,
+"claim": 3.5,
+"n": 523,
+"at": 261,
+"unchanged": 21,
+"other": 241
+},
+{
+"id": "yBusinessLicence2030",
+"name": "Business Licence",
+"year": 2030,
+"claim": 3.5,
+"n": 516,
+"at": 252,
+"unchanged": 20,
+"other": 244
+},
+{
+"id": "yBuildingTradePermit2027",
+"name": "Building & Trade Permit",
+"year": 2027,
+"claim": 15.0,
+"n": 34,
+"at": 34,
+"unchanged": 0,
+"other": 0
+},
+{
+"id": "yBuildingTradePermit2028",
+"name": "Building & Trade Permit",
+"year": 2028,
+"claim": 10.0,
+"n": 38,
+"at": 36,
+"unchanged": 0,
+"other": 2
+},
+{
+"id": "yBuildingTradePermit2029",
+"name": "Building & Trade Permit",
+"year": 2029,
+"claim": 3.5,
+"n": 18,
+"at": 3,
+"unchanged": 0,
+"other": 15
+},
+{
+"id": "yBuildingTradePermit2030",
+"name": "Building & Trade Permit",
+"year": 2030,
+"claim": 3.5,
+"n": 10,
+"at": 2,
+"unchanged": 8,
+"other": 0
+},
+{
+"id": "yPlanningDocumentsRecords2027",
+"name": "Planning Documents & Records",
+"year": 2027,
+"claim": 15.0,
+"n": 8,
+"at": 8,
+"unchanged": 0,
+"other": 0
+},
+{
+"id": "yPlanningDocumentsRecords2028",
+"name": "Planning Documents & Records",
+"year": 2028,
+"claim": 10.0,
+"n": 8,
+"at": 8,
+"unchanged": 0,
+"other": 0
+},
+{
+"id": "yPlanningDocumentsRecords2029",
+"name": "Planning Documents & Records",
+"year": 2029,
+"claim": 3.5,
+"n": 10,
+"at": 10,
+"unchanged": 0,
+"other": 0
+},
+{
+"id": "yPlanningDocumentsRecords2030",
+"name": "Planning Documents & Records",
+"year": 2030,
+"claim": 3.5,
+"n": 10,
+"at": 10,
+"unchanged": 0,
+"other": 0
+}
 ]
 }

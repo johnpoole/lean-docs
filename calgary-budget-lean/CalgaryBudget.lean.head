@@ -1,6 +1,7 @@
 import CalgaryBudget.Relations
 import CalgaryBudget.Ratios
 import CalgaryBudget.Findings
+import CalgaryBudget.Fees
 
 /-!
 # The City of Calgary 2027-2030 Budget, checked in Lean
@@ -143,3 +144,27 @@ places that do not agree as small named theorems.
 #print axioms CalgaryBudget.ratio07_all_reachable
 #print axioms CalgaryBudget.ratio08_all_reachable
 #print axioms CalgaryBudget.ratio09_all_reachable
+#print axioms CalgaryBudget.Fees.fee_rows
+#print axioms CalgaryBudget.Fees.fee_increases
+#print axioms CalgaryBudget.Fees.just_over_half
+#print axioms CalgaryBudget.Fees.decreases_only_in_2027
+#print axioms CalgaryBudget.Fees.yPlanningApplications2027_counts
+#print axioms CalgaryBudget.Fees.yPlanningApplications2028_counts
+#print axioms CalgaryBudget.Fees.yPlanningApplications2029_counts
+#print axioms CalgaryBudget.Fees.yPlanningApplications2030_counts
+#print axioms CalgaryBudget.Fees.ySubdivision2027_counts
+#print axioms CalgaryBudget.Fees.ySubdivision2028_counts
+#print axioms CalgaryBudget.Fees.ySubdivision2029_counts
+#print axioms CalgaryBudget.Fees.ySubdivision2030_counts
+#print axioms CalgaryBudget.Fees.yBusinessLicence2027_counts
+#print axioms CalgaryBudget.Fees.yBusinessLicence2028_counts
+#print axioms CalgaryBudget.Fees.yBusinessLicence2029_counts
+#print axioms CalgaryBudget.Fees.yBusinessLicence2030_counts
+#print axioms CalgaryBudget.Fees.yBuildingTradePermit2027_counts
+#print axioms CalgaryBudget.Fees.yBuildingTradePermit2028_counts
+#print axioms CalgaryBudget.Fees.yBuildingTradePermit2029_counts
+#print axioms CalgaryBudget.Fees.yBuildingTradePermit2030_counts
+#print axioms CalgaryBudget.Fees.yPlanningDocumentsRecords2027_counts
+#print axioms CalgaryBudget.Fees.yPlanningDocumentsRecords2028_counts
+#print axioms CalgaryBudget.Fees.yPlanningDocumentsRecords2029_counts
+#print axioms CalgaryBudget.Fees.yPlanningDocumentsRecords2030_counts

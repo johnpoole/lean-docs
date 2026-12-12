@@ -1,0 +1,9401 @@
+{
+"fees": [
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Adult Mini-Theatre",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Advertiser Canvasser or Fire Code Inspections | Distributor",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Alarm Agency",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Alcohol Beverage Fire Code Inspections | Manufacturer",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "ALCOHOL BEVERAGE SALES",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "ALCOHOL BEVERAGE SALES",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Amusement Arcade",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Apartment Building Operator Fire Code Inspections | 1-3 storeys",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Apartment Building Operator Fire Code Inspections | More than three storeys",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | 9211 AUTO BODY SHOP - Fire Code Inspections | MOBILE PAINT REPAIR 9211",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Auto Body Shop Fire Code Inspections | 9210",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Bicycle Courier Agency",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Body Rub Centre",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Cannabis Facility",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Cannabis Store",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Carnival or Circus (Non-Res) - Fire Code Inspections | 2411",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Carnival or Circus - 2410",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Cinema",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Cleaning Service (Commercial Fire Code Inspections | & Residential) 14111",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Cleaning Service (Commercial Fire Code Inspections | Only) 14110",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Concert (per day)",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Concert Facility",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Container Depot",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Contractor",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Dating or Escort Service",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Distribution Manager",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Electronic Repair Shop",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 257,
+"unit": "Calgary Fire Department",
+"label": "Entertainment Establishment",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Exotic Entertainment Agency",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Extended Dance Event (per Fire Code Inspections | event)",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Fabric Cleaning",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Food Service – Premises (No Fire Code Inspections | Seating) 1312",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Food Service – Premises Fire Code Inspections | (Seating) 1311",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Food Service – Premises 1310",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Fuel Sales/Storage",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Furniture Refinishing",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Hotel/Motel",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Kennel Service/Pet Dealer",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Liquor Store",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Lodging House",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Manufacturer",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Market",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Massage Centre",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Model Studio",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Motor Vehicle Dealer – No Fire Code Inspections | Premises",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Motor Vehicle Dealer – Fire Code Inspections | Premises",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Motor Vehicle Repair & Fire Code Inspections | Service",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Office Building Operator",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Pawnbroker",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Payday Lender",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Personal Service",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Personal Service (Tattoo Fire Code Inspections | Parlour)",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Photographer",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Retail Dealer – Premises",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Retail Dealer – Premises (Mail Fire Code Inspections | order)",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Salvage Yard/Auto Wrecker",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "School – Driver’s Education",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | School – Vocational, Fire Code Inspections | Commercial",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Secondhand Dealer",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Security Consulting Agency",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 258,
+"unit": "Calgary Fire Department",
+"label": "Tobacco Retailer",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Trade Show",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Warehousing",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Wholesaler",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "New Business Licence - | Full Service Food Vehicle Fire Code Inspections | (Food Truck)",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Short Term Rental - Tier 1",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Short Term Rental - Tier 2",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Adult Mini-Theatre",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Alarm Agency",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | ALCOHOL BEVERAGE SALES",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | ALCOHOL BEVERAGE SALES",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Amusement Arcade",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Auto Body Shop 9210",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Bicycle Courier Agency",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Body Rub Centre",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Cannabis Facility",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Cannabis Store",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Carnival Or Circus - 2410",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 259,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Cinema",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Concert (per day)",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Concert Facility",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Container Depot",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Contractor",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Dating or Escort Service",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Distribution Manager",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Electronic Repair Shop",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Entertainment Establishment",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Exotic Entertainment Agency",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Fabric Cleaning",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Food Service - Premises 1310",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Fuel Sales/Storage",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Furniture Refinishing",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Hotel/Motel",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Kennel Service/Pet Dealer",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Liquor Store",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 260,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Lodging House",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Manufacturer",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Market",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Massage Centre",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Model Studio",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Office Building Operator",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Pawnbroker",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Payday Lender",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Personal Service",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Photographer",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Retail Dealer – Premises",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$72.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+72.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Salvage Yard/Auto Wrecker",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | School – Driver’s Education",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Secondhand Dealer",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Security Consulting Agency",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Tobacco Retailer",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 261,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Trade Show",
+"cells": [
+"$227.00",
+"$258.00",
+"$293.00",
+"$332.00",
+"$377.00"
+],
+"vals": [
+227.0,
+258.0,
+293.0,
+332.0,
+377.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Warehousing",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Wholesaler",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Full Service Food Vehicle",
+"cells": [
+"$69.00",
+"$80.00",
+"$91.00",
+"$103.00",
+"$117.00"
+],
+"vals": [
+69.0,
+80.0,
+91.0,
+103.0,
+117.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Short Term Rental - Tier 1",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Licence - Fire Code | Short Term Rental - Tier 2",
+"cells": [
+"$117.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+117.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Permit Fee | Open Air Fire Permits",
+"cells": [
+"$174.00",
+"$178.00",
+"$181.00",
+"$185.00",
+"$189.00"
+],
+"vals": [
+174.0,
+178.0,
+181.0,
+185.0,
+189.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Permit Fee | Permits/Ground Thawing",
+"cells": [
+"$1,809.00",
+"$1,847.00",
+"$1,882.00",
+"$1,923.00",
+"$1,963.00"
+],
+"vals": [
+1809.0,
+1847.0,
+1882.0,
+1923.0,
+1963.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Permit Fee | Permits/Ground Thawing",
+"cells": [
+"$182.00",
+"$186.00",
+"$190.00",
+"$194.00",
+"$198.00"
+],
+"vals": [
+182.0,
+186.0,
+190.0,
+194.0,
+198.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Permit Fee | Special Effects Permit",
+"cells": [
+"$417.00",
+"$425.00",
+"$433.00",
+"$443.00",
+"$452.00"
+],
+"vals": [
+417.0,
+425.0,
+433.0,
+443.0,
+452.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Permit Fee | Pyrotechnics Permit",
+"cells": [
+"$416.00",
+"$425.00",
+"$433.00",
+"$443.00",
+"$452.00"
+],
+"vals": [
+416.0,
+425.0,
+433.0,
+443.0,
+452.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Permit Fee",
+"cells": [
+"$416.00",
+"$425.00",
+"$433.00",
+"$443.00",
+"$452.00"
+],
+"vals": [
+416.0,
+425.0,
+433.0,
+443.0,
+452.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Permit Fee | Card (Per card/new or",
+"cells": [
+"$49.00",
+"$50.00",
+"$51.00",
+"$52.00",
+"$53.00"
+],
+"vals": [
+49.0,
+50.0,
+51.0,
+52.0,
+53.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Permit Fee",
+"cells": [
+"$128.00",
+"$160.00",
+"$163.00",
+"$167.00",
+"$170.00"
+],
+"vals": [
+128.0,
+160.0,
+163.0,
+167.0,
+170.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Permit Fee | Blasting Permit - per site",
+"cells": [
+"$1,809.00",
+"$1,847.00",
+"$1,882.00",
+"$1,923.00",
+"$1,963.00"
+],
+"vals": [
+1809.0,
+1847.0,
+1882.0,
+1923.0,
+1963.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Permit Fee",
+"cells": [
+"$1,808.00",
+"$1,847.00",
+"$1,882.00",
+"$1,923.00",
+"$1,963.00"
+],
+"vals": [
+1808.0,
+1847.0,
+1882.0,
+1923.0,
+1963.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Service Fee | Documents (Incident report,",
+"cells": [
+"$102.00",
+"$100.00",
+"$102.00",
+"$104.00",
+"$106.00"
+],
+"vals": [
+102.0,
+100.0,
+102.0,
+104.0,
+106.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Service Fee | land search, property report)",
+"cells": [
+"-",
+"$100.00",
+"$102.00",
+"$104.00",
+"$106.00"
+],
+"vals": [
+null,
+100.0,
+102.0,
+104.0,
+106.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Service Fee | Origin and Cause Report,",
+"cells": [
+"$273.00",
+"$310.00",
+"$352.00",
+"$399.00",
+"$453.00"
+],
+"vals": [
+273.0,
+310.0,
+352.0,
+399.0,
+453.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Service Fee",
+"cells": [
+"$61.00",
+"$69.00",
+"$78.00",
+"$89.00",
+"$101.00"
+],
+"vals": [
+61.0,
+69.0,
+78.0,
+89.0,
+101.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | Reviews & Site Inspections",
+"cells": [
+"$253.00",
+"$287.00",
+"$326.00",
+"$370.00",
+"$420.00"
+],
+"vals": [
+253.0,
+287.0,
+326.0,
+370.0,
+420.0
+]
+},
+{
+"page": 262,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | Subdivision, Development",
+"cells": [
+"$129.00",
+"$160.00",
+"$163.00",
+"$167.00",
+"$170.00"
+],
+"vals": [
+129.0,
+160.0,
+163.0,
+167.0,
+170.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee",
+"cells": [
+"$73.00",
+"$75.00",
+"$85.00",
+"$97.00",
+"$110.00"
+],
+"vals": [
+73.0,
+75.0,
+85.0,
+97.0,
+110.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee",
+"cells": [
+"$146.00",
+"$160.00",
+"$182.00",
+"$206.00",
+"$234.00"
+],
+"vals": [
+146.0,
+160.0,
+182.0,
+206.0,
+234.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | card (Occ load 61-120",
+"cells": [
+"$152.00",
+"$160.00",
+"$182.00",
+"$206.00",
+"$234.00"
+],
+"vals": [
+152.0,
+160.0,
+182.0,
+206.0,
+234.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee",
+"cells": [
+"$304.00",
+"$300.00",
+"$341.00",
+"$386.00",
+"$439.00"
+],
+"vals": [
+304.0,
+300.0,
+341.0,
+386.0,
+439.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | card (Occ load 121-999",
+"cells": [
+"$304.00",
+"$300.00",
+"$341.00",
+"$386.00",
+"$439.00"
+],
+"vals": [
+304.0,
+300.0,
+341.0,
+386.0,
+439.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee",
+"cells": [
+"$608.00",
+"$600.00",
+"$681.00",
+"$773.00",
+"$877.00"
+],
+"vals": [
+608.0,
+600.0,
+681.0,
+773.0,
+877.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | card (Occ load 1000 +",
+"cells": [
+"$608.00",
+"$600.00",
+"$681.00",
+"$773.00",
+"$877.00"
+],
+"vals": [
+608.0,
+600.0,
+681.0,
+773.0,
+877.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee",
+"cells": [
+"$1,216.00",
+"$1,200.00",
+"$1,362.00",
+"$1,546.00",
+"$1,755.00"
+],
+"vals": [
+1216.0,
+1200.0,
+1362.0,
+1546.0,
+1755.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee",
+"cells": [
+"$152.00",
+"$155.00",
+"$158.00",
+"$162.00",
+"$165.00"
+],
+"vals": [
+152.0,
+155.0,
+158.0,
+162.0,
+165.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | Fire Drills (Commercial)",
+"cells": [
+"$152.00",
+"$155.00",
+"$158.00",
+"$162.00",
+"$165.00"
+],
+"vals": [
+152.0,
+155.0,
+158.0,
+162.0,
+165.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | Provincial Licence Inspection",
+"cells": [
+"$152.00",
+"$155.00",
+"$158.00",
+"$162.00",
+"$165.00"
+],
+"vals": [
+152.0,
+155.0,
+158.0,
+162.0,
+165.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee",
+"cells": [
+"$152.00",
+"$160.00",
+"$163.00",
+"$167.00",
+"$170.00"
+],
+"vals": [
+152.0,
+160.0,
+163.0,
+167.0,
+170.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee",
+"cells": [
+"$296.00",
+"$336.00",
+"$382.00",
+"$433.00",
+"$492.00"
+],
+"vals": [
+296.0,
+336.0,
+382.0,
+433.0,
+492.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee",
+"cells": [
+"$116.00",
+"$133.00",
+"$151.00",
+"$171.00",
+"$194.00"
+],
+"vals": [
+116.0,
+133.0,
+151.0,
+171.0,
+194.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | (1st non-compliant re-",
+"cells": [
+"$304.00",
+"$300.00",
+"$341.00",
+"$386.00",
+"$439.00"
+],
+"vals": [
+304.0,
+300.0,
+341.0,
+386.0,
+439.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | (2nd non-compliant re-",
+"cells": [
+"$608.00",
+"$600.00",
+"$681.00",
+"$773.00",
+"$877.00"
+],
+"vals": [
+608.0,
+600.0,
+681.0,
+773.0,
+877.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | (3rd and subsequent non-",
+"cells": [
+"$1,216.00",
+"$1,200.00",
+"$1,362.00",
+"$1,546.00",
+"$1,755.00"
+],
+"vals": [
+1216.0,
+1200.0,
+1362.0,
+1546.0,
+1755.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | after regular hours - per",
+"cells": [
+"$253.00",
+"$258.00",
+"$263.00",
+"$269.00",
+"$274.00"
+],
+"vals": [
+253.0,
+258.0,
+263.0,
+269.0,
+274.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee",
+"cells": [
+"$131.00",
+"$160.00",
+"$163.00",
+"$167.00",
+"$170.00"
+],
+"vals": [
+131.0,
+160.0,
+163.0,
+167.0,
+170.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee",
+"cells": [
+"$146.00",
+"$160.00",
+"$163.00",
+"$167.00",
+"$170.00"
+],
+"vals": [
+146.0,
+160.0,
+163.0,
+167.0,
+170.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | an approved plan - (Per hour,",
+"cells": [
+"-",
+"$160.00",
+"$163.00",
+"$167.00",
+"$170.00"
+],
+"vals": [
+null,
+160.0,
+163.0,
+167.0,
+170.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | Fire Safety Plan review",
+"cells": [
+"$126.00",
+"$160.00",
+"$182.00",
+"$206.00",
+"$234.00"
+],
+"vals": [
+126.0,
+160.0,
+182.0,
+206.0,
+234.0
+]
+},
+{
+"page": 263,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | Demolition plan review",
+"cells": [
+"$126.00",
+"$160.00",
+"$182.00",
+"$206.00",
+"$234.00"
+],
+"vals": [
+126.0,
+160.0,
+182.0,
+206.0,
+234.0
+]
+},
+{
+"page": 264,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | minimum 2 hours, review,",
+"cells": [
+"$128.00",
+"$160.00",
+"$163.00",
+"$167.00",
+"$170.00"
+],
+"vals": [
+128.0,
+160.0,
+163.0,
+167.0,
+170.0
+]
+},
+{
+"page": 264,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee | Annual Operator’s Certificate",
+"cells": [
+"$87.00",
+"$98.00",
+"$112.00",
+"$127.00",
+"$144.00"
+],
+"vals": [
+87.0,
+98.0,
+112.0,
+127.0,
+144.0
+]
+},
+{
+"page": 264,
+"unit": "Calgary Fire Department",
+"label": "Inspection Services Fee",
+"cells": [
+"$45.00",
+"$50.00",
+"$58.00",
+"$66.00",
+"$75.00"
+],
+"vals": [
+45.0,
+50.0,
+58.0,
+66.0,
+75.0
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Signs 30 SQ FT or Larger",
+"cells": [
+"$260.00",
+"$265.20",
+"$270.50",
+"$275.91",
+"$281.43"
+],
+"vals": [
+260.0,
+265.2,
+270.5,
+275.91,
+281.43
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Signs 15 SQ FT to 29 SQ FT",
+"cells": [
+"$130.00",
+"$132.60",
+"$135.25",
+"$137.96",
+"$140.72"
+],
+"vals": [
+130.0,
+132.6,
+135.25,
+137.96,
+140.72
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Community Standards Fee - | Signs - Portable Signs on Signs | Trailer",
+"cells": [
+"$260.00",
+"$265.20",
+"$270.50",
+"$275.91",
+"$281.43"
+],
+"vals": [
+260.0,
+265.2,
+270.5,
+275.91,
+281.43
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Signs - All other Signs",
+"cells": [
+"$67.00",
+"$68.34",
+"$69.71",
+"$71.10",
+"$72.52"
+],
+"vals": [
+67.0,
+68.34,
+69.71,
+71.1,
+72.52
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Shopping Carts",
+"cells": [
+"$37.50",
+"$38.25",
+"$39.02",
+"$39.80",
+"$40.59"
+],
+"vals": [
+37.5,
+38.25,
+39.02,
+39.8,
+40.59
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Newspaper Boxes",
+"cells": [
+"$101.00",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+101.0,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Community Standards Fee - | Containers and Roll-Off Containers and Roll-Off Bins | Bins",
+"cells": [
+"$402.00",
+"$410.04",
+"$418.24",
+"$426.61",
+"$435.14"
+],
+"vals": [
+402.0,
+410.04,
+418.24,
+426.61,
+435.14
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Property Clean-ups,",
+"cells": [
+"$96.00",
+"$97.92",
+"$99.88",
+"$101.88",
+"$103.91"
+],
+"vals": [
+96.0,
+97.92,
+99.88,
+101.88,
+103.91
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Property Clean-ups,",
+"cells": [
+"$1.00",
+"$1.02",
+"$1.04",
+"$1.06",
+"$1.08"
+],
+"vals": [
+1.0,
+1.02,
+1.04,
+1.06,
+1.08
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Property Clean-ups,",
+"cells": [
+"$2.50",
+"$2.55",
+"$2.60",
+"$2.65",
+"$2.71"
+],
+"vals": [
+2.5,
+2.55,
+2.6,
+2.65,
+2.71
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Property Clean-ups,",
+"cells": [
+"$5.00",
+"$5.10",
+"$5.20",
+"$5.31",
+"$5.41"
+],
+"vals": [
+5.0,
+5.1,
+5.2,
+5.31,
+5.41
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Pet Licensing Fee | Cat Adoption fees",
+"cells": [
+"$169.00",
+"$171.00",
+"$171.00",
+"$173.00",
+"$173.00"
+],
+"vals": [
+169.0,
+171.0,
+171.0,
+173.0,
+173.0
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Pet Licensing Fee | Dog adoption fees",
+"cells": [
+"$225.00",
+"$230.00",
+"$230.00",
+"$235.00",
+"$235.00"
+],
+"vals": [
+225.0,
+230.0,
+230.0,
+235.0,
+235.0
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Pet Licensing Fee | Cat hidden gem fees",
+"cells": [
+"$84.50",
+"$85.50",
+"$85.50",
+"$86.50",
+"$86.50"
+],
+"vals": [
+84.5,
+85.5,
+85.5,
+86.5,
+86.5
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Pet Licensing Fee | Dog hidden gem fees",
+"cells": [
+"$112.50",
+"$115.00",
+"$115.00",
+"$117.50",
+"$117.50"
+],
+"vals": [
+112.5,
+115.0,
+115.0,
+117.5,
+117.5
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Pet Licensing Fee | Cat senior for senior fees",
+"cells": [
+"$67.60",
+"$68.40",
+"$68.40",
+"$69.20",
+"$69.20"
+],
+"vals": [
+67.6,
+68.4,
+68.4,
+69.2,
+69.2
+]
+},
+{
+"page": 264,
+"unit": "Emergency Management & Community Safety",
+"label": "Pet Licensing Fee | Dog senior for senior fees",
+"cells": [
+"$90.00",
+"$92.00",
+"$92.00",
+"$94.00",
+"$94.00"
+],
+"vals": [
+90.0,
+92.0,
+92.0,
+94.0,
+94.0
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Studio (full) | Art Centre",
+"cells": [
+"$38.15",
+"$38.95",
+"$39.69",
+"$40.56",
+"$41.42"
+],
+"vals": [
+38.15,
+38.95,
+39.69,
+40.56,
+41.42
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Studio (full) | Art Centre",
+"cells": [
+"$72.25",
+"$73.77",
+"$75.17",
+"$76.82",
+"$78.44"
+],
+"vals": [
+72.25,
+73.77,
+75.17,
+76.82,
+78.44
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Membership | Centre Mt.",
+"cells": [
+"$246.90",
+"$252.08",
+"$256.87",
+"$262.53",
+"$268.04"
+],
+"vals": [
+246.9,
+252.08,
+256.87,
+262.53,
+268.04
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Membership | Centre Mt.",
+"cells": [
+"$195.90",
+"$200.01",
+"$203.81",
+"$208.30",
+"$212.67"
+],
+"vals": [
+195.9,
+200.01,
+203.81,
+208.3,
+212.67
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Membership | Centre or",
+"cells": [
+"$117.45",
+"$119.92",
+"$122.19",
+"$124.88",
+"$127.51"
+],
+"vals": [
+117.45,
+119.92,
+122.19,
+124.88,
+127.51
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Membership | Wildflower",
+"cells": [
+"$221.35",
+"$226.00",
+"$230.29",
+"$235.36",
+"$240.30"
+],
+"vals": [
+221.35,
+226.0,
+230.29,
+235.36,
+240.3
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Membership | Art Centre",
+"cells": [
+"$11.20",
+"$11.44",
+"$11.65",
+"$11.91",
+"$12.16"
+],
+"vals": [
+11.2,
+11.44,
+11.65,
+11.91,
+12.16
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Membership | Art Centre",
+"cells": [
+"$5.55",
+"$5.67",
+"$5.77",
+"$5.90",
+"$6.03"
+],
+"vals": [
+5.55,
+5.67,
+5.77,
+5.9,
+6.03
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Studio (full) | Art Centre",
+"cells": [
+"$38.15",
+"$38.95",
+"$39.69",
+"$40.56",
+"$41.42"
+],
+"vals": [
+38.15,
+38.95,
+39.69,
+40.56,
+41.42
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee -Facility | Studio (full) | Art Centre",
+"cells": [
+"$72.25",
+"$73.77",
+"$75.17",
+"$76.82",
+"$78.44"
+],
+"vals": [
+72.25,
+73.77,
+75.17,
+76.82,
+78.44
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Membership | Centre Mt.",
+"cells": [
+"$246.90",
+"$252.08",
+"$256.87",
+"$262.53",
+"$268.04"
+],
+"vals": [
+246.9,
+252.08,
+256.87,
+262.53,
+268.04
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Membership | Centre Mt.",
+"cells": [
+"$195.90",
+"$200.01",
+"$203.81",
+"$208.30",
+"$212.67"
+],
+"vals": [
+195.9,
+200.01,
+203.81,
+208.3,
+212.67
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Membership | Centre or",
+"cells": [
+"$117.45",
+"$119.92",
+"$122.19",
+"$124.88",
+"$127.51"
+],
+"vals": [
+117.45,
+119.92,
+122.19,
+124.88,
+127.51
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee -Facility | Membership | Wildflower",
+"cells": [
+"$221.35",
+"$226.00",
+"$230.29",
+"$235.36",
+"$240.30"
+],
+"vals": [
+221.35,
+226.0,
+230.29,
+235.36,
+240.3
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Membership | Art Centre",
+"cells": [
+"$11.20",
+"$11.44",
+"$11.65",
+"$11.91",
+"$12.16"
+],
+"vals": [
+11.2,
+11.44,
+11.65,
+11.91,
+12.16
+]
+},
+{
+"page": 265,
+"unit": "Partnerships",
+"label": "Fee - Facility | Membership | Art Centre",
+"cells": [
+"$5.55",
+"$5.67",
+"$5.77",
+"$5.90",
+"$6.03"
+],
+"vals": [
+5.55,
+5.67,
+5.77,
+5.9,
+6.03
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "- Monthly | Adult (18-64 yrs.)",
+"cells": [
+"$70.45",
+"$72.63",
+"$74.01",
+"$75.64",
+"$77.23"
+],
+"vals": [
+70.45,
+72.63,
+74.01,
+75.64,
+77.23
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "- Monthly | Senior (65+ yrs.)",
+"cells": [
+"$48.65",
+"$50.16",
+"$51.11",
+"$52.24",
+"$53.33"
+],
+"vals": [
+48.65,
+50.16,
+51.11,
+52.24,
+53.33
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "- Monthly",
+"cells": [
+"$35.20",
+"$36.29",
+"$36.98",
+"$37.79",
+"$38.59"
+],
+"vals": [
+35.2,
+36.29,
+36.98,
+37.79,
+38.59
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "- Monthly | Child (6-12 yrs.)",
+"cells": [
+"$22.95",
+"$23.66",
+"$24.11",
+"$24.64",
+"$25.16"
+],
+"vals": [
+22.95,
+23.66,
+24.11,
+24.64,
+25.16
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "- Monthly | Additional Youth",
+"cells": [
+"$6.30",
+"$6.50",
+"$6.62",
+"$6.76",
+"$6.91"
+],
+"vals": [
+6.3,
+6.5,
+6.62,
+6.76,
+6.91
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "- Monthly | Additional Child",
+"cells": [
+"$5.05",
+"$5.21",
+"$5.31",
+"$5.42",
+"$5.54"
+],
+"vals": [
+5.05,
+5.21,
+5.31,
+5.42,
+5.54
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "- Monthly | Adult (18-64 yrs.)",
+"cells": [
+"$59.55",
+"$61.40",
+"$62.56",
+"$63.94",
+"$65.28"
+],
+"vals": [
+59.55,
+61.4,
+62.56,
+63.94,
+65.28
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "- Monthly | Senior (65+ yrs.)",
+"cells": [
+"$41.05",
+"$42.32",
+"$43.13",
+"$44.08",
+"$45.00"
+],
+"vals": [
+41.05,
+42.32,
+43.13,
+44.08,
+45.0
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "- Monthly",
+"cells": [
+"$29.75",
+"$30.67",
+"$31.26",
+"$31.94",
+"$32.61"
+],
+"vals": [
+29.75,
+30.67,
+31.26,
+31.94,
+32.61
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "- Monthly | Child (6-12 yrs.)",
+"cells": [
+"$22.95",
+"$23.66",
+"$24.11",
+"$24.64",
+"$25.16"
+],
+"vals": [
+22.95,
+23.66,
+24.11,
+24.64,
+25.16
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "- Monthly | Additional Youth | Fitness Centre",
+"cells": [
+"$5.50",
+"$5.67",
+"$5.78",
+"$5.91",
+"$6.03"
+],
+"vals": [
+5.5,
+5.67,
+5.78,
+5.91,
+6.03
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "- Monthly | Additional Child | Fitness Centre",
+"cells": [
+"$5.05",
+"$5.21",
+"$5.31",
+"$5.42",
+"$5.54"
+],
+"vals": [
+5.05,
+5.21,
+5.31,
+5.42,
+5.54
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "Adult (18-64 yrs.)",
+"cells": [
+"$15.30",
+"$15.77",
+"$16.07",
+"$16.43",
+"$16.77"
+],
+"vals": [
+15.3,
+15.77,
+16.07,
+16.43,
+16.77
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "Senior (65+ yrs.)",
+"cells": [
+"$10.55",
+"$10.88",
+"$11.08",
+"$11.33",
+"$11.57"
+],
+"vals": [
+10.55,
+10.88,
+11.08,
+11.33,
+11.57
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "Facility | Pools and Fitness | Youth (13-17 | Leisure Admission | Centres | yrs.) | Centre (15)",
+"cells": [
+"$7.90",
+"$8.14",
+"$8.30",
+"$8.48",
+"$8.66"
+],
+"vals": [
+7.9,
+8.14,
+8.3,
+8.48,
+8.66
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "Child (6-12 yrs.)",
+"cells": [
+"$6.85",
+"$7.06",
+"$7.20",
+"$7.35",
+"$7.51"
+],
+"vals": [
+6.85,
+7.06,
+7.2,
+7.35,
+7.51
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "Facility | Pools and Fitness | Preschoolers (0-5 | Leisure Admission | Centres | yrs.) | Centre",
+"cells": [
+"Free",
+"Free",
+"Free",
+"Free",
+"Free"
+],
+"vals": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "Family",
+"cells": [
+"$31.10",
+"$32.06",
+"$32.67",
+"$33.39",
+"$34.09"
+],
+"vals": [
+31.1,
+32.06,
+32.67,
+33.39,
+34.09
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "Facility | Pools and Fitness | Single Parent | Leisure Admission | Centres | Family | Centre (19)",
+"cells": [
+"$20.40",
+"$21.03",
+"$21.43",
+"$21.90",
+"$22.36"
+],
+"vals": [
+20.4,
+21.03,
+21.43,
+21.9,
+22.36
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "Adult (18-64 yrs.) | Fitness Centre",
+"cells": [
+"$9.20",
+"$9.49",
+"$9.67",
+"$9.88",
+"$10.09"
+],
+"vals": [
+9.2,
+9.49,
+9.67,
+9.88,
+10.09
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "Senior (65+ yrs.) | Fitness Centre",
+"cells": [
+"$6.40",
+"$6.60",
+"$6.72",
+"$6.87",
+"$7.02"
+],
+"vals": [
+6.4,
+6.6,
+6.72,
+6.87,
+7.02
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "Fitness Centre",
+"cells": [
+"$4.60",
+"$4.74",
+"$4.83",
+"$4.94",
+"$5.04"
+],
+"vals": [
+4.6,
+4.74,
+4.83,
+4.94,
+5.04
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "Child (6-12 yrs.) | Fitness Centre",
+"cells": [
+"$4.15",
+"$4.28",
+"$4.36",
+"$4.46",
+"$4.55"
+],
+"vals": [
+4.15,
+4.28,
+4.36,
+4.46,
+4.55
+]
+},
+{
+"page": 266,
+"unit": "Recreation & Social Programs",
+"label": "Facility | Pools and Fitness | Preschoolers (0-5 | Aquatic & Admission | Centres | yrs.) | Fitness Centre",
+"cells": [
+"Free",
+"Free",
+"Free",
+"Free",
+"Free"
+],
+"vals": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Family | Fitness Centre",
+"cells": [
+"$18.65",
+"$19.23",
+"$19.59",
+"$20.02",
+"$20.45"
+],
+"vals": [
+18.65,
+19.23,
+19.59,
+20.02,
+20.45
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Fitness Centre",
+"cells": [
+"$12.25",
+"$12.63",
+"$12.87",
+"$13.15",
+"$13.43"
+],
+"vals": [
+12.25,
+12.63,
+12.87,
+13.15,
+13.43
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Adult (18-64 yrs.) | Arena (27)",
+"cells": [
+"$6.30",
+"$6.50",
+"$6.62",
+"$6.76",
+"$6.91"
+],
+"vals": [
+6.3,
+6.5,
+6.62,
+6.76,
+6.91
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Senior (65+ yrs.) | Arena (28)",
+"cells": [
+"$4.50",
+"$4.64",
+"$4.73",
+"$4.83",
+"$4.93"
+],
+"vals": [
+4.5,
+4.64,
+4.73,
+4.83,
+4.93
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Arena (29)",
+"cells": [
+"$3.20",
+"$3.30",
+"$3.36",
+"$3.44",
+"$3.51"
+],
+"vals": [
+3.2,
+3.3,
+3.36,
+3.44,
+3.51
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Child (6-12 yrs.) | Arena (30)",
+"cells": [
+"$2.80",
+"$2.89",
+"$2.94",
+"$3.01",
+"$3.07"
+],
+"vals": [
+2.8,
+2.89,
+2.94,
+3.01,
+3.07
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Arena",
+"cells": [
+"Free",
+"Free",
+"Free",
+"Free",
+"Free"
+],
+"vals": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Family | Arena (32)",
+"cells": [
+"$12.90",
+"$13.30",
+"$13.55",
+"$13.85",
+"$14.14"
+],
+"vals": [
+12.9,
+13.3,
+13.55,
+13.85,
+14.14
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Arena (33)",
+"cells": [
+"$9.20",
+"$9.49",
+"$9.67",
+"$9.88",
+"$10.09"
+],
+"vals": [
+9.2,
+9.49,
+9.67,
+9.88,
+10.09
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Shinny Admission | Non-prime Time | Arena (34)",
+"cells": [
+"$9.20",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+9.2,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Shinny Admission | Prime Time | Arena (35)",
+"cells": [
+"$12.45",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+12.45,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Shinny Admission | Arena (36)",
+"cells": [
+"$5.80",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+5.8,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Adult (18-64 yrs.)",
+"cells": [
+"$143.80",
+"$148.30",
+"$151.10",
+"$154.40",
+"$157.60"
+],
+"vals": [
+143.8,
+148.3,
+151.1,
+154.4,
+157.6
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Senior (65+ yrs.)",
+"cells": [
+"$99.45",
+"$102.50",
+"$104.40",
+"$106.70",
+"$108.90"
+],
+"vals": [
+99.45,
+102.5,
+104.4,
+106.7,
+108.9
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Admission",
+"cells": [
+"$74.25",
+"$76.50",
+"$77.95",
+"$79.67",
+"$81.34"
+],
+"vals": [
+74.25,
+76.5,
+77.95,
+79.67,
+81.34
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Child (6-12 yrs.)",
+"cells": [
+"$64.40",
+"$66.40",
+"$67.66",
+"$69.15",
+"$70.60"
+],
+"vals": [
+64.4,
+66.4,
+67.66,
+69.15,
+70.6
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Family",
+"cells": [
+"$292.35",
+"$301.36",
+"$307.09",
+"$313.84",
+"$320.43"
+],
+"vals": [
+292.35,
+301.36,
+307.09,
+313.84,
+320.43
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Admission",
+"cells": [
+"$191.75",
+"$197.64",
+"$201.40",
+"$205.83",
+"$210.15"
+],
+"vals": [
+191.75,
+197.64,
+201.4,
+205.83,
+210.15
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Adult (18-64 yrs.) | Fitness Centre",
+"cells": [
+"$86.50",
+"$89.18",
+"$90.88",
+"$92.88",
+"$94.83"
+],
+"vals": [
+86.5,
+89.18,
+90.88,
+92.88,
+94.83
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Senior (65+ yrs.) | Fitness Centre",
+"cells": [
+"$59.85",
+"$61.65",
+"$62.83",
+"$64.21",
+"$65.56"
+],
+"vals": [
+59.85,
+61.65,
+62.83,
+64.21,
+65.56
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Fitness Centre",
+"cells": [
+"$43.25",
+"$44.54",
+"$45.39",
+"$46.38",
+"$47.36"
+],
+"vals": [
+43.25,
+44.54,
+45.39,
+46.38,
+47.36
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Child (6-12 yrs.) | Fitness Centre",
+"cells": [
+"$39.00",
+"$40.21",
+"$40.97",
+"$41.87",
+"$42.75"
+],
+"vals": [
+39.0,
+40.21,
+40.97,
+41.87,
+42.75
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Family | Fitness Centre",
+"cells": [
+"$175.30",
+"$180.73",
+"$184.17",
+"$188.22",
+"$192.17"
+],
+"vals": [
+175.3,
+180.73,
+184.17,
+188.22,
+192.17
+]
+},
+{
+"page": 267,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Fitness Centre",
+"cells": [
+"$115.15",
+"$118.67",
+"$120.92",
+"$123.58",
+"$126.18"
+],
+"vals": [
+115.15,
+118.67,
+120.92,
+123.58,
+126.18
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Adult (18-64 yrs.) | Arena (49)",
+"cells": [
+"$59.20",
+"$61.04",
+"$62.19",
+"$63.56",
+"$64.90"
+],
+"vals": [
+59.2,
+61.04,
+62.19,
+63.56,
+64.9
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Senior (65+ yrs.) | Arena (50)",
+"cells": [
+"$42.55",
+"$43.82",
+"$44.65",
+"$45.63",
+"$46.59"
+],
+"vals": [
+42.55,
+43.82,
+44.65,
+45.63,
+46.59
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Arena (51)",
+"cells": [
+"$30.10",
+"$31.03",
+"$31.62",
+"$32.32",
+"$33.00"
+],
+"vals": [
+30.1,
+31.03,
+31.62,
+32.32,
+33.0
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Child (6-12 yrs.) | Arena (52)",
+"cells": [
+"$26.30",
+"$27.12",
+"$27.63",
+"$28.24",
+"$28.83"
+],
+"vals": [
+26.3,
+27.12,
+27.63,
+28.24,
+28.83
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Family | Arena (53)",
+"cells": [
+"$121.25",
+"$124.96",
+"$127.33",
+"$130.13",
+"$132.87"
+],
+"vals": [
+121.25,
+124.96,
+127.33,
+130.13,
+132.87
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Arena (54)",
+"cells": [
+"$86.50",
+"$89.18",
+"$90.88",
+"$92.88",
+"$94.83"
+],
+"vals": [
+86.5,
+89.18,
+90.88,
+92.88,
+94.83
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Shinny Admission | Non-prime Time | Arena (55)",
+"cells": [
+"$86.50",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+86.5,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Shinny Admission | Prime Time | Arena (56)",
+"cells": [
+"$117.05",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+117.05,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Admission | Shinny Admission | Arena (57)",
+"cells": [
+"$54.50",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+54.5,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | Prime time | Amateur/Non- | Arena (63)",
+"cells": [
+"$230.30",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+230.3,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | Prime time | Arena (58)",
+"cells": [
+"$230.30",
+"$270.83",
+"$275.98",
+"$282.05",
+"$287.97"
+],
+"vals": [
+230.3,
+270.83,
+275.98,
+282.05,
+287.97
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | Prime time | Amateur/Non- | Arena (62)",
+"cells": [
+"$309.15",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+309.15,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | Prime time | Adult Prime Time | Arena (59)",
+"cells": [
+"$309.15",
+"$330.79",
+"$337.08",
+"$344.49",
+"$351.73"
+],
+"vals": [
+309.15,
+330.79,
+337.08,
+344.49,
+351.73
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | Non- Prime time | Amateur/Non- | Arena (65)",
+"cells": [
+"$82.30",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+82.3,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | Non- Prime time | Arena (60)",
+"cells": [
+"$82.30",
+"$133.33",
+"$135.86",
+"$138.85",
+"$141.76"
+],
+"vals": [
+82.3,
+133.33,
+135.86,
+138.85,
+141.76
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | Non- Prime time | Amateur/Non- | Arena (64)",
+"cells": [
+"$142.00",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+142.0,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | Non- Prime time | Arena (61)",
+"cells": [
+"$142.00",
+"$168.70",
+"$177.13",
+"$185.99",
+"$195.29"
+],
+"vals": [
+142.0,
+168.7,
+177.13,
+185.99,
+195.29
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | Dry Pad | Local Amateur | Arena (66)",
+"cells": [
+"$92.70",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+92.7,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | \"A\" Field | Adult | (67)",
+"cells": [
+"$124.10",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+124.1,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | \"A\" Field | Minor | (68)",
+"cells": [
+"$62.10",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+62.1,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | \"B\" Field | Adult | (69)",
+"cells": [
+"$92.35",
+"$95.21",
+"$97.02",
+"$99.16",
+"$101.24"
+],
+"vals": [
+92.35,
+95.21,
+97.02,
+99.16,
+101.24
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | \"B\" Field | Minor | (70)",
+"cells": [
+"$45.90",
+"$47.32",
+"$48.22",
+"$49.28",
+"$50.32"
+],
+"vals": [
+45.9,
+47.32,
+48.22,
+49.28,
+50.32
+]
+},
+{
+"page": 268,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | \"C\" Field | Adult | (71)",
+"cells": [
+"$61.65",
+"$63.56",
+"$64.77",
+"$66.19",
+"$67.58"
+],
+"vals": [
+61.65,
+63.56,
+64.77,
+66.19,
+67.58
+]
+},
+{
+"page": 269,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | \"C\" Field | Minor | (72)",
+"cells": [
+"$30.95",
+"$31.91",
+"$32.52",
+"$33.23",
+"$33.93"
+],
+"vals": [
+30.95,
+31.91,
+32.52,
+33.23,
+33.93
+]
+},
+{
+"page": 269,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | Artificial Turf | Adult | Athletic Fields",
+"cells": [
+"$161.50",
+"$166.51",
+"$169.67",
+"$173.40",
+"$177.04"
+],
+"vals": [
+161.5,
+166.51,
+169.67,
+173.4,
+177.04
+]
+},
+{
+"page": 269,
+"unit": "Recreation & Social Programs",
+"label": "Rentals | Artificial Turf | Non-Adult | Athletic Fields",
+"cells": [
+"$127.30",
+"$131.25",
+"$133.74",
+"$136.68",
+"$139.55"
+],
+"vals": [
+127.3,
+131.25,
+133.74,
+136.68,
+139.55
+]
+},
+{
+"page": 270,
+"unit": "Calgary Police Service",
+"label": "Alarm Bylaw | Residential (Alarm Permit)",
+"cells": [
+"$15.00",
+"$20.00",
+"$20.00",
+"$20.00",
+"$20.00"
+],
+"vals": [
+15.0,
+20.0,
+20.0,
+20.0,
+20.0
+]
+},
+{
+"page": 270,
+"unit": "Calgary Police Service",
+"label": "Alarm Bylaw Commercial | Commercial (Alarm Permit)",
+"cells": [
+"$20.00",
+"$25.00",
+"$25.00",
+"$25.00",
+"$25.00"
+],
+"vals": [
+20.0,
+25.0,
+25.0,
+25.0,
+25.0
+]
+},
+{
+"page": 270,
+"unit": "Calgary Police Service",
+"label": "Alarm Bylaw",
+"cells": [
+"$75.00",
+"$75.00",
+"$75.00",
+"$75.00",
+"$75.00"
+],
+"vals": [
+75.0,
+75.0,
+75.0,
+75.0,
+75.0
+]
+},
+{
+"page": 270,
+"unit": "Calgary Police Service",
+"label": "FOIP",
+"cells": [
+"$25.00",
+"$25.00",
+"$25.00",
+"$25.00",
+"$25.00"
+],
+"vals": [
+25.0,
+25.0,
+25.0,
+25.0,
+25.0
+]
+},
+{
+"page": 270,
+"unit": "Calgary Police Service",
+"label": "Occurrence Summary Report",
+"cells": [
+"$45.00",
+"$52.50",
+"$52.50",
+"$52.50",
+"$52.50"
+],
+"vals": [
+45.0,
+52.5,
+52.5,
+52.5,
+52.5
+]
+},
+{
+"page": 270,
+"unit": "Calgary Police Service",
+"label": "Police Information Check | Immigration, Paid Practicum, Other",
+"cells": [
+"$55.00",
+"$75.00",
+"$80.00",
+"$80.00",
+"$80.00"
+],
+"vals": [
+55.0,
+75.0,
+80.0,
+80.0,
+80.0
+]
+},
+{
+"page": 270,
+"unit": "Calgary Police Service",
+"label": "Police Information Check",
+"cells": [
+"$15.00",
+"$25.00",
+"$30.00",
+"$30.00",
+"$30.00"
+],
+"vals": [
+15.0,
+25.0,
+30.0,
+30.0,
+30.0
+]
+},
+{
+"page": 270,
+"unit": "Calgary Police Service",
+"label": "Police Information Check",
+"cells": [
+"$55.00",
+"$75.00",
+"$80.00",
+"$80.00",
+"$80.00"
+],
+"vals": [
+55.0,
+75.0,
+80.0,
+80.0,
+80.0
+]
+},
+{
+"page": 270,
+"unit": "Calgary Police Service",
+"label": "Police Information Check | Record Suspension/Pardons1",
+"cells": [
+"$70.00",
+"$80.00",
+"$85.00",
+"$85.00",
+"$85.00"
+],
+"vals": [
+70.0,
+80.0,
+85.0,
+85.0,
+85.0
+]
+},
+{
+"page": 270,
+"unit": "Calgary Police Service",
+"label": "Special Duty | Pay Duty2",
+"cells": [
+"$158.00",
+"$161.00",
+"$164.00",
+"$167.00",
+"$170.00"
+],
+"vals": [
+158.0,
+161.0,
+164.0,
+167.0,
+170.0
+]
+},
+{
+"page": 270,
+"unit": "Calgary Police Service",
+"label": "Traffic Collision Reconstruction | Traffic Collision Reconstruction Report | Report",
+"cells": [
+"$2,360.00",
+"$2,360.00",
+"$2,360.00",
+"$2,360.00",
+"$2,360.00"
+],
+"vals": [
+2360.0,
+2360.0,
+2360.0,
+2360.0,
+2360.0
+]
+},
+{
+"page": 271,
+"unit": "Assessment & Tax",
+"label": "Assessment Details",
+"cells": [
+"$13.00",
+"$13.00",
+"$13.00",
+"$13.00",
+"$13.00"
+],
+"vals": [
+13.0,
+13.0,
+13.0,
+13.0,
+13.0
+]
+},
+{
+"page": 271,
+"unit": "Assessment & Tax",
+"label": "Request (PAIR) for Information",
+"cells": [
+"$50.00",
+"$50.00",
+"$50.00",
+"$50.00",
+"$50.00"
+],
+"vals": [
+50.0,
+50.0,
+50.0,
+50.0,
+50.0
+]
+},
+{
+"page": 271,
+"unit": "Assessment & Tax",
+"label": "Additional Assessment Information",
+"cells": [
+"$100.00",
+"$100.00",
+"$100.00",
+"$100.00",
+"$100.00"
+],
+"vals": [
+100.0,
+100.0,
+100.0,
+100.0,
+100.0
+]
+},
+{
+"page": 271,
+"unit": "Assessment & Tax",
+"label": "Property Tax Statement of Account",
+"cells": [
+"$23.00",
+"$23.50",
+"$24.00",
+"$24.50",
+"$25.00"
+],
+"vals": [
+23.0,
+23.5,
+24.0,
+24.5,
+25.0
+]
+},
+{
+"page": 271,
+"unit": "Assessment & Tax",
+"label": "Property Tax Information",
+"cells": [
+"$28.00",
+"$28.50",
+"$29.00",
+"$30.00",
+"$30.50"
+],
+"vals": [
+28.0,
+28.5,
+29.0,
+30.0,
+30.5
+]
+},
+{
+"page": 271,
+"unit": "Assessment & Tax",
+"label": "Taxation Fee -Document | Property Tax Certificate Request by Request | Email",
+"cells": [
+"$52.00",
+"$53.00",
+"$54.00",
+"$55.00",
+"$56.50"
+],
+"vals": [
+52.0,
+53.0,
+54.0,
+55.0,
+56.5
+]
+},
+{
+"page": 271,
+"unit": "Assessment & Tax",
+"label": "Taxation Fee - Service Fee | Lending Institution Services",
+"cells": [
+"$10.00",
+"$10.00",
+"$10.50",
+"$10.50",
+"$11.00"
+],
+"vals": [
+10.0,
+10.0,
+10.5,
+10.5,
+11.0
+]
+},
+{
+"page": 271,
+"unit": "Assessment & Tax",
+"label": "Taxation Fee - Service Fee | Correction of Accounts-First",
+"cells": [
+"$35.00",
+"$36.00",
+"$36.00",
+"$37.00",
+"$38.00"
+],
+"vals": [
+35.0,
+36.0,
+36.0,
+37.0,
+38.0
+]
+},
+{
+"page": 271,
+"unit": "Assessment & Tax",
+"label": "Taxation Fee - Service Fee | Correction of Accounts-Multiple",
+"cells": [
+"$10.00",
+"$10.00",
+"$10.50",
+"$10.50",
+"$11.00"
+],
+"vals": [
+10.0,
+10.0,
+10.5,
+10.5,
+11.0
+]
+},
+{
+"page": 271,
+"unit": "Assessment & Tax",
+"label": "Taxation Fee - Service Fee | Tax Payment Realignment",
+"cells": [
+"$25.00",
+"$25.50",
+"$26.00",
+"$26.50",
+"$27.00"
+],
+"vals": [
+25.0,
+25.5,
+26.0,
+26.5,
+27.0
+]
+},
+{
+"page": 271,
+"unit": "Assessment & Tax",
+"label": "Taxation Fee - Service Fee | Tax Notification Registration",
+"cells": [
+"$75.00",
+"$75.00",
+"$75.00",
+"$75.00",
+"$75.00"
+],
+"vals": [
+75.0,
+75.0,
+75.0,
+75.0,
+75.0
+]
+},
+{
+"page": 271,
+"unit": "Assessment & Tax",
+"label": "Taxation Fee - Service Fee | Public Auction Fee",
+"cells": [
+"$100.00",
+"$100.00",
+"$100.00",
+"$100.00",
+"$100.00"
+],
+"vals": [
+100.0,
+100.0,
+100.0,
+100.0,
+100.0
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | Adult Single Ride | Age 18 to 64",
+"cells": [
+"$4.00",
+"$4.15",
+"$4.30",
+"$4.45",
+"$4.60"
+],
+"vals": [
+4.0,
+4.15,
+4.3,
+4.45,
+4.6
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | Youth Single Ride | Age 13 to 17",
+"cells": [
+"$2.65",
+"$2.75",
+"$2.85",
+"$2.95",
+"$3.05"
+],
+"vals": [
+2.65,
+2.75,
+2.85,
+2.95,
+3.05
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | Adult Monthly Pass | Age 18 to 64",
+"cells": [
+"$126.00",
+"$131.00",
+"$136.00",
+"$141.00",
+"$146.00"
+],
+"vals": [
+126.0,
+131.0,
+136.0,
+141.0,
+146.0
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | Youth Monthly Pass | Age 13 to 17",
+"cells": [
+"$92.00",
+"$96.00",
+"$100.00",
+"$104.00",
+"$108.00"
+],
+"vals": [
+92.0,
+96.0,
+100.0,
+104.0,
+108.0
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | Adult Ticket Book | 10 tickets",
+"cells": [
+"$40.00",
+"$41.50",
+"$43.00",
+"$44.50",
+"$46.00"
+],
+"vals": [
+40.0,
+41.5,
+43.0,
+44.5,
+46.0
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | Youth Ticket Book | 10 tickets (age 13 to 17)",
+"cells": [
+"$26.50",
+"$27.50",
+"$28.50",
+"$29.50",
+"$30.50"
+],
+"vals": [
+26.5,
+27.5,
+28.5,
+29.5,
+30.5
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | Adult Day Pass | Unlimited daily trips",
+"cells": [
+"$12.65",
+"$13.15",
+"$13.70",
+"$14.25",
+"$14.80"
+],
+"vals": [
+12.65,
+13.15,
+13.7,
+14.25,
+14.8
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | Youth Day Pass",
+"cells": [
+"$9.25",
+"$9.60",
+"$10.00",
+"$10.40",
+"$10.80"
+],
+"vals": [
+9.25,
+9.6,
+10.0,
+10.4,
+10.8
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | groups of up to five, with",
+"cells": [
+"$18.00",
+"$18.50",
+"$19.00",
+"$19.50",
+"$20.00"
+],
+"vals": [
+18.0,
+18.5,
+19.0,
+19.5,
+20.0
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | Income Transit Pass -",
+"cells": [
+"$6.30",
+"$6.55",
+"$6.80",
+"$7.05",
+"$7.30"
+],
+"vals": [
+6.3,
+6.55,
+6.8,
+7.05,
+7.3
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | Income Transit Pass -",
+"cells": [
+"$44.10",
+"$45.85",
+"$47.60",
+"$49.35",
+"$51.10"
+],
+"vals": [
+44.1,
+45.85,
+47.6,
+49.35,
+51.1
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | Income Transit Pass -",
+"cells": [
+"$63.00",
+"$65.50",
+"$68.00",
+"$70.50",
+"$73.00"
+],
+"vals": [
+63.0,
+65.5,
+68.0,
+70.5,
+73.0
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | Senior Annual Pass | Age 65 and over",
+"cells": [
+"$169.00",
+"$176.00",
+"$183.00",
+"$190.00",
+"$197.00"
+],
+"vals": [
+169.0,
+176.0,
+183.0,
+190.0,
+197.0
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Transit Fares | incomes up to 100% of the",
+"cells": [
+"$34.00",
+"$35.50",
+"$37.00",
+"$38.50",
+"$40.00"
+],
+"vals": [
+34.0,
+35.5,
+37.0,
+38.5,
+40.0
+]
+},
+{
+"page": 272,
+"unit": "Calgary Transit",
+"label": "Monthly reserved parking",
+"cells": [
+"$95.00",
+"$99.00",
+"$103.00",
+"$107.00",
+"$111.00"
+],
+"vals": [
+95.0,
+99.0,
+103.0,
+107.0,
+111.0
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Hoarding | Closure of Minor",
+"cells": [
+"$6.30",
+"$6.62",
+"$6.62",
+"$6.75",
+"$6.75"
+],
+"vals": [
+6.3,
+6.62,
+6.62,
+6.75,
+6.75
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Hoarding",
+"cells": [
+"$2.60",
+"$2.73",
+"$2.73",
+"$2.78",
+"$2.78"
+],
+"vals": [
+2.6,
+2.73,
+2.73,
+2.78,
+2.78
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Hoarding | Closure of Major",
+"cells": [
+"$12.60",
+"$13.23",
+"$13.23",
+"$13.49",
+"$13.49"
+],
+"vals": [
+12.6,
+13.23,
+13.23,
+13.49,
+13.49
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Hoarding",
+"cells": [
+"$5.05",
+"$5.30",
+"$5.30",
+"$5.41",
+"$5.41"
+],
+"vals": [
+5.05,
+5.3,
+5.3,
+5.41,
+5.41
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Hoarding",
+"cells": [
+"$6.30",
+"$6.62",
+"$6.62",
+"$6.75",
+"$6.75"
+],
+"vals": [
+6.3,
+6.62,
+6.62,
+6.75,
+6.75
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Hoarding | (Priority Pedestrian",
+"cells": [
+"$18.80",
+"$19.74",
+"$19.74",
+"$20.13",
+"$20.13"
+],
+"vals": [
+18.8,
+19.74,
+19.74,
+20.13,
+20.13
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Hoarding | portions of sidewalk /",
+"cells": [
+"$1.30",
+"$1.37",
+"$1.37",
+"$1.39",
+"$1.39"
+],
+"vals": [
+1.3,
+1.37,
+1.37,
+1.39,
+1.39
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Per box",
+"cells": [
+"$58.95",
+"$61.90",
+"$61.90",
+"$63.14",
+"$63.14"
+],
+"vals": [
+58.95,
+61.9,
+61.9,
+63.14,
+63.14
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Per box",
+"cells": [
+"$88.45",
+"$92.87",
+"$92.87",
+"$94.73",
+"$94.73"
+],
+"vals": [
+88.45,
+92.87,
+92.87,
+94.73,
+94.73
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Hoarding | portions of sidewalk",
+"cells": [
+"$3.70",
+"$3.89",
+"$3.89",
+"$3.96",
+"$3.96"
+],
+"vals": [
+3.7,
+3.89,
+3.89,
+3.96,
+3.96
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use | Per unit",
+"cells": [
+"$158.05",
+"$165.95",
+"$165.95",
+"$169.27",
+"$169.27"
+],
+"vals": [
+158.05,
+165.95,
+165.95,
+169.27,
+169.27
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use | Street Use Permit | Per day",
+"cells": [
+"$31.50",
+"$33.08",
+"$33.08",
+"$33.74",
+"$33.74"
+],
+"vals": [
+31.5,
+33.08,
+33.08,
+33.74,
+33.74
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use | Permit - Minor Roads | Per year",
+"cells": [
+"$7,528.10",
+"$7,904.51",
+"$7,904.51",
+"$8,062.60",
+"$8,062.60"
+],
+"vals": [
+7528.1,
+7904.51,
+7904.51,
+8062.6,
+8062.6
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use | per vehicle",
+"cells": [
+"$119.10",
+"$125.05",
+"$125.05",
+"$127.56",
+"$127.56"
+],
+"vals": [
+119.1,
+125.05,
+125.05,
+127.56,
+127.56
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use | Per day",
+"cells": [
+"$31.50",
+"$33.08",
+"$33.08",
+"$33.74",
+"$33.74"
+],
+"vals": [
+31.5,
+33.08,
+33.08,
+33.74,
+33.74
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use | Per permit",
+"cells": [
+"$62.41",
+"$65.53",
+"$65.53",
+"$66.84",
+"$66.84"
+],
+"vals": [
+62.41,
+65.53,
+65.53,
+66.84,
+66.84
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use",
+"cells": [
+"$6.30",
+"$6.62",
+"$6.62",
+"$6.75",
+"$6.75"
+],
+"vals": [
+6.3,
+6.62,
+6.62,
+6.75,
+6.75
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use | Block Party | Per permit",
+"cells": [
+"Free",
+"Free",
+"Free",
+"Free",
+"Free"
+],
+"vals": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use | Per month",
+"cells": [
+"$117.90",
+"$123.80",
+"$123.80",
+"$126.27",
+"$126.27"
+],
+"vals": [
+117.9,
+123.8,
+123.8,
+126.27,
+126.27
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use | Per month",
+"cells": [
+"$58.95",
+"$61.90",
+"$61.90",
+"$63.14",
+"$63.14"
+],
+"vals": [
+58.95,
+61.9,
+61.9,
+63.14,
+63.14
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use | Heliport - Usage | Per permit",
+"cells": [
+"$57.75",
+"$60.64",
+"$60.64",
+"$61.85",
+"$61.85"
+],
+"vals": [
+57.75,
+60.64,
+60.64,
+61.85,
+61.85
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use",
+"cells": [
+"$75.80",
+"$79.59",
+"$79.59",
+"$81.18",
+"$81.18"
+],
+"vals": [
+75.8,
+79.59,
+79.59,
+81.18,
+81.18
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use | 1900-0700 hrs",
+"cells": [
+"$117.90",
+"$123.80",
+"$123.80",
+"$126.27",
+"$126.27"
+],
+"vals": [
+117.9,
+123.8,
+123.8,
+126.27,
+126.27
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use | Horse Drawn Vehicles | Per permit",
+"cells": [
+"$58.95",
+"$61.90",
+"$61.90",
+"$63.14",
+"$63.14"
+],
+"vals": [
+58.95,
+61.9,
+61.9,
+63.14,
+63.14
+]
+},
+{
+"page": 273,
+"unit": "Mobility",
+"label": "Street Use | Per year",
+"cells": [
+"$2,845.45",
+"$2,987.72",
+"$2,987.72",
+"$3,047.48",
+"$3,047.48"
+],
+"vals": [
+2845.45,
+2987.72,
+2987.72,
+3047.48,
+3047.48
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Per sign",
+"cells": [
+"$66.20",
+"$69.51",
+"$69.51",
+"$70.90",
+"$70.90"
+],
+"vals": [
+66.2,
+69.51,
+69.51,
+70.9,
+70.9
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Per Sign",
+"cells": [
+"$66.20",
+"$69.51",
+"$69.51",
+"$70.90",
+"$70.90"
+],
+"vals": [
+66.2,
+69.51,
+69.51,
+70.9,
+70.9
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Sign – Annual (45- | Per Permit",
+"cells": [
+"$2845.45",
+"$2987.72",
+"$2987.72",
+"$3047.48",
+"$3047.48"
+],
+"vals": [
+2845.45,
+2987.72,
+2987.72,
+3047.48,
+3047.48
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Sign – Annual (151- | Per Permit",
+"cells": [
+"$4268.20",
+"$4481.61",
+"$4481.61",
+"$4571.24",
+"$4571.24"
+],
+"vals": [
+4268.2,
+4481.61,
+4481.61,
+4571.24,
+4571.24
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Sign – Annual (301 + | Per Permit",
+"cells": [
+"$5690.90",
+"$5975.45",
+"$5975.45",
+"$6094.95",
+"$6094.95"
+],
+"vals": [
+5690.9,
+5975.45,
+5975.45,
+6094.95,
+6094.95
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | (Community Sign - | Per sign",
+"cells": [
+"$66.20",
+"$69.51",
+"$69.51",
+"$70.90",
+"$70.90"
+],
+"vals": [
+66.2,
+69.51,
+69.51,
+70.9,
+70.9
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Sign - New",
+"cells": [
+"$481.50",
+"$505.58",
+"$505.58",
+"$515.69",
+"$515.69"
+],
+"vals": [
+481.5,
+505.58,
+505.58,
+515.69,
+515.69
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Sign - Additional",
+"cells": [
+"$2,507.95",
+"$2,633.35",
+"$2,633.35",
+"$2,686.01",
+"$2,686.01"
+],
+"vals": [
+2507.95,
+2633.35,
+2633.35,
+2686.01,
+2686.01
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Per month",
+"cells": [
+"$176.85",
+"$185.69",
+"$185.69",
+"$189.41",
+"$189.41"
+],
+"vals": [
+176.85,
+185.69,
+185.69,
+189.41,
+189.41
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Per month",
+"cells": [
+"$58.95",
+"$61.90",
+"$61.90",
+"$63.14",
+"$63.14"
+],
+"vals": [
+58.95,
+61.9,
+61.9,
+63.14,
+63.14
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Rickshaws/Pedicabs | Per month",
+"cells": [
+"$58.95",
+"$61.90",
+"$61.90",
+"$63.14",
+"$63.14"
+],
+"vals": [
+58.95,
+61.9,
+61.9,
+63.14,
+63.14
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Permit (Residential | Per week",
+"cells": [
+"$32.50",
+"$34.12",
+"$34.12",
+"$34.81",
+"$34.81"
+],
+"vals": [
+32.5,
+34.12,
+34.12,
+34.81,
+34.81
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Parking Review | Per application",
+"cells": [
+"$85.10",
+"$89.36",
+"$89.36",
+"$91.14",
+"$91.14"
+],
+"vals": [
+85.1,
+89.36,
+89.36,
+91.14,
+91.14
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Restriction Review | Per application",
+"cells": [
+"$85.10",
+"Free",
+"Free",
+"Free",
+"Free"
+],
+"vals": [
+85.1,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Street Use | Per square foot",
+"cells": [
+"Free",
+"$7.35",
+"$7.35",
+"$7.35",
+"$7.35"
+],
+"vals": [
+0.0,
+7.35,
+7.35,
+7.35,
+7.35
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Per application",
+"cells": [
+"$219.65",
+"$230.63",
+"$230.63",
+"$235.25",
+"$235.25"
+],
+"vals": [
+219.65,
+230.63,
+230.63,
+235.25,
+235.25
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Loads (Annual | Per permit",
+"cells": [
+"$388.90",
+"$408.34",
+"$408.34",
+"$416.51",
+"$416.51"
+],
+"vals": [
+388.9,
+408.34,
+408.34,
+416.51,
+416.51
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Base fee",
+"cells": [
+"$3,788.55",
+"$3,977.98",
+"$3,977.98",
+"$4,057.54",
+"$4,057.54"
+],
+"vals": [
+3788.55,
+3977.98,
+3977.98,
+4057.54,
+4057.54
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Hour Time Slot) - Per | Base fee",
+"cells": [
+"$4,870.95",
+"$5,114.50",
+"$5,114.50",
+"$5,216.79",
+"$5,216.79"
+],
+"vals": [
+4870.95,
+5114.5,
+5114.5,
+5216.79,
+5216.79
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Agreements & | Traffic Signals Documents | Reports",
+"cells": [
+"$330.90",
+"$347.44",
+"$347.44",
+"$354.39",
+"$354.39"
+],
+"vals": [
+330.9,
+347.44,
+347.44,
+354.39,
+354.39
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Reports - Rush",
+"cells": [
+"$397.05",
+"$416.90",
+"$416.90",
+"$425.24",
+"$425.24"
+],
+"vals": [
+397.05,
+416.9,
+416.9,
+425.24,
+425.24
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Intersection Plans",
+"cells": [
+"$330.90",
+"$347.44",
+"$347.44",
+"$354.39",
+"$354.39"
+],
+"vals": [
+330.9,
+347.44,
+347.44,
+354.39,
+354.39
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Agreements & | Resident Petitions - Documents | Gated Barrier (Alley)",
+"cells": [
+"Free",
+"Free",
+"Free",
+"Free",
+"Free"
+],
+"vals": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"page": 274,
+"unit": "Mobility",
+"label": "Agreements & | Resident Petitions - Documents | Speed Hump (Alley)",
+"cells": [
+"Free",
+"Free",
+"Free",
+"Free",
+"Free"
+],
+"vals": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Residential Parking",
+"cells": [
+"Free",
+"Free",
+"Free",
+"Free",
+"Free"
+],
+"vals": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Establish New RPZ",
+"cells": [
+"Free",
+"Free",
+"Free",
+"Free",
+"Free"
+],
+"vals": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Agreements & | Disabled Parking Documents | Zone",
+"cells": [
+"Free",
+"Free",
+"Free",
+"Free",
+"Free"
+],
+"vals": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Per application",
+"cells": [
+"$75.00",
+"$78.75",
+"$78.75",
+"$80.33",
+"$80.33"
+],
+"vals": [
+75.0,
+78.75,
+78.75,
+80.33,
+80.33
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Works Inspection Fee | Per permit",
+"cells": [
+"$120.75",
+"$126.79",
+"$126.79",
+"$129.32",
+"$129.32"
+],
+"vals": [
+120.75,
+126.79,
+126.79,
+129.32,
+129.32
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations",
+"cells": [
+"$61.15",
+"$64.21",
+"$64.21",
+"$65.49",
+"$65.49"
+],
+"vals": [
+61.15,
+64.21,
+64.21,
+65.49,
+65.49
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations",
+"cells": [
+"$54.90",
+"$57.65",
+"$57.65",
+"$58.80",
+"$58.80"
+],
+"vals": [
+54.9,
+57.65,
+57.65,
+58.8,
+58.8
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Service – All Road",
+"cells": [
+"$62.41",
+"$65.53",
+"$65.53",
+"$66.84",
+"$66.84"
+],
+"vals": [
+62.41,
+65.53,
+65.53,
+66.84,
+66.84
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Per permit",
+"cells": [
+"$757.20",
+"$795.06",
+"$795.06",
+"$810.96",
+"$810.96"
+],
+"vals": [
+757.2,
+795.06,
+795.06,
+810.96,
+810.96
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations",
+"cells": [
+"$127.45",
+"$133.82",
+"$133.82",
+"$136.50",
+"$136.50"
+],
+"vals": [
+127.45,
+133.82,
+133.82,
+136.5,
+136.5
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations",
+"cells": [
+"$102.20",
+"$107.31",
+"$107.31",
+"$109.46",
+"$109.46"
+],
+"vals": [
+102.2,
+107.31,
+107.31,
+109.46,
+109.46
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Utilities (Over 100",
+"cells": [
+"$102.20",
+"$107.31",
+"$107.31",
+"$109.46",
+"$109.46"
+],
+"vals": [
+102.2,
+107.31,
+107.31,
+109.46,
+109.46
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Per permit",
+"cells": [
+"$685.95",
+"$720.25",
+"$720.25",
+"$734.65",
+"$734.65"
+],
+"vals": [
+685.95,
+720.25,
+720.25,
+734.65,
+734.65
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations",
+"cells": [
+"$89.30",
+"$93.77",
+"$93.77",
+"$95.64",
+"$95.64"
+],
+"vals": [
+89.3,
+93.77,
+93.77,
+95.64,
+95.64
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Asphalt Saw Cutting | Per lineal metre",
+"cells": [
+"$21.80",
+"$22.89",
+"$22.89",
+"$23.35",
+"$23.35"
+],
+"vals": [
+21.8,
+22.89,
+22.89,
+23.35,
+23.35
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Asphalt Curb | Per lineal metre",
+"cells": [
+"$123.80",
+"$129.99",
+"$129.99",
+"$132.59",
+"$132.59"
+],
+"vals": [
+123.8,
+129.99,
+129.99,
+132.59,
+132.59
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Per lineal metre",
+"cells": [
+"$474.20",
+"$497.91",
+"$497.91",
+"$507.87",
+"$507.87"
+],
+"vals": [
+474.2,
+497.91,
+497.91,
+507.87,
+507.87
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Per lineal metre",
+"cells": [
+"$474.20",
+"$497.91",
+"$497.91",
+"$507.87",
+"$507.87"
+],
+"vals": [
+474.2,
+497.91,
+497.91,
+507.87,
+507.87
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Concrete Road",
+"cells": [
+"$329.05",
+"$345.50",
+"$345.50",
+"$352.41",
+"$352.41"
+],
+"vals": [
+329.05,
+345.5,
+345.5,
+352.41,
+352.41
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Per permit",
+"cells": [
+"$767.80",
+"$806.19",
+"$806.19",
+"$822.31",
+"$822.31"
+],
+"vals": [
+767.8,
+806.19,
+806.19,
+822.31,
+822.31
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Specialty Concrete",
+"cells": [
+"$623.95",
+"$655.15",
+"$655.15",
+"$668.25",
+"$668.25"
+],
+"vals": [
+623.95,
+655.15,
+655.15,
+668.25,
+668.25
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Per permit",
+"cells": [
+"$935.95",
+"$982.75",
+"$982.75",
+"$1,002.40",
+"$1,002.40"
+],
+"vals": [
+935.95,
+982.75,
+982.75,
+1002.4,
+1002.4
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Per permit",
+"cells": [
+"$685.95",
+"$720.25",
+"$720.25",
+"$734.65",
+"$734.65"
+],
+"vals": [
+685.95,
+720.25,
+720.25,
+734.65,
+734.65
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations",
+"cells": [
+"$9.25",
+"$9.71",
+"$9.71",
+"$9.91",
+"$9.91"
+],
+"vals": [
+9.25,
+9.71,
+9.71,
+9.91,
+9.91
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Per permit",
+"cells": [
+"$87.10",
+"$91.45",
+"$91.45",
+"$93.28",
+"$93.28"
+],
+"vals": [
+87.1,
+91.45,
+91.45,
+93.28,
+93.28
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Per excavation",
+"cells": [
+"$22.90",
+"$24.04",
+"$24.04",
+"$24.53",
+"$24.53"
+],
+"vals": [
+22.9,
+24.04,
+24.04,
+24.53,
+24.53
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations",
+"cells": [
+"$1.15",
+"$1.21",
+"$1.21",
+"$1.23",
+"$1.23"
+],
+"vals": [
+1.15,
+1.21,
+1.21,
+1.23,
+1.23
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Per permit",
+"cells": [
+"$108.90",
+"$114.35",
+"$114.35",
+"$116.63",
+"$116.63"
+],
+"vals": [
+108.9,
+114.35,
+114.35,
+116.63,
+116.63
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations",
+"cells": [
+"$10.35",
+"$10.87",
+"$10.87",
+"$11.08",
+"$11.08"
+],
+"vals": [
+10.35,
+10.87,
+10.87,
+11.08,
+11.08
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Asphalt Sidewalk",
+"cells": [
+"$123.80",
+"$129.99",
+"$129.99",
+"$132.59",
+"$132.59"
+],
+"vals": [
+123.8,
+129.99,
+129.99,
+132.59,
+132.59
+]
+},
+{
+"page": 275,
+"unit": "Mobility",
+"label": "Excavations | Mono: Up to 1.1",
+"cells": [
+"$561.60",
+"$589.68",
+"$589.68",
+"$601.47",
+"$601.47"
+],
+"vals": [
+561.6,
+589.68,
+589.68,
+601.47,
+601.47
+]
+},
+{
+"page": 276,
+"unit": "Mobility",
+"label": "Excavations | Mono: Portion over",
+"cells": [
+"$312.00",
+"$327.60",
+"$327.60",
+"$334.15",
+"$334.15"
+],
+"vals": [
+312.0,
+327.6,
+327.6,
+334.15,
+334.15
+]
+},
+{
+"page": 276,
+"unit": "Mobility",
+"label": "Excavations",
+"cells": [
+"$312.00",
+"$327.60",
+"$327.60",
+"$334.15",
+"$334.15"
+],
+"vals": [
+312.0,
+327.6,
+327.6,
+334.15,
+334.15
+]
+},
+{
+"page": 276,
+"unit": "Mobility",
+"label": "Parking | Per permit",
+"cells": [
+"$2.50",
+"$2.50",
+"$2.50",
+"$2.50",
+"$2.50"
+],
+"vals": [
+2.5,
+2.5,
+2.5,
+2.5,
+2.5
+]
+},
+{
+"page": 276,
+"unit": "Mobility",
+"label": "Parking | Per permit",
+"cells": [
+"$30.00",
+"$30.00",
+"$30.00",
+"$30.00",
+"$30.00"
+],
+"vals": [
+30.0,
+30.0,
+30.0,
+30.0,
+30.0
+]
+},
+{
+"page": 276,
+"unit": "Mobility",
+"label": "Parking | Per permit",
+"cells": [
+"$45.00",
+"$45.00",
+"$45.00",
+"$45.00",
+"$45.00"
+],
+"vals": [
+45.0,
+45.0,
+45.0,
+45.0,
+45.0
+]
+},
+{
+"page": 276,
+"unit": "Mobility",
+"label": "Parking | Per permit",
+"cells": [
+"$70.00",
+"$70.00",
+"$70.00",
+"$70.00",
+"$70.00"
+],
+"vals": [
+70.0,
+70.0,
+70.0,
+70.0,
+70.0
+]
+},
+{
+"page": 276,
+"unit": "Mobility",
+"label": "Parking | Per permit",
+"cells": [
+"$45.00",
+"$45.00",
+"$45.00",
+"$45.00",
+"$45.00"
+],
+"vals": [
+45.0,
+45.0,
+45.0,
+45.0,
+45.0
+]
+},
+{
+"page": 276,
+"unit": "Mobility",
+"label": "Parking | Permit Fee - Type 2 | Per permit",
+"cells": [
+"$45.00",
+"$45.00",
+"$45.00",
+"$45.00",
+"$45.00"
+],
+"vals": [
+45.0,
+45.0,
+45.0,
+45.0,
+45.0
+]
+},
+{
+"page": 276,
+"unit": "Mobility",
+"label": "Parking | Permit Tier 1 | Per permit",
+"cells": [
+"$105.00",
+"$105.00",
+"$105.00",
+"$105.00",
+"$105.00"
+],
+"vals": [
+105.0,
+105.0,
+105.0,
+105.0,
+105.0
+]
+},
+{
+"page": 276,
+"unit": "Mobility",
+"label": "Parking | Permit Tier 1 | Per permit",
+"cells": [
+"$75.00",
+"$75.00",
+"$75.00",
+"$75.00",
+"$75.00"
+],
+"vals": [
+75.0,
+75.0,
+75.0,
+75.0,
+75.0
+]
+},
+{
+"page": 276,
+"unit": "Mobility",
+"label": "Parking | Permit Tier 1 | Per permit",
+"cells": [
+"$50.00",
+"$50.00",
+"$50.00",
+"$50.00",
+"$50.00"
+],
+"vals": [
+50.0,
+50.0,
+50.0,
+50.0,
+50.0
+]
+},
+{
+"page": 276,
+"unit": "Parks & Open Spaces",
+"label": "Cemetery | Upright monument Section (includes concrete products (casket) | foundation)",
+"cells": [
+"$5,015.50",
+"$5,165.97",
+"$5,320.94",
+"$5,480.57",
+"$5,644.99"
+],
+"vals": [
+5015.5,
+5165.97,
+5320.94,
+5480.57,
+5644.99
+]
+},
+{
+"page": 276,
+"unit": "Parks & Open Spaces",
+"label": "Cemetery | Upright monument Section (without concrete products (casket) | foundation)",
+"cells": [
+"$4,318.92",
+"$4,448.49",
+"$4,581.94",
+"$4,719.40",
+"$4,860.98"
+],
+"vals": [
+4318.92,
+4448.49,
+4581.94,
+4719.4,
+4860.98
+]
+},
+{
+"page": 276,
+"unit": "Parks & Open Spaces",
+"label": "Cemetery | Estate Lots Prairie Sky only (upright monument products (casket) | included concrete foundation)",
+"cells": [
+"$10,579.78",
+"$10,897.17",
+"$11,224.09",
+"$11,560.81",
+"$11,907.64"
+],
+"vals": [
+10579.78,
+10897.17,
+11224.09,
+11560.81,
+11907.64
+]
+},
+{
+"page": 276,
+"unit": "Parks & Open Spaces",
+"label": "Flat Market Section",
+"cells": [
+"$4,040.25",
+"$4,161.46",
+"$4,286.30",
+"$4,414.89",
+"$4,547.34"
+],
+"vals": [
+4040.25,
+4161.46,
+4286.3,
+4414.89,
+4547.34
+]
+},
+{
+"page": 276,
+"unit": "Parks & Open Spaces",
+"label": "Green Burial",
+"cells": [
+"$4,040.25",
+"$4,161.46",
+"$4,286.30",
+"$4,414.89",
+"$4,547.34"
+],
+"vals": [
+4040.25,
+4161.46,
+4286.3,
+4414.89,
+4547.34
+]
+},
+{
+"page": 276,
+"unit": "Parks & Open Spaces",
+"label": "Field of Honour",
+"cells": [
+"$2,020.13",
+"$2,080.73",
+"$2,143.16",
+"$2,207.45",
+"$2,273.67"
+],
+"vals": [
+2020.13,
+2080.73,
+2143.16,
+2207.45,
+2273.67
+]
+},
+{
+"page": 276,
+"unit": "Parks & Open Spaces",
+"label": "Social Services (adult grave)",
+"cells": [
+"$2,828.18",
+"$2,913.03",
+"$3,000.42",
+"$3,090.43",
+"$3,183.14"
+],
+"vals": [
+2828.18,
+2913.03,
+3000.42,
+3090.43,
+3183.14
+]
+},
+{
+"page": 276,
+"unit": "Parks & Open Spaces",
+"label": "Social Services (infant grave)",
+"cells": [
+"$780.19",
+"$803.60",
+"$827.70",
+"$852.53",
+"$878.11"
+],
+"vals": [
+780.19,
+803.6,
+827.7,
+852.53,
+878.11
+]
+},
+{
+"page": 276,
+"unit": "Parks & Open Spaces",
+"label": "Cemetery | All Infant Graves (accommodates up to 4 foot products (casket) | casket/ no vault)",
+"cells": [
+"$1,114.55",
+"$1,147.99",
+"$1,182.43",
+"$1,217.90",
+"$1,254.44"
+],
+"vals": [
+1114.55,
+1147.99,
+1182.43,
+1217.9,
+1254.44
+]
+},
+{
+"page": 276,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$3,900.92",
+"$4,017.95",
+"$4,138.49",
+"$4,262.64",
+"$4,390.52"
+],
+"vals": [
+3900.92,
+4017.95,
+4138.49,
+4262.64,
+4390.52
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products | Flat Market Section",
+"cells": [
+"$2,786.40",
+"$2,869.99",
+"$2,956.09",
+"$3,044.77",
+"$3,136.12"
+],
+"vals": [
+2786.4,
+2869.99,
+2956.09,
+3044.77,
+3136.12
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products | Field of Honour",
+"cells": [
+"$1,393.20",
+"$1,435.00",
+"$1,478.05",
+"$1,522.39",
+"$1,568.06"
+],
+"vals": [
+1393.2,
+1435.0,
+1478.05,
+1522.39,
+1568.06
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products | Social Services",
+"cells": [
+"$2,786.40",
+"$2,869.99",
+"$2,956.09",
+"$3,044.77",
+"$3,136.12"
+],
+"vals": [
+2786.4,
+2869.99,
+2956.09,
+3044.77,
+3136.12
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$4,385.96",
+"$4,429.82",
+"$4,474.12",
+"$4,518.86",
+"$4,564.05"
+],
+"vals": [
+4385.96,
+4429.82,
+4474.12,
+4518.86,
+4564.05
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$5,445.05",
+"$5,499.50",
+"$5,554.50",
+"$5,610.04",
+"$5,666.14"
+],
+"vals": [
+5445.05,
+5499.5,
+5554.5,
+5610.04,
+5666.14
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products | Columbarium Niches Sec G up to Urns QP",
+"cells": [
+"$5,445.05",
+"$5,499.50",
+"$5,554.50",
+"$5,610.04",
+"$5,666.14"
+],
+"vals": [
+5445.05,
+5499.5,
+5554.5,
+5610.04,
+5666.14
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products | Columbarium Niches Sec G up to 3 Urns QP",
+"cells": [
+"$6,638.13",
+"$6,704.51",
+"$6,771.56",
+"$6,839.27",
+"$6,907.66"
+],
+"vals": [
+6638.13,
+6704.51,
+6771.56,
+6839.27,
+6907.66
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$4,632.20",
+"$4,678.52",
+"$4,725.31",
+"$4,772.56",
+"$4,820.29"
+],
+"vals": [
+4632.2,
+4678.52,
+4725.31,
+4772.56,
+4820.29
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$6,081.16",
+"$6,141.97",
+"$6,203.39",
+"$6,265.43",
+"$6,328.08"
+],
+"vals": [
+6081.16,
+6141.97,
+6203.39,
+6265.43,
+6328.08
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$10,365.61",
+"$10,469.27",
+"$10,573.96",
+"$10,679.70",
+"$10,786.50"
+],
+"vals": [
+10365.61,
+10469.27,
+10573.96,
+10679.7,
+10786.5
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$12,260.40",
+"$12,383.00",
+"$12,506.83",
+"$12,631.90",
+"$12,758.22"
+],
+"vals": [
+12260.4,
+12383.0,
+12506.83,
+12631.9,
+12758.22
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$4,589.45",
+"$4,635.34",
+"$4,681.70",
+"$4,728.51",
+"$4,775.80"
+],
+"vals": [
+4589.45,
+4635.34,
+4681.7,
+4728.51,
+4775.8
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$6,010.00",
+"$6,070.10",
+"$6,130.80",
+"$6,192.11",
+"$6,254.03"
+],
+"vals": [
+6010.0,
+6070.1,
+6130.8,
+6192.11,
+6254.03
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$7,102.73",
+"$7,173.76",
+"$7,245.49",
+"$7,317.95",
+"$7,391.13"
+],
+"vals": [
+7102.73,
+7173.76,
+7245.49,
+7317.95,
+7391.13
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$10,380.91",
+"$10,484.72",
+"$10,589.57",
+"$10,695.46",
+"$10,802.42"
+],
+"vals": [
+10380.91,
+10484.72,
+10589.57,
+10695.46,
+10802.42
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$6,010.00",
+"$6,070.10",
+"$6,130.80",
+"$6,192.11",
+"$6,254.03"
+],
+"vals": [
+6010.0,
+6070.1,
+6130.8,
+6192.11,
+6254.03
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "Mausoleum Crypts (base price)",
+"cells": [
+"$18,914.94",
+"$18,914.94",
+"$18,914.94",
+"$18,914.94",
+"$19,104.09"
+],
+"vals": [
+18914.94,
+18914.94,
+18914.94,
+18914.94,
+19104.09
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "Cemetery",
+"cells": [
+"$130,050.0",
+"$130,050.0",
+"$130,050.0",
+"$130,050.0",
+"$131,350.5"
+],
+"vals": [
+130050.0,
+130050.0,
+130050.0,
+130050.0,
+131350.5
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products | Mausoleum Niche (base price)",
+"cells": [
+"$3,951.43",
+"$3,951.43",
+"$3,951.43",
+"$3,951.43",
+"$3,990.94"
+],
+"vals": [
+3951.43,
+3951.43,
+3951.43,
+3951.43,
+3990.94
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products | Mausoleum Niche (maximum of price range)",
+"cells": [
+"$42,500.00",
+"$42,500.00",
+"$42,500.00",
+"$42,500.00",
+"$42,925.00"
+],
+"vals": [
+42500.0,
+42500.0,
+42500.0,
+42500.0,
+42925.0
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products | Cremated Remains",
+"cells": [
+"$583.96",
+"$601.48",
+"$619.52",
+"$638.11",
+"$657.25"
+],
+"vals": [
+583.96,
+601.48,
+619.52,
+638.11,
+657.25
+]
+},
+{
+"page": 277,
+"unit": "Parks & Open Spaces",
+"label": "products | Adult First Burial",
+"cells": [
+"$2,058.48",
+"$2,120.23",
+"$2,183.84",
+"$2,249.36",
+"$2,316.84"
+],
+"vals": [
+2058.48,
+2120.23,
+2183.84,
+2249.36,
+2316.84
+]
+},
+{
+"page": 278,
+"unit": "Parks & Open Spaces",
+"label": "products | Child (over 4, under 8 years first burial)",
+"cells": [
+"$1,136.90",
+"$1,171.01",
+"$1,206.14",
+"$1,242.32",
+"$1,279.59"
+],
+"vals": [
+1136.9,
+1171.01,
+1206.14,
+1242.32,
+1279.59
+]
+},
+{
+"page": 278,
+"unit": "Parks & Open Spaces",
+"label": "products | Child burial (over 2, under 4 years first burial)",
+"cells": [
+"$825.86",
+"$850.64",
+"$876.15",
+"$902.44",
+"$929.51"
+],
+"vals": [
+825.86,
+850.64,
+876.15,
+902.44,
+929.51
+]
+},
+{
+"page": 278,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$319.00",
+"$328.57",
+"$338.43",
+"$348.58",
+"$359.04"
+],
+"vals": [
+319.0,
+328.57,
+338.43,
+348.58,
+359.04
+]
+},
+{
+"page": 278,
+"unit": "Parks & Open Spaces",
+"label": "products | Scattering of Cremated Remains",
+"cells": [
+"$200.00",
+"$206.00",
+"$212.18",
+"$218.55",
+"$225.10"
+],
+"vals": [
+200.0,
+206.0,
+212.18,
+218.55,
+225.1
+]
+},
+{
+"page": 278,
+"unit": "Parks & Open Spaces",
+"label": "products | Ossuary Entombment",
+"cells": [
+"$200.00",
+"$206.00",
+"$212.18",
+"$218.55",
+"$225.10"
+],
+"vals": [
+200.0,
+206.0,
+212.18,
+218.55,
+225.1
+]
+},
+{
+"page": 278,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$4,278.74",
+"$4,407.10",
+"$4,539.32",
+"$4,675.49",
+"$4,815.76"
+],
+"vals": [
+4278.74,
+4407.1,
+4539.32,
+4675.49,
+4815.76
+]
+},
+{
+"page": 278,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$5,399.18",
+"$5,561.16",
+"$5,727.99",
+"$5,899.83",
+"$6,076.82"
+],
+"vals": [
+5399.18,
+5561.16,
+5727.99,
+5899.83,
+6076.82
+]
+},
+{
+"page": 278,
+"unit": "Parks & Open Spaces",
+"label": "products",
+"cells": [
+"$800.88",
+"$824.91",
+"$849.65",
+"$875.14",
+"$901.40"
+],
+"vals": [
+800.88,
+824.91,
+849.65,
+875.14,
+901.4
+]
+},
+{
+"page": 278,
+"unit": "Parks & Open Spaces",
+"label": "Transferring Ownership of Burial Lot",
+"cells": [
+"$300.00",
+"$309.00",
+"$318.27",
+"$327.82",
+"$337.65"
+],
+"vals": [
+300.0,
+309.0,
+318.27,
+327.82,
+337.65
+]
+},
+{
+"page": 278,
+"unit": "Parks & Open Spaces",
+"label": "Installation of Flat Marker",
+"cells": [
+"$450.00",
+"$463.50",
+"$477.41",
+"$491.73",
+"$506.48"
+],
+"vals": [
+450.0,
+463.5,
+477.41,
+491.73,
+506.48
+]
+},
+{
+"page": 278,
+"unit": "Parks & Open Spaces",
+"label": "Installation of Inground Vase",
+"cells": [
+"$132.27",
+"$136.24",
+"$140.33",
+"$144.54",
+"$148.87"
+],
+"vals": [
+132.27,
+136.24,
+140.33,
+144.54,
+148.87
+]
+},
+{
+"page": 278,
+"unit": "Parks & Open Spaces",
+"label": "Chapel Rental",
+"cells": [
+"$375.00",
+"$375.00",
+"$375.00",
+"$375.00",
+"$400.00"
+],
+"vals": [
+375.0,
+375.0,
+375.0,
+375.0,
+400.0
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Playfields (minor)",
+"cells": [
+"$4.24",
+"$4.37",
+"$4.50",
+"$4.63",
+"$4.77"
+],
+"vals": [
+4.24,
+4.37,
+4.5,
+4.63,
+4.77
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Playfields (adult)",
+"cells": [
+"$24.40",
+"$25.13",
+"$25.89",
+"$26.66",
+"$27.46"
+],
+"vals": [
+24.4,
+25.13,
+25.89,
+26.66,
+27.46
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Playfields (minor)",
+"cells": [
+"$2.12",
+"$2.18",
+"$2.25",
+"$2.32",
+"$2.39"
+],
+"vals": [
+2.12,
+2.18,
+2.25,
+2.32,
+2.39
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Playfields (adult)",
+"cells": [
+"$5.14",
+"$5.29",
+"$5.45",
+"$5.62",
+"$5.79"
+],
+"vals": [
+5.14,
+5.29,
+5.45,
+5.62,
+5.79
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services",
+"cells": [
+"$167.00",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+167.0,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Program Rate | Booked Program - One hour program",
+"cells": [
+"$108.00",
+"$130.00",
+"$133.90",
+"$137.92",
+"$142.05"
+],
+"vals": [
+108.0,
+130.0,
+133.9,
+137.92,
+142.05
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Booked Program - One day program",
+"cells": [
+"$270.00",
+"$395.00",
+"$406.85",
+"$419.06",
+"$431.63"
+],
+"vals": [
+270.0,
+395.0,
+406.85,
+419.06,
+431.63
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Facility booking - Small room (work day)",
+"cells": [
+"$87.74",
+"$90.37",
+"$93.08",
+"$95.88",
+"$98.75"
+],
+"vals": [
+87.74,
+90.37,
+93.08,
+95.88,
+98.75
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Facility booking - Large room (work day)",
+"cells": [
+"$175.48",
+"$180.74",
+"$186.17",
+"$191.75",
+"$197.50"
+],
+"vals": [
+175.48,
+180.74,
+186.17,
+191.75,
+197.5
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Facility booking - Small room (after hours)",
+"cells": [
+"$152.08",
+"$156.64",
+"$161.34",
+"$166.18",
+"$171.17"
+],
+"vals": [
+152.08,
+156.64,
+161.34,
+166.18,
+171.17
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Facility booking - Large room (after hours)",
+"cells": [
+"$233.97",
+"$240.99",
+"$248.22",
+"$255.67",
+"$263.34"
+],
+"vals": [
+233.97,
+240.99,
+248.22,
+255.67,
+263.34
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Facility booking - Reader Rock Lawn",
+"cells": [
+"$818.90",
+"$843.47",
+"$868.77",
+"$894.83",
+"$921.68"
+],
+"vals": [
+818.9,
+843.47,
+868.77,
+894.83,
+921.68
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Facility booking - Reader Rock (slope/ garden)",
+"cells": [
+"$584.93",
+"$602.48",
+"$620.55",
+"$639.17",
+"$658.34"
+],
+"vals": [
+584.93,
+602.48,
+620.55,
+639.17,
+658.34
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services",
+"cells": [
+"$467.94",
+"$481.98",
+"$496.44",
+"$511.33",
+"$526.67"
+],
+"vals": [
+467.94,
+481.98,
+496.44,
+511.33,
+526.67
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Facility booking - Photo permit (public)",
+"cells": [
+"$58.49",
+"-",
+"-",
+"-",
+"-"
+],
+"vals": [
+58.49,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Facility booking - Devonian Gardens Wedding",
+"cells": [
+"$2,690.67",
+"$3,048.53",
+"$3,139.98",
+"$3,234.18",
+"$3,331.21"
+],
+"vals": [
+2690.67,
+3048.53,
+3139.98,
+3234.18,
+3331.21
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Facility booking - Partial Terrace (week day)",
+"cells": [
+"$263.22",
+"$298.23",
+"$307.18",
+"$316.39",
+"$325.88"
+],
+"vals": [
+263.22,
+298.23,
+307.18,
+316.39,
+325.88
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Facility booking - Partial Terrace (weekend)",
+"cells": [
+"$321.71",
+"$364.50",
+"$375.43",
+"$386.70",
+"$398.30"
+],
+"vals": [
+321.71,
+364.5,
+375.43,
+386.7,
+398.3
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Facility booking - Full Terrace (week day)",
+"cells": [
+"$467.94",
+"$530.18",
+"$546.08",
+"$562.46",
+"$579.34"
+],
+"vals": [
+467.94,
+530.18,
+546.08,
+562.46,
+579.34
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Facility booking - Full Terrace (weekend)",
+"cells": [
+"$555.68",
+"$629.59",
+"$648.47",
+"$667.93",
+"$687.97"
+],
+"vals": [
+555.68,
+629.59,
+648.47,
+667.93,
+687.97
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Parks Permit - Picnic Site 1 - 25",
+"cells": [
+"$81.39",
+"$83.83",
+"$86.35",
+"$88.94",
+"$91.61"
+],
+"vals": [
+81.39,
+83.83,
+86.35,
+88.94,
+91.61
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Parks Permit - Picnic Site 26 - 50",
+"cells": [
+"$141.33",
+"$145.57",
+"$149.94",
+"$154.44",
+"$159.07"
+],
+"vals": [
+141.33,
+145.57,
+149.94,
+154.44,
+159.07
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Parks Permit - Picnic Site 51 - 10",
+"cells": [
+"$272.02",
+"$280.18",
+"$288.59",
+"$297.24",
+"$306.16"
+],
+"vals": [
+272.02,
+280.18,
+288.59,
+297.24,
+306.16
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Parks Permit - Picnic Site 101-150",
+"cells": [
+"$458.10",
+"$471.84",
+"$486.00",
+"$500.58",
+"$515.60"
+],
+"vals": [
+458.1,
+471.84,
+486.0,
+500.58,
+515.6
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Parks Permit - Picnic Site 151 - 200",
+"cells": [
+"$646.03",
+"$665.41",
+"$685.37",
+"$705.93",
+"$727.11"
+],
+"vals": [
+646.03,
+665.41,
+685.37,
+705.93,
+727.11
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Parks Permit - Picnic Site 201 - 250",
+"cells": [
+"$833.61",
+"$858.62",
+"$884.38",
+"$910.91",
+"$938.24"
+],
+"vals": [
+833.61,
+858.62,
+884.38,
+910.91,
+938.24
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Parks Permit - Picnic Site 251 - 300",
+"cells": [
+"$1,021.56",
+"$1,052.21",
+"$1,083.77",
+"$1,116.29",
+"$1,149.77"
+],
+"vals": [
+1021.56,
+1052.21,
+1083.77,
+1116.29,
+1149.77
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Parks Permit - Picnic Site 301 - 350",
+"cells": [
+"$1,302.13",
+"$1,341.19",
+"$1,381.43",
+"$1,422.87",
+"$1,465.56"
+],
+"vals": [
+1302.13,
+1341.19,
+1381.43,
+1422.87,
+1465.56
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Parks Permit - Picnic Site 351 +",
+"cells": [
+"$1,677.53",
+"$1,727.86",
+"$1,779.69",
+"$1,833.08",
+"$1,888.07"
+],
+"vals": [
+1677.53,
+1727.86,
+1779.69,
+1833.08,
+1888.07
+]
+},
+{
+"page": 279,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Parks Permit - Parks Greenspace",
+"cells": [
+"$66.24",
+"$68.23",
+"$70.27",
+"$72.38",
+"$74.55"
+],
+"vals": [
+66.24,
+68.23,
+70.27,
+72.38,
+74.55
+]
+},
+{
+"page": 280,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Parks Permit - Parks food truck (week day)",
+"cells": [
+"$33.80",
+"$34.81",
+"$35.86",
+"$36.93",
+"$38.04"
+],
+"vals": [
+33.8,
+34.81,
+35.86,
+36.93,
+38.04
+]
+},
+{
+"page": 280,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Parks Permit - Parks food truck (weekend)",
+"cells": [
+"$67.54",
+"$69.57",
+"$71.65",
+"$73.80",
+"$76.02"
+],
+"vals": [
+67.54,
+69.57,
+71.65,
+73.8,
+76.02
+]
+},
+{
+"page": 280,
+"unit": "Parks & Open Spaces",
+"label": "Parks Services | Tennis/pickleball - Court fee",
+"cells": [
+"$8.40",
+"$8.65",
+"$8.91",
+"$9.18",
+"$9.46"
+],
+"vals": [
+8.4,
+8.65,
+8.91,
+9.18,
+9.46
+]
+},
+{
+"page": 280,
+"unit": "Parks & Open Spaces",
+"label": "For-Profit Festival | Ticket surcharge for park improvements",
+"cells": [
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d"
+],
+"vals": [
+null,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 280,
+"unit": "Parks & Open Spaces",
+"label": "For-Profit Festival | Ticket surcharge for park improvements",
+"cells": [
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d"
+],
+"vals": [
+null,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 280,
+"unit": "Parks & Open Spaces",
+"label": "For-Profit Festival | Ticket surcharge for park improvements",
+"cells": [
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d"
+],
+"vals": [
+null,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 280,
+"unit": "Parks & Open Spaces",
+"label": "For-Profit Festival | Ticket surcharge for park improvements (Shaw",
+"cells": [
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d"
+],
+"vals": [
+null,
+null,
+null,
+null,
+null
+]
+},
+{
+"page": 280,
+"unit": "Parks & Open Spaces",
+"label": "For-Profit Festival | Ticket surcharge for park improvements",
+"cells": [
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d",
+"$1/ticket/d"
+],
+"vals": [
+null,
+null,
+null,
+null,
+null
+]
+}
+],
+"heads": {
+"Calgary Fire Department": 257,
+"Emergency Management & Community Safety": 264,
+"Partnerships": 265,
+"Recreation & Social Programs": 265,
+"Calgary Police Service": 270,
+"Assessment & Tax": 271,
+"Calgary Transit": 272,
+"Mobility": 273,
+"Parks & Open Spaces": 276
+}
+}

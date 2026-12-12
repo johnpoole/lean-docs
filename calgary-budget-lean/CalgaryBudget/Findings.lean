@@ -107,4 +107,42 @@ expenditures are 4,833 and tax-supported expenditures are 4,727. -/
 theorem reserve_share_base : (31966 * 10000 / 693 : Int) = 461269
     ∧ (31966 * 10000 / 4833 : Int) = 66141 ∧ (31966 * 10000 / 4727 : Int) = 67624 := by decide
 
+/-- Appendix C, Building & Trade Permit fee schedules (pages 346, 349, 353).
+The budget says permit fees rise 3.5 per cent in 2029 and again in 2030
+(page 59). The safety inspection fee is $7,109 in the 2028 schedule and
+$7,616 in the 2029 schedule, a 7.1 per cent rise (71 per mille), and is still
+$7,616 in the 2030 schedule. At 3.5 per cent the 2029 fee would be $7,358.
+The base permit fee does the same: $142, then $152, then $152. -/
+theorem building_permit_2029_and_2030 :
+    ((7616 - 7109) * 1000 / 7109 : Int) = 71 ∧ ((7109 * 1035 + 500) / 1000 : Int) = 7358
+    ∧ ((7358 * 1035 + 500) / 1000 : Int) = 7616 ∧ ((152 - 142) * 1000 / 142 : Int) = 70 := by decide
+
+/-- Appendix C, Planning Applications (pages 303 and 307). For a special
+function or event the 2029 fee is 473 + 305 + 40 = 818 and the 2030 fee is
+490 + 305 + 41 = 836. The middle component is unchanged, so the total rises
+2.2 per cent (22 per mille), not the stated 3.5. -/
+theorem planning_applications_2030 :
+    (473 : Int) + 305 + 40 = 818 ∧ (490 : Int) + 305 + 41 = 836 ∧ ((836 - 818) * 1000 / 818 : Int) = 22 := by decide
+
+/-- Appendix C, Land Use Amendment schedules (pages 281 to 290, which are
+pictures). The worked example on the 2028 schedule says to enter "$8,704
+($2,547 + $6,157)". Those are the 2026 fees. The 2028 fees printed in the
+table beside it are $3,222 and $7,789, which add to $11,011. The 2027
+schedule's example was updated: $10,010 ($2,929 + $7,081). -/
+theorem land_use_example_uses_2026_fees :
+    (2547 : Int) + 6157 = 8704 ∧ (2929 : Int) + 7081 = 10010 ∧ (3222 : Int) + 7789 = 11011 := by decide
+
+/-- Page 256. The index to the fee schedules and bylaws gives 18 page numbers.
+Each is one less than the page the section starts on. Pairs are (page given,
+page found). -/
+theorem appendix_c_index_is_one_page_out :
+    [(256, 257), (263, 264), (264, 265), (264, 265), (269, 270), (271, 272), (272, 273), (275, 276), (280, 281),
+     (319, 320), (270, 271), (359, 360), (362, 363), (371, 372), (375, 376), (387, 388), (392, 393), (395, 396)].all
+      (fun p => p.1 + 1 == p.2) = true := by decide
+
+/-- Page 138 says Water Services maintains over 16,900 kilometres of water,
+wastewater and stormwater pipes. Page 247 lists 5,393 km of water pipes,
+3,902 km of storm pipes and 4,889 km of sewer pipes, which add to 14,184. -/
+theorem pipe_lengths : (5393 : Int) + 3902 + 4889 = 14184 ∧ (14184 : Int) < 16900 := by decide
+
 end CalgaryBudget.Findings
