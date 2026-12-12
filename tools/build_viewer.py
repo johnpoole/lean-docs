@@ -26,7 +26,7 @@ def read_log(path):
     text = open(path, encoding='utf-8', errors='replace').read()
     ok = 'Build completed successfully' in text and 'error:' not in text
     axioms = {}
-    for m in re.finditer(r"'[\w.]*?\.(\w+)' (does not depend on any axioms|depends on axioms: \[(.*?)\])", text):
+    for m in re.finditer(r"'[\w.]*?\.(\w+)' (does not depend on any axioms|depends on axioms: \[(.*?)\])", text, re.S):   # a long axiom list wraps onto the next line
         axioms[m.group(1)] = [] if m.group(3) is None else [a.strip() for a in m.group(3).split(',')]
     v = re.search(r'version (\d+\.\d+\.\d+)', text) or re.search(r'lean-?4?[-/ :v]*(\d+\.\d+\.\d+)', text)
     return ok, axioms, (v.group(1) if v else None)

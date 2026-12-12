@@ -188,6 +188,210 @@
   "planning_applications_2030": [],
   "land_use_example_uses_2026_fees": [],
   "appendix_c_index_is_one_page_out": [],
-  "pipe_lengths": []
+  "pipe_lengths": [],
+  "mga_243_3_every_year": [],
+  "mga_243_3_2027_only": [],
+  "mga_243_3_exactly_balanced": [],
+  "mga_283_1_operating_years": [],
+  "mga_283_1_capital_years": [],
+  "mga_358_1_tax_ratio_2027": [],
+  "debt_limit_reading_same_year_revenue": [],
+  "debt_limit_share_reading_same_year": [],
+  "debt_limit_2026_chart_not_reproduced": [],
+  "debt_limit_2030_needs_revenue": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "debt_limit_2029_needs_revenue": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "debt_limit_reports_method_reproduced": [],
+  "debt_limit_literal_reading_not_reports_method": [],
+  "debt_limit_against_2025_revenue_reported": [],
+  "debt_limit_against_2025_revenue_literal": [],
+  "debt_limit_2030_gap_from_2025": [],
+  "fsr_minimum_uncommitted_reading": [],
+  "fsr_target_uncommitted_reading": [],
+  "fsr_margin_shrinks": [],
+  "fsr_minimum_against_ongoing": [],
+  "structural_balance_threshold": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "structural_balance_margins": [],
+  "structural_balance_all_recurring": [],
+  "structural_balance_other_revenue_one_time": [],
+  "gfoa_two_months_not_met": [],
+  "track_net_taxes": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_net_taxes_always_above": [],
+  "track_sales_of_goods_and_services": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_operating_grants": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_operating_grants_always_above": [],
+  "track_investment_income": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_investment_income_always_above": [],
+  "track_fines_and_penalties": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_fines_and_penalties_always_below": [],
+  "track_licences_permits_and_fees": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_licences_permits_and_fees_always_above": [],
+  "track_miscellaneous_revenue": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_miscellaneous_revenue_always_above": [],
+  "track_total_revenues": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_total_revenues_always_above": [],
+  "track_planning_and_development_services": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_planning_and_development_services_always_below": [],
+  "track_infrastructure_services": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_community_services": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_operational_services": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_general_government": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_general_government_always_below": [],
+  "track_total_expenses": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "track_total_expenses_always_below": [],
+  "pi1_reported_tenths": [],
+  "pi1_reported_bands": [
+   "propext"
+  ],
+  "pi1_reported_score": [
+   "propext"
+  ],
+  "pi1_adjustments_removed_tenths": [],
+  "pi1_adjustments_removed_bands": [
+   "propext"
+  ],
+  "pi1_adjustments_removed_score": [
+   "propext"
+  ],
+  "pi1_with_amortization_tenths": [],
+  "pi1_with_amortization_bands": [
+   "propext"
+  ],
+  "pi1_with_amortization_score": [
+   "propext"
+  ],
+  "pi1_with_capital_tenths": [],
+  "pi1_with_capital_bands": [
+   "propext"
+  ],
+  "pi1_with_capital_score": [
+   "propext"
+  ],
+  "pi21_five_adjusted_tenths": [],
+  "pi21_five_adjusted_bands": [],
+  "pi21_five_adjusted_score": [],
+  "pi21_five_budget_tenths": [],
+  "pi21_five_budget_bands": [],
+  "pi21_five_budget_score": [],
+  "pi21_75pct_adjusted_tenths": [],
+  "pi21_75pct_adjusted_bands": [],
+  "pi21_75pct_adjusted_score": [],
+  "pi21_75pct_budget_tenths": [],
+  "pi21_75pct_budget_bands": [],
+  "pi21_75pct_budget_score": [],
+  "pi31_own_tenths": [],
+  "pi31_own_bands": [
+   "propext"
+  ],
+  "pi31_own_score": [
+   "propext"
+  ],
+  "pi31_own_no_enmax_tenths": [],
+  "pi31_own_no_enmax_bands": [
+   "propext"
+  ],
+  "pi31_own_no_enmax_score": [
+   "propext"
+  ],
+  "pi31_own_adjustments_removed_tenths": [],
+  "pi31_own_adjustments_removed_bands": [
+   "propext"
+  ],
+  "pi31_own_adjustments_removed_score": [
+   "propext"
+  ],
+  "pi32_own_adjusted_tenths": [],
+  "pi32_own_adjusted_bands": [],
+  "pi32_own_adjusted_score": [],
+  "pi32_own_adjusted_score_exactly_two": [],
+  "pi32_own_budget_tenths": [],
+  "pi32_own_budget_bands": [],
+  "pi32_own_budget_score": [],
+  "pi32_own_budget_score_exactly_two": [],
+  "pi32_own_raw_tenths": [],
+  "pi32_own_raw_bands": [],
+  "pi32_own_raw_score": [],
+  "pi32_own_raw_score_exactly_two": [],
+  "pi32_own_no_enmax_adjusted_tenths": [],
+  "pi32_own_no_enmax_adjusted_bands": [],
+  "pi32_own_no_enmax_adjusted_score": [],
+  "pi32_own_no_enmax_adjusted_score_exactly_two": [],
+  "pi32_own_no_enmax_budget_tenths": [],
+  "pi32_own_no_enmax_budget_bands": [],
+  "pi32_own_no_enmax_budget_score": [],
+  "pi32_own_no_enmax_budget_score_exactly_two": [],
+  "pi32_own_no_enmax_raw_tenths": [],
+  "pi32_own_no_enmax_raw_bands": [],
+  "pi32_own_no_enmax_raw_score": [],
+  "pi32_own_no_enmax_raw_score_exactly_two": [],
+  "mga_248_budgeted_spending_allowed_whatever_its_purpose": [],
+  "mga_248_unbudgeted_needs_one_of_three": []
  }
 }

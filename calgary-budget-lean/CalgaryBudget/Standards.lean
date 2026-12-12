@@ -145,12 +145,18 @@ of $10,038 million, the limit holds exactly when that Revenue is at least
 $6,274 million. -/
 theorem debt_limit_2030_needs_revenue (r : Nat) :
     withinDebtLimit y2030.debt r = true ↔ 6274 ≤ r := by
-  simp only [withinDebtLimit, y2030, decide_eq_true_eq]; omega
+  unfold withinDebtLimit
+  simp only [decide_eq_true_eq]
+  show 10 * 10038 ≤ 16 * r ↔ 6274 ≤ r
+  omega
 
 /-- The same threshold for 2029 ($7,927 million of debt): $4,955 million. -/
 theorem debt_limit_2029_needs_revenue (r : Nat) :
     withinDebtLimit y2029.debt r = true ↔ 4955 ≤ r := by
-  simp only [withinDebtLimit, y2029, decide_eq_true_eq]; omega
+  unfold withinDebtLimit
+  simp only [decide_eq_true_eq]
+  show 10 * 7927 ≤ 16 * r ↔ 4955 ≤ r
+  omega
 
 /-- One audited year, from the Consolidated Statement of Operations (2025
 page 41, 2024 page 43, 2023 page 43), in thousands. ENMAX can be a loss, so
@@ -255,9 +261,13 @@ part of total revenue that is one-time. -/
 def structurallyBalanced (y : Year) (nonRecurring : Nat) : Bool :=
   decide (y.ongoing + nonRecurring ≤ y.revenue)
 
-/-- For every year, structural balance holds exactly when one-time revenue is
-no more than total revenue minus ongoing spending. -/
-theorem structural_balance_threshold (y : Year) (x : Nat) :
+/-- For every year whose ongoing spending is no more than its total revenue,
+structural balance holds exactly when one-time revenue is no more than total
+revenue minus ongoing spending. (Without that condition the statement is
+false: whole-number subtraction stops at zero, so a year that spends more
+than it takes in would wrongly pass with no one-time revenue. All five budget
+years meet the condition; see `structural_balance_margins`.) -/
+theorem structural_balance_threshold (y : Year) (x : Nat) (h : y.ongoing ≤ y.revenue) :
     structurallyBalanced y x = true ↔ x ≤ y.revenue - y.ongoing := by
   simp only [structurallyBalanced, decide_eq_true_eq]; omega
 
