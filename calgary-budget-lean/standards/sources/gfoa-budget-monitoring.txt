@@ -1,0 +1,23 @@
+Source: Government Finance Officers Association (GFOA), "Budget Monitoring" (best practice)
+URL: https://www.gfoa.org/materials/budget-monitoring
+Board approval date: Saturday, March 31, 2018
+Read in the cloud browser on 2026-12-12, whole page. Sentences used by the check are copied verbatim;
+the rest is listed by heading so every part of the page is accounted for.
+
+Verbatim:
+"Establish a formal set of processes for comparing budget to actual results."
+"GFOA recommends that all governments establish a formal set of processes for comparing budget to actual results to monitor financial performance. Budget monitoring should include analysis of a diverse set of indicators to best inform the analysis and facilitate evaluation of a government's overall performance. Establishing and conducting regular budget monitoring provides organizations the opportunity to promptly adjust for any significant variances to ensure continuity of program/service delivery."
+Operations: "Are services being provided as anticipated? Are any services being provided that were unanticipated? What trends are being observed that may impact whether or not spending remains on track?"
+Performance Measures: "The analysis should include any changes to goals/initiatives since budget adoption and are there any new initiatives not initially included in the budget."
+Root cause: "Governments should move beyond just identifying deviations from budget versus actuals and work towards analyzing and articulating why deviations occurred in order to move towards resolution."
+Basis of comparison: "In addition to comparison of current results to budget, government should expand their basis of comparison for more robust analysis to include: Previous year actuals; Averages of several prior year actuals; Projections and forecasts"
+Overspend Protection: "Governments should also ensure that mechanisms are in place in their ERP system to automatically prevent overspending of budget and notify the organization's financial leadership."
+
+Other headings on the page (process advice, no thresholds): Revenues (8 points), Expenditures (Personnel, Non-personnel),
+Capital, Economic Trends, Time frame, Requirements, level of detail (Fund, Department, Sub-department/division,
+Function, Object/account, Project/program/grant/activity), Who is responsible (Production, Roles, Ownership),
+Tools (Electronic system, Automation, Consistency), Communications (Frequency, Delivery, Format, Transparency), Action.
+
+Finding: the page states no percentage or other number for how large a budget-vs-actual variance may be.
+It says "significant variances" without defining "significant". It says nothing about which purposes a
+government may spend on.

@@ -58,5 +58,38 @@ instead; see calgary-debt-policy.txt.]
 (2) No municipality other than a non‑conforming municipality shall in any year have a tax ratio greater than 5:1.
 (3) A non‑conforming municipality shall not in any year have a tax ratio that is greater than the tax ratio as calculated using the property tax rates set out in its most recently enacted property tax bylaw as at May 31, 2016.
 [(3.1) to (8) concern non-conforming municipalities; not used.]
+--- Section 3 (Municipal purposes). Read 2026-12-12, same edition, copied verbatim.
+3 The purposes of a municipality are
+(a) to provide good government,
+(a.1) to foster the well‑being of the environment,
+(a.2) to foster the economic development of the municipality,
+(b) to provide services, facilities or other things that, in the opinion of council, are necessary or desirable for all or a part of the municipality,
+(c) to develop and maintain safe and viable communities, and
+(d) to work collaboratively with neighbouring municipalities to plan, deliver and fund intermunicipal services.
+RSA 2000 cM‑26 s3;2016 c24 s6;2017 c13 s1(3);2022 c16 s9(3)
+
+--- Section 5 (Powers, duties and functions). Verbatim.
+5 A municipality
+(a) has the powers given to it by this and other enactments,
+(b) has the duties that are imposed on it by this and other enactments and those that the municipality imposes on itself as a matter of policy, and
+(c) has the functions that are described in this and other enactments.
+1994 cM‑26.1 s5
+
+--- Section 6 (Natural person powers). Verbatim.
+6 A municipality has natural person powers, except to the extent that they are limited by this or any other enactment.
+1994 cM‑26.1 s6
+
+--- Section 248 (Expenditure of money). Verbatim.
+248(1) A municipality may only make an expenditure that is
+(a) included in an operating budget, interim operating budget or capital budget or otherwise authorized by the council,
+(b) for an emergency, or
+(c) legally required to be paid.
+(2) Each council must establish procedures to authorize and verify expenditures that are not included in a budget.
+(3) If the Minister establishes a budget for a municipality under section 244, the municipality may not make an expenditure that is not included in the budget unless the expenditure is
+(a) authorized by the Minister,
+(b) for an emergency, or
+(c) legally required to be paid.
+1994 cM‑26.1 s248
+
 Not read: the City of Calgary Charter regulation, which can vary some of these
 sections for Calgary.

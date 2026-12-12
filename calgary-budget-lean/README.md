@@ -38,8 +38,8 @@ are typed by hand in `viewer/image_tables.py`.
 ## Status
 
 The internal-consistency part was built locally with Lean 4.36.0. The
-outside-standards part (`Standards.lean`, `StandardsTrack.lean`, added
-2026-12-12) has **not been built yet**: no build could be run from where it was
+outside-standards part (`Standards.lean`, `StandardsTrack.lean`,
+`StandardsPEFA.lean`, added 2026-12-12) has **not been built yet**: no build could be run from where it was
 written. Until `sh tools/local_build.sh calgary-budget-lean` passes, treat its
 results as unchecked; `viewer/standards.html` says so at the top.
 
@@ -150,11 +150,73 @@ Results, with Lean names (all in `CalgaryBudget.Standards`):
 | | against page 5 ongoing spending | 2030 under 5 % | `fsr_minimum_against_ongoing` |
 | GFOA structural balance | all revenue recurring / "All other revenue" one-time | met / short $42M and $40M in 2026-27 | `structural_balance_*` |
 | GFOA two months' reserve | uncommitted FSR stands in | not met any year | `gfoa_two_months_not_met` |
-| Past budget vs actual, 2023-25 | tolerance `t` left open | per line: met iff `t` ≥ stated minimum | `track_*` |
+| Past budget vs actual, 2023-25, line by line | for reference | smallest per cent each line's record meets | `track_*` |
 
-Tolerance for the past-actuals check: **not chosen**. It is John's choice;
-each `track_` result holds for every tolerance, so nothing needs rebuilding
-once he picks one.
+The `track_` results no longer wait on a tolerance: the tolerance now comes
+from PEFA, below. They stay as a line-by-line record.
+
+### PEFA: the 2023-2025 record scored by a published standard (added 2026-12-12)
+
+John asked that the past-actuals tolerance come from a reference source rather
+than from him. Chosen by Claude: PEFA, Pillar One "Budget reliability" (PI-1 to
+PI-3), from the PEFA Framework 2016 (2nd edition 2019) and the PEFA
+Secretariat's "Guidance for Subnational Government PEFA Assessments" (October
+2023). Reason: it is published by an international partnership (World Bank,
+IMF, European Commission and others), has an official version for cities and
+regions, and states its tolerances as percentage bands. GFOA's "Budget
+Monitoring" best practice (read whole) gives no numeric threshold.
+
+Texts: `standards/sources/pefa-2016-framework-pillar1.txt`,
+`pefa-sng-2023-pillar1.txt`, `gfoa-budget-monitoring.txt`. Budget basis and
+the extra figures: `standards/sources/calgary-budget-basis.txt`, checked by
+`standards/verify_basis.py` against the full reports (all match).
+`standards/gen_pefa.py` writes `CalgaryBudget/StandardsPEFA.lean` and
+`standards/pefa.json`. All names in `CalgaryBudget.PEFA`.
+
+| Test | Reading | Per year 2023/24/25 | Score | Lean |
+|---|---|---|---|---|
+| PI-1 spending | operating, excl. amortization, budget as reported | 99.0 / 98.2 / 97.8 % | A | `pi1_reported_*` |
+| | in-year adjustments backed out of budget | 95.9 / 100.6 / 107.6 % | A | `pi1_adjustments_removed_*` |
+| | plus capital acquisitions | 109.2 / 104.8 / 106.4 % | B | `pi1_with_capital_*` |
+| | total incl. amortization | 112.9 / 111.1 / 110.1 % | C | `pi1_with_amortization_*` |
+| PI-2.1 spending mix | 5 service lines or 75% rule; two denominators | about 10-11 / 7.6-7.7 / 4.7-4.8 % | B | `pi21_*` |
+| PI-2.2 spending by type | no budget by type in the reports | - | not scorable (PEFA: NA) | - |
+| PI-2.3 contingency | no contingency vote / FSR counts | - | A / not computed | - |
+| PI-3.1 own revenue | incl. ENMAX | 101.1 / 102.0 / 109.7 % | A | `pi31_own_*` |
+| | excl. ENMAX | 108.2 / 106.2 / 107.2 % | B | `pi31_own_no_enmax_*` |
+| | adjustments backed out | 98.2 / 104.3 / 120.1 % | A | `pi31_own_adjustments_removed_*` |
+| PI-3.2 revenue mix | incl. ENMAX; 3 denominators; "at least two" or "exactly two" | 15.7-16.1 / 10.6-11.3 / 9.9-14.6 % | C | `pi32_own_*` |
+| | excl. ENMAX | 7.2-10.1 / 8.3-9.8 / 7.5-11.1 % | B | `pi32_own_no_enmax_*` |
+
+Percentages are rounded down to a tenth. Premises (stated, not provable): the
+reports' budget is the Council budget restated on the PSAS basis with in-year
+"adjustments and revisions", carried-forward capital budget and some items
+approximated from actuals, not exactly the "originally approved" budget PEFA
+names; band edges counted as inside (no figure is on an edge); interest on debt
+sits inside the five service lines and cannot be removed for PI-2.1; Council
+may vote at a finer level than the five lines; the PEFA spreadsheet and the
+M1/M2 combining table were not read, so no overall PI-2 or PI-3 score is given.
+Second reader: a separate agent read the five source texts alone (no Lean) and
+listed each rule and every ambiguity; its readings match, and each ambiguity it
+raised (20 heads vs 75%, denominator, "two" vs "at least two", capital in PI-1,
+reserve vs contingency vote, original vs revised budget) is encoded both ways
+or stated as a premise.
+
+### Spending outside the City's mandate (added 2026-12-12)
+
+MGA s.3 (purposes, including (b) things that "in the opinion of council, are
+necessary or desirable"), s.5, s.6 (natural person powers, subject to
+enactments) and s.248 (spending only if budgeted or council-authorized, for an
+emergency, or legally required; s.248(2) procedures for unbudgeted spending)
+were read whole and copied to `mga-budget-sections.txt`. PEFA states it "does
+not involve fiscal or expenditure policy analysis"; its only nearby rule leaves
+out of PI-2.1 functions "which may be outside the SNG responsibility and managed
+by the HLG". GFOA Budget Monitoring asks about unanticipated services and new
+initiatives, not legal mandate. Encoded: s.248(1) as written
+(`mga_248_budgeted_spending_allowed_whatever_its_purpose`,
+`mga_248_unbudgeted_needs_one_of_three`). The budget does not tag items by legal
+authority, so no item can be tested. Not read: the City of Calgary Charter
+regulation, which can modify the MGA for Calgary.
 
 Premise check: a second reader (a separate agent that had not seen the Lean)
 re-read every source rule and every budget figure used, encoded the tests

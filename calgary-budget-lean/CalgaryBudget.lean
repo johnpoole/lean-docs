@@ -4,6 +4,7 @@ import CalgaryBudget.Findings
 import CalgaryBudget.Fees
 import CalgaryBudget.Standards
 import CalgaryBudget.StandardsTrack
+import CalgaryBudget.StandardsPEFA
 
 /-!
 # The City of Calgary 2027-2030 Budget, checked in Lean
@@ -15,6 +16,8 @@ places that do not agree as small named theorems. `Standards` and
 `StandardsTrack` are targeted: they test the budget against standards from
 outside it (Council policy, the Municipal Government Act, the City's own past
 budget-to-actual record, and GFOA guidance), with each reading named.
+`StandardsPEFA` scores the 2023-2025 budget-to-actual record with the PEFA
+framework's bands, and encodes MGA s.248(1).
 -/
 
 #print axioms CalgaryBudget.rel01_exact
@@ -245,3 +248,62 @@ budget-to-actual record, and GFOA guidance), with each reading named.
 #print axioms CalgaryBudget.Standards.track_general_government_always_below
 #print axioms CalgaryBudget.Standards.track_total_expenses
 #print axioms CalgaryBudget.Standards.track_total_expenses_always_below
+#print axioms CalgaryBudget.PEFA.pi1_reported_tenths
+#print axioms CalgaryBudget.PEFA.pi1_reported_bands
+#print axioms CalgaryBudget.PEFA.pi1_reported_score
+#print axioms CalgaryBudget.PEFA.pi1_adjustments_removed_tenths
+#print axioms CalgaryBudget.PEFA.pi1_adjustments_removed_bands
+#print axioms CalgaryBudget.PEFA.pi1_adjustments_removed_score
+#print axioms CalgaryBudget.PEFA.pi1_with_amortization_tenths
+#print axioms CalgaryBudget.PEFA.pi1_with_amortization_bands
+#print axioms CalgaryBudget.PEFA.pi1_with_amortization_score
+#print axioms CalgaryBudget.PEFA.pi1_with_capital_tenths
+#print axioms CalgaryBudget.PEFA.pi1_with_capital_bands
+#print axioms CalgaryBudget.PEFA.pi1_with_capital_score
+#print axioms CalgaryBudget.PEFA.pi21_five_adjusted_tenths
+#print axioms CalgaryBudget.PEFA.pi21_five_adjusted_bands
+#print axioms CalgaryBudget.PEFA.pi21_five_adjusted_score
+#print axioms CalgaryBudget.PEFA.pi21_five_budget_tenths
+#print axioms CalgaryBudget.PEFA.pi21_five_budget_bands
+#print axioms CalgaryBudget.PEFA.pi21_five_budget_score
+#print axioms CalgaryBudget.PEFA.pi21_75pct_adjusted_tenths
+#print axioms CalgaryBudget.PEFA.pi21_75pct_adjusted_bands
+#print axioms CalgaryBudget.PEFA.pi21_75pct_adjusted_score
+#print axioms CalgaryBudget.PEFA.pi21_75pct_budget_tenths
+#print axioms CalgaryBudget.PEFA.pi21_75pct_budget_bands
+#print axioms CalgaryBudget.PEFA.pi21_75pct_budget_score
+#print axioms CalgaryBudget.PEFA.pi31_own_tenths
+#print axioms CalgaryBudget.PEFA.pi31_own_bands
+#print axioms CalgaryBudget.PEFA.pi31_own_score
+#print axioms CalgaryBudget.PEFA.pi31_own_no_enmax_tenths
+#print axioms CalgaryBudget.PEFA.pi31_own_no_enmax_bands
+#print axioms CalgaryBudget.PEFA.pi31_own_no_enmax_score
+#print axioms CalgaryBudget.PEFA.pi31_own_adjustments_removed_tenths
+#print axioms CalgaryBudget.PEFA.pi31_own_adjustments_removed_bands
+#print axioms CalgaryBudget.PEFA.pi31_own_adjustments_removed_score
+#print axioms CalgaryBudget.PEFA.pi32_own_adjusted_tenths
+#print axioms CalgaryBudget.PEFA.pi32_own_adjusted_bands
+#print axioms CalgaryBudget.PEFA.pi32_own_adjusted_score
+#print axioms CalgaryBudget.PEFA.pi32_own_adjusted_score_exactly_two
+#print axioms CalgaryBudget.PEFA.pi32_own_budget_tenths
+#print axioms CalgaryBudget.PEFA.pi32_own_budget_bands
+#print axioms CalgaryBudget.PEFA.pi32_own_budget_score
+#print axioms CalgaryBudget.PEFA.pi32_own_budget_score_exactly_two
+#print axioms CalgaryBudget.PEFA.pi32_own_raw_tenths
+#print axioms CalgaryBudget.PEFA.pi32_own_raw_bands
+#print axioms CalgaryBudget.PEFA.pi32_own_raw_score
+#print axioms CalgaryBudget.PEFA.pi32_own_raw_score_exactly_two
+#print axioms CalgaryBudget.PEFA.pi32_own_no_enmax_adjusted_tenths
+#print axioms CalgaryBudget.PEFA.pi32_own_no_enmax_adjusted_bands
+#print axioms CalgaryBudget.PEFA.pi32_own_no_enmax_adjusted_score
+#print axioms CalgaryBudget.PEFA.pi32_own_no_enmax_adjusted_score_exactly_two
+#print axioms CalgaryBudget.PEFA.pi32_own_no_enmax_budget_tenths
+#print axioms CalgaryBudget.PEFA.pi32_own_no_enmax_budget_bands
+#print axioms CalgaryBudget.PEFA.pi32_own_no_enmax_budget_score
+#print axioms CalgaryBudget.PEFA.pi32_own_no_enmax_budget_score_exactly_two
+#print axioms CalgaryBudget.PEFA.pi32_own_no_enmax_raw_tenths
+#print axioms CalgaryBudget.PEFA.pi32_own_no_enmax_raw_bands
+#print axioms CalgaryBudget.PEFA.pi32_own_no_enmax_raw_score
+#print axioms CalgaryBudget.PEFA.pi32_own_no_enmax_raw_score_exactly_two
+#print axioms CalgaryBudget.PEFA.mga_248_budgeted_spending_allowed_whatever_its_purpose
+#print axioms CalgaryBudget.PEFA.mga_248_unbudgeted_needs_one_of_three

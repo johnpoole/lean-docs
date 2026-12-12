@@ -1,0 +1,226 @@
+PEFA Secretariat, "Framework for Assessing Public Financial Management",
+PEFA 2016, second edition (October 2019). Published by the PEFA partners
+(World Bank, IMF, European Commission and others). Read 2026-12-12 in
+pefa.org's own PDF viewer, from the PDF on pefa.org (the exact file address
+was not recorded). Copied from the viewer's text layer.
+
+Pages read whole: printed 4 (PDF 12), 14 (PDF 22), 15 (PDF 23), 16-18
+(PDF 24-26), 19 (PDF 27). Printed pages 1-3 are excerpts on scope only;
+"..." marks text left out. The PEFA calculation spreadsheet that the text
+refers to was not read.
+
+[printed page 1 (PDF page 9), last paragraph of 1.1, sentences relevant to scope]
+Governments use PEFA to obtain a snapshot of their own PFM performance. PEFA offers a common basis for examining PFM
+performance across national and subnational governments. ...
+... More detailed guidance for governments, project managers, assessors, and users of PEFA reports is provided on the PEFA website:
+www.pefa.org. Additional information on arrangements for transition from the 2011 version, specific matters relating to subnational
+government assessments, as well as other information is also available on the website.
+[printed page 2 (PDF page 10)] 1.2. Scope and coverage of the framework — What PEFA assesses
+I. Budget reliability. The government budget is realistic and is implemented as intended. This is measured by comparing
+actual revenues and expenditures (the immediate results of the PFM system) with the original approved budget.
+[printed page 3 (PDF page 11)]
+What institutions PEFA covers
+The core PEFA methodology was initially focused on central government, including related oversight and accountability insti-
+tutions, such as the legislature and supreme audit institutions. However, PEFA has increasingly been used in the assessment
+of subnational government PFM performance. The scope of the category of "central government", as used in PEFA, is based
+on the classification structure developed by the International Monetary Fund (IMF) for Government Finance Statistics (GFS).
+PEFA methodology refers to the GFS terminology where possible to provide a standard basis of reference, but this does not
+imply that PEFA is only relevant where GFS methodology is used. PEFA is adaptable to situations where other classifications
+and standards are used.
+Other parts of government, outside central government, that are identified in GFS include different administrative tiers with
+separate accountability mechanisms and their own PFM systems, such as budgets and accounting systems. These can include
+subnational governments such as state, provincial, regional, and local governments, including districts and municipalities. An
+abbreviated summary of the public sector components, as defined in the GFS 2014 manual, is provided in figure 2.
+The PEFA indicator set is focused on the financial operations of the entire level of government covered by the assessment. For
+instance, activities of central government implemented outside the budget are included in the coverage of a small number of
+indicators and are referred to as expenditure and revenue of extrabudgetary units and expenditure and revenue related to the
+extrabudgetary activities of budgetary units—for example, in PEFA indicator PI-6. Public corporations are referred to in PI-10.
+Subnational governments with a direct relationship to central government are referred to in PI-7 and PI-10. The measurement
+guidance explains how each indicator relates to GFS categories, where relevant. PEFA examines operations outside of the
+government being assessed only to the extent that they have an impact on the fiscal performance of the central government.
+
+[printed page 4 (PDF page 12)]
+What PEFA does not include
+The PEFA indicators focus on the operational performance of key elements of the PFM system rather than on all the various
+inputs and capabilities that may enable the PFM system to reach a certain level of performance. PEFA thus does not measure
+every factor affecting PFM performance, such as the legal framework or human resource capacities within the government.
+These are matters that should be taken into account, however, in addition to PEFA, as part of a dialogue on PFM reform after
+the PEFA report has been finalized. Further analysis, including more detailed examination of specific areas, may be required in
+addition to PEFA to explore the underlying factors affecting performance.
+PEFA also does not involve fiscal or expenditure policy analysis that would determine whether fiscal policy is sustainable. It
+does not evaluate whether expenditures incurred through the budget ultimately have their desired effect on reducing poverty
+or achieving other policy objectives, or whether value for money is achieved in service delivery. A more detailed analysis of
+data, or utilization of country-specific indicators, would be required for such an assessment. International organizations and
+research institutions have such tools at their disposal to perform more detailed analysis, such as public expenditure reviews
+(PER) performed by the World Bank. PEFA focuses on assessing the extent to which the PFM system is an enabling factor for
+achieving such outcomes.
+PEFA does not provide recommendations for reforms or make assumptions about the potential impact of ongoing reforms
+on PFM performance. However, PEFA does acknowledge actions taken by governments to reform PFM systems by describing
+recent and ongoing measures. The PEFA report thus summarizes the government's reform agenda but does not evaluate that
+agenda. Such considerations inform the actions to be taken after a PEFA assessment and form part of the dialogue between
+relevant stakeholders that contribute to the development of a new PFM improvement initiative.
+For the purpose of a PEFA assessment elements of the defense, public order and safety function may not be included if infor-
+mation is not available. This pertains to many PEFA indicators, including PI-6, PI-12, PI-23 and PI-24.
+FIGURE 2 (GFS public sector): Public Sector -> General government (Central government [Budgetary, Extrabudgetary, Social security funds]; State governments*; Local governments*; Social security funds#) and Public corporations.
+* Budgetary units, extrabudgetary units and social security funds may also exist in state, provincial, and local governments.
+
+[PEFA Framework 2016, second edition (October 2019), printed page 14 (PDF page 22 of 112), read in pefa.org's pdf.js viewer text layer]
+Pillar One: Budget reliability
+PI-1. Aggregate expenditure outturn
+Description
+This indicator measures the extent to which aggregate budget expenditure outturn reflects the amount originally approved, as
+defined in government budget documentation and fiscal reports. There is one dimension for this indicator.
+Dimension and scoring
+Score | Minimum requirements for scores
+1.1. Aggregate expenditure outturn
+A | Aggregate expenditure outturn was between 95% and 105% of the approved aggregate budgeted expenditure in at least two of the last three years.
+B | Aggregate expenditure outturn was between 90% and 110% of the approved aggregate budgeted expenditure in at least two of the last three years.
+C | Aggregate expenditure outturn was between 85% and 115% of the approved aggregate budgeted expenditure in at least two of the last three years.
+D | Performance is less than required for a C score.
+Coverage
+Budgetary central government (BCG).
+Time period
+Last three completed fiscal years.
+Measurement guidance
+Aggregate expenditure includes planned expenditures and those incurred as a result of exceptional events—for example,
+armed conflicts or natural disasters. Expenditures on such events may be met from contingency votes. Expenditures financed
+by windfall revenues, including privatization, should be included and noted in the supporting fiscal tables and narrative.
+Expenditures financed externally by loans or grants should be included, if reported in the budget, along with contingency
+vote(s) and interest on debt. Expenditure assigned to suspense accounts is not included in the aggregate. However, if amounts
+are held in suspense accounts at the end of any year that could affect the scores if included in the calculations, they can be
+included. In such cases the reason(s) for inclusion must be clearly stated in the PEFA report.
+Actual expenditure outturns can deviate from the originally approved budget for reasons unrelated to the accuracy of fore-
+casts—for example, as a result of a major macroeconomic shock. The calibration of this indicator accommodates one unusual
+or "outlier" year and focuses on deviations from the forecast which occur in two of the three years covered by the assessment.
+The methodology for calculating this dimension is provided in a spreadsheet on the PEFA website.
+
+[printed page 15 (PDF page 23)]
+PI-2. Expenditure composition outturn
+Description
+This indicator measures the extent to which reallocations between the main budget categories during execution have con-
+tributed to variance in expenditure composition. It contains three dimensions and uses the M1 (WL) method for aggregating
+dimension scores.
+Dimensions and scoring
+Score | Minimum requirements for scores
+2.1. Expenditure composition outturn by function
+A | Variance in expenditure composition by program, administrative or functional classification was less than 5% in at least two of the last three years.
+B | Variance in expenditure composition by program, administrative or functional classification was less than 10% in at least two of the last three years.
+C | Variance in expenditure composition by program, administrative or functional classification was less than 15% in at least two of the last three years.
+D | Performance is less than required for a C score.
+2.2. Expenditure composition outturn by economic type
+A | Variance in expenditure composition by economic classification was less than 5% in at least two of the last three years.
+B | Variance in expenditure composition by economic classification was less than 10% in at least two of the last three years.
+C | Variance in expenditure composition by economic classification was less than 15% in at least two of the last three years.
+D | Performance is less than required for a C score.
+2.3. Expenditure from contingency reserves
+A | Actual expenditure charged to a contingency vote was on average less than 3% of the original budget.
+B | Actual expenditure charged to a contingency vote was averaging between 3% and 6%, inclusive, of the original budget.
+C | Actual expenditure charged to a contingency vote was on average more than 6% but less than 10% of the original budget.
+D | Performance is less than required for a C score.
+Coverage
+BCG.
+Time period
+Last three completed fiscal years.
+Measurement guidance
+Functional or program comparisons provide the most useful basis for assessment of policy intent. However budgets are usu-
+ally adopted and managed on the basis of an administrative (ministry/department/agency) and economic classification. The
+same basis should be used for comparison between appropriation and execution.
+
+[printed page 16 (PDF page 24)]
+Actual expenditure outturns can deviate from the originally approved budget for reasons unrelated to the accuracy of
+forecasts—for example, a major macroeconomic shock. The calibration accommodates one unusual or "outlier" year and
+focuses on deviations from the forecast that occur in two or more of the three years covered by the assessment for dimen-
+sions 2.1 and 2.2. Dimension 2.3 uses data from all three of the last completed fiscal years.
+If there are amounts in suspense accounts at the end of the financial year that could affect the scoring of this indicator if
+included, it should be noted in the PEFA report narrative. Assessors will need to decide whether the amounts in suspense
+accounts are sufficient to result in misleading scores based on the amounts allocated to expenditure categories used for this
+indicator. If the score is likely to be misleading—for example, if the unallocated expenses exceed 10 percent of total annual
+expenditure—dimensions 2.1 and 2.2, and therefore PI-2 as a whole, should be scored D.
+Dimension 2.1 measures the difference between the original, approved budget and end-of-year outturn in expenditure com-
+position, by functional classification, during the last three years, excluding contingency items, and interest on debt. Other
+expenditures should be included—for example, expenditures incurred as a result of exceptional events such as armed conflict
+or natural disasters, expenditures financed by windfall revenues including privatization, central government subsidies, trans-
+fers, and donor funds reported in the budget.
+At the administrative level, differences should be calculated for the main budgetary heads (votes) of budgetary units that are
+included in the approved budget. If a functional classification based on GFS/COFOG is used, differences should be based
+on the ten main functions. Where a functional classification not based on GFS/COFOG is used, the measurement of differ-
+ence should be based on the main heads approved by the legislature. If a program basis is used, the program-based categories
+should be rated at the same level at which they were voted by the legislature.
+The calculations for this indicator include an adjustment to remove the effects of changes in aggregate expenditure. This is
+achieved by adjusting the budget outturn for each category used by the proportional difference between the total original,
+approved budget expenditure and the total expenditure outturn. The remaining deviation within each category is based
+entirely on the absolute value of changes that occurred in and between categories, net of any change assumed to have resulted
+from aggregate expenditure shifts.
+The methodology for calculating this dimension is provided in a spreadsheet on the PEFA website.
+Dimension 2.2 measures the difference between the original, approved budget and end-of-year outturn in expenditure com-
+position by economic classification during the last three years including interest on debt but excluding contingency items.
+The composition of the budget by economic classification is important for showing the movements between different catego-
+ries of inputs—for example, capital and recurrent expenditures. The categories of expenditure are the same as for dimension
+2.1, with the addition of interest on debt, as this is one of the categories of economic classification. The calculation should
+use the second level of the GFS classification (2 digits) or similar. If a different classification is used, the level of aggregation
+should be comparable to the 2-digit GFS.
+As with dimension 2.1, the effects of changes in aggregate expenditure between the original, approved budget and outturn are
+adjusted in the calculations.
+The methodology for calculating this dimension is provided in a spreadsheet on the PEFA website.
+Dimension 2.3 measures the average amount of expenditure actually charged to a contingency vote over the last three years.
+This dimension recognizes that it is prudent to include an amount to allow for unforeseen events in the form of a contingency
+vote, although this should not be so large as to undermine the credibility of the budget. There may be more than one contin-
+gency vote. Assessors should discuss the budgeting and accounting treatment of contingency items in the report narrative.
+The calibration for this dimension is based on the volume of expenditure recorded against contingency votes, except for
+transfers to a Disaster Fund or similar reserves, as this represents a deviation from policy-based allocation.
+[printed page 17 (PDF page 25) — the whole text on this page]
+Where part of the budget is protected from spending cuts for either policy (for example, poverty reduction spending) or
+regulatory reasons (for example, compulsory welfare payments), this will show up as a composition variance. Assessors are
+requested to report on the purpose and extent of protected spending in the narrative.
+The spreadsheet provided on the PEFA website for dimension 2.1 can also be used to assist with the calculations for this
+dimension.
+[printed page 18 (PDF page 26)]
+PI-3. Revenue outturn
+Description
+This indicator measures the change in revenue between the original approved budget and end-of-year outturn. It contains two
+dimensions and uses the M2 (AV) method for aggregating dimension scores.
+Dimensions and scoring
+Score | Minimum requirements for scores
+3.1. Aggregate revenue outturn
+A | Actual revenue was between 97% and 106% of budgeted revenue in at least two of the last three years.
+B | Actual revenue was between 94% and 112% of budgeted revenue in at least two of the last three years.
+C | Actual revenue was between 92% and 116% of budgeted revenue in at least two of the last three years.
+D | Performance is less than required for a C score.
+3.2. Revenue composition outturn
+A | Variance in revenue composition was less than 5% in two of the last three years.
+B | Variance in revenue composition was less than 10% in two of the last three years.
+C | Variance in revenue composition was less than 15% in two of the last three years.
+D | Performance is less than required for a C score.
+Coverage
+BCG.
+Time period
+Last three completed fiscal years.
+Measurement guidance
+Accurate revenue forecasts are a key input to the preparation of a credible budget. Revenues allow the government to finance
+expenditures and deliver services to its citizens. Overly optimistic revenue forecasts can lead to unjustifiably large expen-
+diture allocations that will eventually require either a potentially disruptive in-year reduction in spending or an unplanned
+increase in borrowing to sustain the spending level. On the other hand, undue pessimism in the forecast can result in the
+proceeds of an overrealization of revenue being used for spending that has not been subjected to the scrutiny of the budget
+process. As the consequences of revenue underrealization may be more severe, especially in the short term, the criteria used
+to score this indicator allow comparatively more flexibility when assessing an overrealization
+The indicator focuses on both domestic and external revenue, which comprises taxes, social contributions, grants, and other
+revenues including those from natural resources, which may include transfers from a revenue stabilization fund or a sovereign
+wealth fund where these are included in the budget. External financing through borrowing is not included in the assessment
+of this indicator. This means that grants from development partners will be included in the revenue data used for the indica-
+tor rating, but borrowing on concessionary terms from development partners will not.
+Revenue outturn can deviate from the originally approved budget for reasons unrelated to the accuracy of forecasts, such as a
+major macroeconomic shock. For this reason, the scoring calibration allows for one outlier year to be excluded. The focus is
+on significant deviations from the forecast that occur in two or more of the three years covered by the assessment.
+
+[printed page 19 (PDF page 27) — the whole text on this page]
+Calculation of the deviations between approved budgets and outturns for each dimension should be performed using the
+spreadsheet provided on the PEFA website.
+Dimension 3.1 measures the extent to which revenue outturns deviate from the originally approved budget. Use spreadsheets
+provided on the PEFA website to calculate the score for this indicator.
+Dimension 3.2 measures the variance in revenue composition during the last three years. It includes actual revenue by cat-
+egory compared to the originally approved budget using level three [3 digits] of GFS 2014 classification or a classification that
+can produce consistent documentation according to comparable hierarchical levels and coverage. It includes disaggregation
+of tax revenue by the main tax types, and not just tax, nontax, and grants. This dimension attempts to capture the accuracy
+of forecasts of the revenue structure and the ability of the government to collect the amounts of each category of revenues as
+intended.
+

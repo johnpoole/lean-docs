@@ -1,0 +1,524 @@
+{
+ "results": [
+  {
+   "name": "CalgaryBudget.PEFA.pi1_reported_tenths",
+   "desc": "PI-1, operating expenses excluding amortization, budget as reported: actual as a share of budget, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi1_reported_bands",
+   "desc": "PI-1, operating expenses excluding amortization, budget as reported: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi1_reported_score",
+   "desc": "PI-1, operating expenses excluding amortization, budget as reported: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi1_adjustments_removed_tenths",
+   "desc": "PI-1, budget with in-year adjustments and revisions backed out: actual as a share of budget, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi1_adjustments_removed_bands",
+   "desc": "PI-1, budget with in-year adjustments and revisions backed out: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi1_adjustments_removed_score",
+   "desc": "PI-1, budget with in-year adjustments and revisions backed out: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi1_with_amortization_tenths",
+   "desc": "PI-1, total expenses including amortization: actual as a share of budget, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi1_with_amortization_bands",
+   "desc": "PI-1, total expenses including amortization: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi1_with_amortization_score",
+   "desc": "PI-1, total expenses including amortization: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi1_with_capital_tenths",
+   "desc": "PI-1, operating expenses plus capital spending: actual as a share of budget, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi1_with_capital_bands",
+   "desc": "PI-1, operating expenses plus capital spending: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi1_with_capital_score",
+   "desc": "PI-1, operating expenses plus capital spending: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi21_five_adjusted_tenths",
+   "desc": "PI-2.1, five service lines, denominator adjusted: variance, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi21_five_adjusted_bands",
+   "desc": "PI-2.1, five service lines, denominator adjusted: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi21_five_adjusted_score",
+   "desc": "PI-2.1, five service lines, denominator adjusted: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi21_five_budget_tenths",
+   "desc": "PI-2.1, five service lines, denominator budget: variance, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi21_five_budget_bands",
+   "desc": "PI-2.1, five service lines, denominator budget: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi21_five_budget_score",
+   "desc": "PI-2.1, five service lines, denominator budget: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi21_75pct_adjusted_tenths",
+   "desc": "PI-2.1, largest lines to 75% plus the rest, denominator adjusted: variance, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi21_75pct_adjusted_bands",
+   "desc": "PI-2.1, largest lines to 75% plus the rest, denominator adjusted: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi21_75pct_adjusted_score",
+   "desc": "PI-2.1, largest lines to 75% plus the rest, denominator adjusted: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi21_75pct_budget_tenths",
+   "desc": "PI-2.1, largest lines to 75% plus the rest, denominator budget: variance, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi21_75pct_budget_bands",
+   "desc": "PI-2.1, largest lines to 75% plus the rest, denominator budget: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi21_75pct_budget_score",
+   "desc": "PI-2.1, largest lines to 75% plus the rest, denominator budget: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi31_own_tenths",
+   "desc": "PI-3.1, own-source revenue (all revenue lines except operating transfers): actual as a share of budget, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi31_own_bands",
+   "desc": "PI-3.1, own-source revenue (all revenue lines except operating transfers): band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi31_own_score",
+   "desc": "PI-3.1, own-source revenue (all revenue lines except operating transfers): score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi31_own_no_enmax_tenths",
+   "desc": "PI-3.1, own-source revenue without ENMAX equity earnings: actual as a share of budget, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi31_own_no_enmax_bands",
+   "desc": "PI-3.1, own-source revenue without ENMAX equity earnings: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi31_own_no_enmax_score",
+   "desc": "PI-3.1, own-source revenue without ENMAX equity earnings: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi31_own_adjustments_removed_tenths",
+   "desc": "PI-3.1, own-source revenue, budget with in-year adjustments backed out: actual as a share of budget, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi31_own_adjustments_removed_bands",
+   "desc": "PI-3.1, own-source revenue, budget with in-year adjustments backed out: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi31_own_adjustments_removed_score",
+   "desc": "PI-3.1, own-source revenue, budget with in-year adjustments backed out: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_adjusted_tenths",
+   "desc": "PI-3.2, seven own-source revenue lines, denominator adjusted: variance, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_adjusted_bands",
+   "desc": "PI-3.2, seven own-source revenue lines, denominator adjusted: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_adjusted_score",
+   "desc": "PI-3.2, seven own-source revenue lines, denominator adjusted: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_adjusted_score_exactly_two",
+   "desc": "PI-3.2, seven own-source revenue lines, denominator adjusted: score, \"exactly two\" reading"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_budget_tenths",
+   "desc": "PI-3.2, seven own-source revenue lines, denominator budget: variance, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_budget_bands",
+   "desc": "PI-3.2, seven own-source revenue lines, denominator budget: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_budget_score",
+   "desc": "PI-3.2, seven own-source revenue lines, denominator budget: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_budget_score_exactly_two",
+   "desc": "PI-3.2, seven own-source revenue lines, denominator budget: score, \"exactly two\" reading"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_raw_tenths",
+   "desc": "PI-3.2, seven own-source revenue lines, denominator raw: variance, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_raw_bands",
+   "desc": "PI-3.2, seven own-source revenue lines, denominator raw: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_raw_score",
+   "desc": "PI-3.2, seven own-source revenue lines, denominator raw: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_raw_score_exactly_two",
+   "desc": "PI-3.2, seven own-source revenue lines, denominator raw: score, \"exactly two\" reading"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_no_enmax_adjusted_tenths",
+   "desc": "PI-3.2, six own-source revenue lines without ENMAX, denominator adjusted: variance, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_no_enmax_adjusted_bands",
+   "desc": "PI-3.2, six own-source revenue lines without ENMAX, denominator adjusted: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_no_enmax_adjusted_score",
+   "desc": "PI-3.2, six own-source revenue lines without ENMAX, denominator adjusted: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_no_enmax_adjusted_score_exactly_two",
+   "desc": "PI-3.2, six own-source revenue lines without ENMAX, denominator adjusted: score, \"exactly two\" reading"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_no_enmax_budget_tenths",
+   "desc": "PI-3.2, six own-source revenue lines without ENMAX, denominator budget: variance, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_no_enmax_budget_bands",
+   "desc": "PI-3.2, six own-source revenue lines without ENMAX, denominator budget: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_no_enmax_budget_score",
+   "desc": "PI-3.2, six own-source revenue lines without ENMAX, denominator budget: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_no_enmax_budget_score_exactly_two",
+   "desc": "PI-3.2, six own-source revenue lines without ENMAX, denominator budget: score, \"exactly two\" reading"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_no_enmax_raw_tenths",
+   "desc": "PI-3.2, six own-source revenue lines without ENMAX, denominator raw: variance, tenths of a per cent"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_no_enmax_raw_bands",
+   "desc": "PI-3.2, six own-source revenue lines without ENMAX, denominator raw: band each year"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_no_enmax_raw_score",
+   "desc": "PI-3.2, six own-source revenue lines without ENMAX, denominator raw: score"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.pi32_own_no_enmax_raw_score_exactly_two",
+   "desc": "PI-3.2, six own-source revenue lines without ENMAX, denominator raw: score, \"exactly two\" reading"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.mga_248_budgeted_spending_allowed_whatever_its_purpose",
+   "desc": "MGA s.248(1): any spending in the budget passes, whatever its purpose"
+  },
+  {
+   "name": "CalgaryBudget.PEFA.mga_248_unbudgeted_needs_one_of_three",
+   "desc": "MGA s.248(1): spending outside the budget passes only if council authorized it, it is for an emergency, or it is legally required"
+  }
+ ],
+ "summary": {
+  "pi1_reported": {
+   "label": "PI-1, operating expenses excluding amortization, budget as reported",
+   "tenths": [
+    990,
+    982,
+    978
+   ],
+   "bands": [
+    "A",
+    "A",
+    "A"
+   ],
+   "score": "A"
+  },
+  "pi1_adjustments_removed": {
+   "label": "PI-1, budget with in-year adjustments and revisions backed out",
+   "tenths": [
+    959,
+    1006,
+    1076
+   ],
+   "bands": [
+    "A",
+    "A",
+    "B"
+   ],
+   "score": "A"
+  },
+  "pi1_with_amortization": {
+   "label": "PI-1, total expenses including amortization",
+   "tenths": [
+    1129,
+    1111,
+    1101
+   ],
+   "bands": [
+    "C",
+    "C",
+    "C"
+   ],
+   "score": "C"
+  },
+  "pi1_with_capital": {
+   "label": "PI-1, operating expenses plus capital spending",
+   "tenths": [
+    1092,
+    1048,
+    1064
+   ],
+   "bands": [
+    "B",
+    "A",
+    "B"
+   ],
+   "score": "B"
+  },
+  "pi21_five_adjusted": {
+   "label": "PI-2.1, five service lines, adjusted",
+   "tenths": [
+    110,
+    77,
+    48
+   ],
+   "bands": [
+    "C",
+    "B",
+    "A"
+   ],
+   "score": "B"
+  },
+  "pi21_five_budget": {
+   "label": "PI-2.1, five service lines, budget",
+   "tenths": [
+    109,
+    76,
+    47
+   ],
+   "bands": [
+    "C",
+    "B",
+    "A"
+   ],
+   "score": "B"
+  },
+  "pi21_75pct_adjusted": {
+   "label": "PI-2.1, largest lines to 75% plus the rest, adjusted",
+   "tenths": [
+    101,
+    77,
+    48
+   ],
+   "bands": [
+    "C",
+    "B",
+    "A"
+   ],
+   "score": "B"
+  },
+  "pi21_75pct_budget": {
+   "label": "PI-2.1, largest lines to 75% plus the rest, budget",
+   "tenths": [
+    100,
+    76,
+    47
+   ],
+   "bands": [
+    "C",
+    "B",
+    "A"
+   ],
+   "score": "B"
+  },
+  "pi31_own": {
+   "label": "PI-3.1, own-source revenue (all revenue lines except operating transfers)",
+   "tenths": [
+    1011,
+    1020,
+    1097
+   ],
+   "bands": [
+    "A",
+    "A",
+    "B"
+   ],
+   "score": "A"
+  },
+  "pi31_own_no_enmax": {
+   "label": "PI-3.1, own-source revenue without ENMAX equity earnings",
+   "tenths": [
+    1082,
+    1062,
+    1072
+   ],
+   "bands": [
+    "B",
+    "B",
+    "B"
+   ],
+   "score": "B"
+  },
+  "pi31_own_adjustments_removed": {
+   "label": "PI-3.1, own-source revenue, budget with in-year adjustments backed out",
+   "tenths": [
+    982,
+    1043,
+    1201
+   ],
+   "bands": [
+    "A",
+    "A",
+    "D"
+   ],
+   "score": "A"
+  },
+  "pi32_own_adjusted": {
+   "label": "PI-3.2, seven own-source revenue lines, adjusted",
+   "tenths": [
+    157,
+    106,
+    133
+   ],
+   "bands": [
+    "D",
+    "C",
+    "C"
+   ],
+   "score": "C",
+   "score_exactly_two": "C"
+  },
+  "pi32_own_budget": {
+   "label": "PI-3.2, seven own-source revenue lines, budget",
+   "tenths": [
+    159,
+    109,
+    146
+   ],
+   "bands": [
+    "D",
+    "C",
+    "C"
+   ],
+   "score": "C",
+   "score_exactly_two": "C"
+  },
+  "pi32_own_raw": {
+   "label": "PI-3.2, seven own-source revenue lines, raw",
+   "tenths": [
+    161,
+    113,
+    99
+   ],
+   "bands": [
+    "D",
+    "C",
+    "B"
+   ],
+   "score": "C",
+   "score_exactly_two": "C"
+  },
+  "pi32_own_no_enmax_adjusted": {
+   "label": "PI-3.2, six own-source revenue lines without ENMAX, adjusted",
+   "tenths": [
+    72,
+    92,
+    104
+   ],
+   "bands": [
+    "B",
+    "B",
+    "C"
+   ],
+   "score": "B",
+   "score_exactly_two": "B"
+  },
+  "pi32_own_no_enmax_budget": {
+   "label": "PI-3.2, six own-source revenue lines without ENMAX, budget",
+   "tenths": [
+    78,
+    98,
+    111
+   ],
+   "bands": [
+    "B",
+    "B",
+    "C"
+   ],
+   "score": "B",
+   "score_exactly_two": "B"
+  },
+  "pi32_own_no_enmax_raw": {
+   "label": "PI-3.2, six own-source revenue lines without ENMAX, raw",
+   "tenths": [
+    101,
+    83,
+    75
+   ],
+   "bands": [
+    "C",
+    "B",
+    "B"
+   ],
+   "score": "B",
+   "score_exactly_two": "B"
+  }
+ },
+ "heads75": [
+  {
+   "year": 2023,
+   "lines": [
+    "Community services",
+    "Operational services",
+    "General government"
+   ],
+   "rest": [
+    "Planning and development services",
+    "Infrastructure services"
+   ]
+  },
+  {
+   "year": 2024,
+   "lines": [
+    "Community services",
+    "Operational services",
+    "General government"
+   ],
+   "rest": [
+    "Planning and development services",
+    "Infrastructure services"
+   ]
+  },
+  {
+   "year": 2025,
+   "lines": [
+    "Operational services",
+    "Community services",
+    "General government"
+   ],
+   "rest": [
+    "Planning and development services",
+    "Infrastructure services"
+   ]
+  }
+ ]
+}

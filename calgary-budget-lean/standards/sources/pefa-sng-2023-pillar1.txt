@@ -1,0 +1,191 @@
+PEFA Secretariat, "Guidance for Subnational Government PEFA Assessments"
+(October 2023): the official version of the PEFA framework for state,
+provincial, regional and local governments. Read 2026-12-12 in pefa.org's
+own PDF viewer, from the PDF on pefa.org (the exact file address was not
+recorded). Copied from the viewer's text layer.
+
+Pages read whole: PDF 33 to 41, which hold PI-1, PI-2 (2.1, 2.2, 2.3) and
+PI-3 (3.1, 3.2). The text for PI-3.1 on PDF page 40 does not include the
+framework's sentence about flexibility for over-realized revenue. The PEFA
+calculation spreadsheet that the text refers to was not read, and neither
+was the table for the M1 and M2 methods of combining dimension scores.
+
+[PEFA Secretariat, "Guidance for Subnational Government PEFA Assessments" (October 2023), read in pefa.org's pdf.js viewer text layer. PDF page 33]
+Pillar ONE: Budget Reliability
+PI-1. AGGREGATE EXPENDITURE OUTTURN
+This indicator measures the extent to which aggregate budget expenditure outturn reflects the amount originally approved,
+as defined in subnational government (SNG) budget documentation and fiscal reports. There is one dimension for this
+indicator.
+Scoring
+SCORE | MINIMUM REQUIREMENTS FOR SCORES
+A | Aggregate expenditure outturn was between 95% and 105% of the approved aggregate budgeted expenditure in at least two of the last three years.
+B | Aggregate expenditure outturn was between 90% and 110% of the approved aggregate budgeted expenditure in at least two of the last three years.
+C | Aggregate expenditure outturn was between 85% and 115% of the approved aggregate budgeted expenditure in at least two of the last three years.
+D | Performance is less than required for a C score.
+APPLICABILITY | This dimension is applicable for all SNG PEFA assessments.
+COVERAGE | Budgetary units of the SNG.
+TIME PERIOD | Last three completed fiscal years.
+DATA REQUIREMENTS | The aggregated expenditure outturn and the approved aggregated budget expenditure for each of the last three completed fiscal years.
+ For calculation of this indicator, assessors should use the spreadsheet on the PEFA website (www.pefa.org).
+[PDF page 34]
+Dimension measurement guidance
+Aggregate expenditure "originally approved" is the total amount of expenditure approved by the subnational council,
+presented in the SNG budget documentation and fiscal reports. Aggregate expenditure includes planned expenditures
+and those incurred as a result of exceptional events—which may be met from contingency votes. Expenditures funded
+by transfers to the SNG, approved by the national legislature should be included. Expenditures financed by windfall
+revenues, including privatization, should be included and noted in the supporting fiscal tables and narrative. Expenditures
+financed externally by loans or grants should be included, if reported in the budget, along with contingency vote(s) and
+interest on debt (if the SNG has authority to borrow). Expenditure assigned to suspense accounts, which are under the
+control of the SNG, is not included in the aggregate. However, if amounts are held in suspense accounts at the end of
+any year that could affect the score if included in the calculation, they can be included. In such cases the reason(s) for
+inclusion must be clearly stated in the PEFA report.
+In a narrative, assessors should comment on any general deviations, as well as those due to lower execution rates in investment
+(and how they influence overall deviation). The methodology for calculating this dimension is provided in a spreadsheet on
+the PEFA website, www.pefa.org. Calculations for This dimension should be included in the assessment report as an Annex.
+[PDF page 35]
+PI-2. EXPENDITURE COMPOSITION OUTTURN
+This indicator measures the extent to which reallocations between the main budget categories during execution have
+contributed to variance in expenditure composition. It contains the following three dimensions and uses the
+M1 (WL) method for aggregating dimension scores.
+Dimension 2.1: Expenditure composition outturn by function
+Dimension 2.2: Expenditure composition outturn by economic type
+Dimension 2.3: Expenditure from contingency reserves
+Indicator measurement guidance
+Functional or program comparisons provide the most useful basis for assessment of policy intent. However, budgets are
+usually adopted and managed on the basis of an administrative classification (ministry/department/agency) and economic
+classification. The same basis should be used for comparison between appropriation and execution.
+Actual expenditure outturns can deviate from the originally approved budget for reasons unrelated to the accuracy of
+forecasts—for example, a major macroeconomic shock. The calibration accommodates one unusual or 'outlier' year and
+focuses on deviations from the forecast that occur in two or more of the three years covered by the assessment for dimensions
+2.1 and 2.2. Dimension 2.3 uses data from all three of the last completed fiscal years.
+PI-2.1 Expenditure composition outturn by function
+Scoring
+A | Variance in expenditure composition by program, administrative or functional classification was less than 5% in at least two of the last three years.
+B | Variance in expenditure composition by program, administrative or functional classification was less than 10% in at least two of the last three years.
+C | Variance in expenditure composition by program, administrative or functional classification was less than 15% in at least two of the last three years.
+D | Performance is less than required for a C score.
+
+[SNG guidance, PDF page 36]
+PI-2.1 (continued)
+APPLICABILITY | This dimension is applicable for all assessments at SNG level, provided that the budget and budget reports have a program, administrative and/or functional classification.
+NO APPLICABILITY | If the SNG budgets and executions report is not presented by program, functional and/or administrative classification, this dimension is rated NA.
+COVERAGE | Budgetary units of the SNG.
+TIME PERIOD | Last three completed fiscal years.
+DATA REQUIREMENTS | The expenditure composition of the end-of-year outturn and of the originally approved budget for each of the main functional classifications or for each of the 20 largest budget heads in the program, administrative or functional classification.
+ If the number of main budget heads exceeds or is less than 20, the composition variance should be assessed against the largest heads that together make up 75% of the budget, with the residual heads (excluding contingency items) aggregated into one line.
+ Data are needed for each of the last three completed fiscal years.
+ For calculation of this dimension, assessors should use the spreadsheet on the PEFA website (www.pefa.org).
+Dimension measurement guidance
+This dimension measures the difference between the original budget approved by the subnational council and end-of-year
+outturn in expenditure composition, by program, administrative or functional classification, during the last three years,
+excluding contingency items, and interest on debt. Other expenditures should be included—for example, expenditure
+funded by transfers to the SNG, approved by the national legislature, expenditure incurred as a result of exceptional
+events, expenditures financed by windfall revenues including privatization, SNGs subsidies, and donor funds reported in
+the budget.
+At the administrative level, the subnational budget can be organized according to the agency or department that will
+implement the work for which the funds are provided, such as the health or water department, the education agency, the
+waste management department, etc. Thus, differences should be calculated for the main budgetary heads/ administrative
+entities that are responsible for management of the particular public service or function/programs that are included in
+the originally approved budget by the subnational council. If a functional classification based on GFS/COFOG is used,
+differences should be based on the main functions which are applicable at subnational level (excluding functions such as
+defense, public order and safety, and environmental protection which may be outside the SNG responsibility and managed
+by the HLG). Where a functional classification not based on GFS/COFOG is used, the measurement of difference should
+be based on the main heads approved by the subnational council. If a program basis is used, the program-based categories
+should be at the same level at which they were voted by the subnational council.
+The methodology for calculating this dimension is provided in a spreadsheet on the PEFA website, www.pefa.org.
+Calculations for the indicator should be included in the assessment report as an Annex.
+[PDF page 37]
+PI-2.2 Expenditure composition outturn by economic type
+A | Variance in expenditure composition by economic classification was less than 5% in at least two of the last three years.
+B | Variance in expenditure composition by economic classification was less than 10% in at least two of the last three years.
+C | Variance in expenditure composition by economic classification was less than 15% in at least two of the last three years.
+D | Performance is less than required for a C score.
+APPLICABILITY | This dimension is applicable in all assessments at SNG level, provided that the budget and budget reports have an economic classification.
+NO APPLICABILITY | If the SNG budgets and executions report are not presented by economic classification, this dimension is rated NA.
+COVERAGE | Budgetary units of the SNG.
+TIME PERIOD | Last three completed fiscal years.
+DATA REQUIREMENTS | The expenditure composition of the end-of-year outturn and of the originally approved budget for each of the main economic classifications for each of the last three completed fiscal years.
+ The calculation of variance should use the second (two-digit) level of the GFS classification or a similar system. If a different classification is used, the level of aggregation should be comparable to the two-digit GFS classification.
+ For calculation of this dimension, assessors should use the spreadsheet on the PEFA website (www.pefa.org).
+Dimension measurement guidance
+This dimension measures the difference between the original budget approved by the subnational council and end-of-year
+outturn in expenditure composition by economic classification during the last three years including interest on debt (if
+the SNG has authority to borrow), excluding contingency items. Expenditure funded by transfers to the SNG, approved
+by the national legislature, should be included.
+The scope of expenditure is the same as for dimension PI-2.1, with the addition of interest on debt (if the SNG has
+authority to borrow), as this is one of the categories of economic classification. The calculation should use the second
+level of the GFS classification (two digits) or similar. If a different classification is used, the level of aggregation should be
+comparable to the two-digit GFS.
+The methodology for calculating this dimension is provided in a spreadsheet on the PEFA website, www.pefa.org.
+Calculations for the indicator should be included in the assessment report as an Annex.
+
+[SNG guidance, PDF page 38]
+PI-2.3 Expenditure from contingency reserves
+A | Actual expenditure charged to a contingency vote was on average less than 3% of the original budget.
+B | Actual expenditure charged to a contingency vote was averaging between 3% and 6%, inclusive, of the original budget.
+C | Actual expenditure charged to a contingency vote was on average more than 6% but less than 10% of the original budget.
+D | Performance is less than required for a C score.
+APPLICABILITY | This dimension is applicable in all SNG PEFA assessments. If there is no contingency reserve, the dimension score is A.
+COVERAGE | Budgetary units of the SNG.
+TIME PERIOD | Last three completed fiscal years.
+DATA REQUIREMENTS | The actual expenditure charged to a contingency heading (either as a separate vote, or as a subvote typically under the SNG MoF (finance department/unit), with a clearly marked title such as 'contingency reserves') for each of the last three completed fiscal years.
+ The spreadsheet provided on the PEFA website (www.pefa.org) for dimension PI-2.1 can also be used to assist with the calculations for this dimension.
+Dimension measurement guidance
+This dimension measures the average amount of subnational expenditure(s) actually charged to the contingency reserve
+as a percentage of the total budget approved by the subnational council (including expenditures funded by transfers to the
+SNG and approved by the national legislature).
+The spreadsheet provided on the PEFA website for dimension PI-2.1 can also be used to assist with calculations for this
+dimension.
+
+[SNG guidance, PDF page 39]
+PI-3. REVENUE OUTTURN
+This indicator measures the change in revenue between the original approved budget and end- of-year outturn. It contains
+the following two dimensions and uses the M2 (AV) method for aggregating dimension scores.
+Dimension 3.1: Aggregate revenue outturn
+Dimension 3.2: Revenue composition outturn
+APPLICABILITY | For the application of this indicator, the revenues to be assessed are all own source revenues of the SNG (excluding transfers which are assessed in HLG-1), which may include:
+ • Revenue collected by SNGs directly and retained by them. Revenues are collected directly when the SNG has full control (that is full authority and autonomy) of its revenue and of how the overall management of revenue collection is carried out.
+ • Shared revenues collected and retained by SNGs, which refer to (i) individual taxes or a pool of taxes (general revenue sharing) and (ii) tax-base sharing (for example, each level of government has a specific tax such as income tax).
+ • Subnational revenues that are collected on behalf of the SNG by a higher level revenue authority (these are neither transfers nor shared revenues). This is the case when, by law, all revenues are collected by a public accountant belonging to the central government and when SNGs might delegate tax collection to a HLG for efficiency or other reasons. Sometimes the HLG keeps a percentage, for example to compensate for the costs incurred.
+COVERAGE | Budgetary units of the SNG.
+TIME PERIOD | Last three completed fiscal years.
+DATA REQUIREMENTS | PI.3.1: The actual end-of-year revenue and the originally budgeted revenue, for each of the last three completed fiscal years.
+ PI.3.2: The value of revenue in the original approved budget, by category at the GFS three-digit level, or comparable classification, and the end-of-year outturn for the same categories for each of the last three completed fiscal years.
+
+[SNG guidance, PDF page 40]
+PI-3.1 Aggregate revenue outturn
+A | Actual revenue was between 97% and 106% of budgeted revenue in at least two of the last three years.
+B | Actual revenue was between 94% and 112% of budgeted revenue in at least two of the last three years.
+C | Actual revenue was between 92% and 116% of budgeted revenue in at least two of the last three years.
+D | Performance is less than required for a C score.
+Dimension measurement guidance
+This dimension assesses the extent to which revenue outturns deviate from the original approved budget by the subnational
+council. It refers to own source revenue that legally and exclusively belongs to the SNG.
+When revenue is collected by a higher level revenue authority on behalf of the SNG, information should be provided on
+the extent to which the subnational entity has autonomy in revenue administration.
+Assessors are encouraged to provide information explaining the causes of the differences between the executed budget
+and the approved one. Explanations may include the accuracy of the original fiscal forecasts, external factors that may
+have impacted on revenue and expenditure after the budget was approved, and/or post-budget spending and revenue
+policy decisions, etc. Assessors are encouraged to specify whether these explanations come from the government or their
+own assessment.
+Calculation of the deviations between approved budgets and outturns for this dimension should be performed using
+the spreadsheet provided on the PEFA website, www.pefa.org. Calculations for the indicator should be included in the
+assessment report as an Annex.
+[PDF page 41]
+PI-3.2 Revenue composition outturn
+A | Variance in revenue composition was less than 5% in two of the last three years.
+B | Variance in revenue composition was less than 10% in two of the last three years.
+C | Variance in revenue composition was less than 15% in two of the last three years.
+D | Performance is less than required for a C score.
+Dimension measurement guidance
+This dimension measures the variance in revenue composition during the last three years. It includes actual revenue by
+category compared to the original budget approved by the subnational council using level three (three digits) of GFS 2014
+revenue classification or a classification that can produce consistent documentation according to comparable hierarchical
+levels and coverage. This dimension attempts to capture the accuracy of forecasts of the revenue structure and the ability
+of the SNG to collect the amounts of each category of revenue as intended.
+Assessors are encouraged to provide information explaining the causes of the differences between the executed budget
+and the approved budget. Explanations may include the accuracy of the original fiscal forecasts, external factors that may
+have impacted on revenue and expenditure after the budget was approved, and/or post-budget spending and revenue
+policy decisions, etc. Assessors are encouraged to specify whether these explanations come from the government or their
+own assessment.
+

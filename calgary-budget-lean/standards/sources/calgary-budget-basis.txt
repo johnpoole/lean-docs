@@ -1,0 +1,57 @@
+City of Calgary Annual Financial Reports 2023, 2024 and 2025: what "budget"
+means in the budget-to-actual tables, and the other figures the PEFA readings
+use. In thousands of dollars. Read 2026-12-12 from full/2023-, full/2024- and
+full/2025-annual-financial-report.txt (the whole reports John supplied).
+standards/verify_basis.py checks every quoted line and figure below against
+those files.
+
+What the reports say their budget column is (verbatim):
+
+2025, note 17 "2025 Budget": "Budget data presented in these consolidated
+financial statements are based upon the 2025 operating and capital budgets as
+approved by Council. Council approved budgets are prepared in accordance with
+the Municipal Government Act, which in some cases is different from budget
+amounts prepared in accordance with PSAS and reported on the Consolidated
+Statement of Operations and Accumulated Surplus and Consolidated Statement of
+Changes in Net Financial Assets. The table below reconciles the Council
+approved budget to the PSAS budget figures reported in these consolidated
+financial statements. Actual amounts have been used to approximate budget
+amounts for certain reconciling items that were not included in the Council
+budget."
+(Notes 18 in 2023 and 17 in 2024 say the same for their year.)
+
+2025, accounting policy v "Budget figures": "The capital budget figures
+include unspent budget for ongoing projects from the preceding year."
+
+2025 Financial Statement Discussion and Analysis: "In November 2024, Council
+approved adjustments to the 2023-2026 Service Plans and Budgets for 2025"
+
+2025 FSDA, below the expense table: "In order to comply with the MGA
+regarding balanced operating budgets and associated contents, The City only
+budgets for amortization charges for self-supported business activities."
+
+Reconciliation rows (revenues | expenses), from each year's budget note:
+
+Year | Council-approved operating revenues | Council-approved operating expenses | Operating budget adjustments and revisions | Budget for financial statement purposes, revenues | Budget for financial statement purposes, expenses
+2023 | 4,595,457 | 4,695,775 | -129,430 | 4,523,553 | 4,124,309
+2024 | 4,606,895 | 4,716,225 | 101,260 | 4,792,186 | 4,483,745
+2025 | 4,688,358 | 4,808,225 | 432,331 | 5,136,086 | 4,874,113
+
+The 2023 note lists the adjustments under "Less" as "(129,430)"; 2024 and
+2025 list them under "Add". The same amount appears in both the revenue and
+expense columns each year.
+
+Consolidated Statement of Operations, total expenses including amortization,
+and Consolidated Statement of Changes in Net Financial Assets:
+
+Year | Expenses budget (statement) | Expenses actual (statement) | Amortization budget | Acquisition of tangible capital assets budget | Acquisition of tangible capital assets actual
+2023 | 4,124,309 | 4,657,747 | 153,086 | 602,372 | 1,064,908
+2024 | 4,483,745 | 4,985,207 | 155,336 | 1,218,483 | 1,564,033
+2025 | 4,874,113 | 5,370,573 | 160,764 | 1,362,749 | 1,859,949
+
+Notes 24 (2023) and 23 (2024, 2025) "Expenses by object" give actual
+amounts only, with no budget column. No other table in the three reports
+gives budget by object of expense. No budget line in the three reports is
+titled as a contingency. The Fiscal Stability Reserve is described in the
+reports as "mandated to act as a contingency fund for operational
+emergencies"; it is a reserve, not a budget heading.
