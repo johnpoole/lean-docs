@@ -1,0 +1,6764 @@
+{
+"lists": [
+{
+"page": 79,
+"dept": "Community Services",
+"unit": null,
+"kind": "ongoing",
+"total": 160.1,
+"head": "Ongoing operating increase of $160.1 million by 2030 and includes:",
+"parts": [
+{
+"page": 79,
+"amount": 43.2,
+"text": "$43.2 million for Calgary Fire"
+},
+{
+"page": 79,
+"amount": 0.2,
+"text": "$0.2 million for Chief Housing Office"
+},
+{
+"page": 79,
+"amount": 15.5,
+"text": "$15.5 million for Community Strategies"
+},
+{
+"page": 79,
+"amount": 83.5,
+"text": "$83.5 million for Emergency Management & Community Safety"
+},
+{
+"page": 79,
+"amount": 8.2,
+"text": "$8.2 million for Partnerships"
+},
+{
+"page": 79,
+"amount": 9.6,
+"text": "$9.6 million for Recreation & Social Programs"
+}
+],
+"lists": true
+},
+{
+"page": 79,
+"dept": "Community Services",
+"unit": null,
+"kind": "onetime",
+"total": 21.5,
+"head": "One-time operating funding totals $21.5 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 79,
+"amount": 0.2,
+"text": "$0.2 million for Calgary Fire"
+},
+{
+"page": 79,
+"amount": 9.0,
+"text": "$9.0 million for Chief Housing Office"
+},
+{
+"page": 79,
+"amount": 5.4,
+"text": "$5.4 million for Community Strategies"
+},
+{
+"page": 79,
+"amount": 5.1,
+"text": "$5.1 million for Emergency Management & Community Safety"
+},
+{
+"page": 79,
+"amount": 1.6,
+"text": "$1.6 million for Partnerships"
+},
+{
+"page": 79,
+"amount": 0.2,
+"text": "$0.2 million for Recreation & Social Programs"
+}
+],
+"lists": true
+},
+{
+"page": 79,
+"dept": "Community Services",
+"unit": null,
+"kind": "offset",
+"total": 2.3,
+"head": "Operating increase totals $2.3 million with offsets between departments and no net budget impact to The City and includes:",
+"parts": [
+{
+"page": 79,
+"amount": 2.8,
+"text": "$2.8 million increase for Emergency Management & Community Safety"
+},
+{
+"page": 79,
+"amount": -0.0,
+"text": "$0.0 million decrease for Community Strategies"
+},
+{
+"page": 79,
+"amount": -0.3,
+"text": "$0.3 million decrease for Calgary Fire"
+},
+{
+"page": 79,
+"amount": 0.0,
+"text": "$0.0 million increase for Partnerships"
+},
+{
+"page": 79,
+"amount": -0.1,
+"text": "$0.1 million decrease for Recreation & Social Programs"
+}
+],
+"lists": true
+},
+{
+"page": 83,
+"dept": "Community Services",
+"unit": "Calgary Fire",
+"kind": "ongoing",
+"total": 43.2,
+"head": "Ongoing operating increase of $43.2 million by 2030 and includes:",
+"parts": [
+{
+"page": 83,
+"amount": 3.8,
+"text": "$3.8 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 83,
+"amount": 22.8,
+"text": "$22.8 million to sustain CFD emergency response performance across the city through additional staffing and supports"
+},
+{
+"page": 83,
+"amount": 5.2,
+"text": "$5.2 million to staff the Northwest Emergency Response Station"
+},
+{
+"page": 83,
+"amount": 5.2,
+"text": "$5.2 million to staff the Glacier Ridge Emergency Response Station"
+},
+{
+"page": 83,
+"amount": 3.3,
+"text": "$3.3 million for additional CFD District & Battalion Chief positions to provide additional incident command resources"
+},
+{
+"page": 83,
+"amount": 2.5,
+"text": "$2.5 million to expand CFD's fire safety inspection capacity"
+},
+{
+"page": 83,
+"amount": 0.4,
+"text": "$0.4 million to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements"
+}
+],
+"lists": true
+},
+{
+"page": 83,
+"dept": "Community Services",
+"unit": "Calgary Fire",
+"kind": "onetime",
+"total": 0.2,
+"head": "One-time operating funding of $0.2 million over 2027–2030 is for establishing a Fire Services Committee.",
+"parts": [],
+"lists": false
+},
+{
+"page": 84,
+"dept": "Community Services",
+"unit": "Calgary Fire",
+"kind": "offset",
+"total": 0.3,
+"head": "Operating decrease of $0.3 million offset between departments with no net impact to The City is from a $0.3 million reduction in other expenditures.",
+"parts": [],
+"lists": false
+},
+{
+"page": 86,
+"dept": "Community Services",
+"unit": "Chief Housing Office",
+"kind": "ongoing",
+"total": 0.2,
+"head": "Ongoing operating increase of $0.2 million by 2030 is for inflation, growth, and maintaining service levels.",
+"parts": [],
+"lists": false
+},
+{
+"page": 89,
+"dept": "Community Services",
+"unit": "Community Strategies",
+"kind": "ongoing",
+"total": 15.5,
+"head": "Ongoing operating increase of $15.5 million by 2030 and includes:",
+"parts": [
+{
+"page": 89,
+"amount": 9.4,
+"text": "$9.4 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 89,
+"amount": 6.2,
+"text": "$6.2 million to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements"
+}
+],
+"lists": true
+},
+{
+"page": 89,
+"dept": "Community Services",
+"unit": "Community Strategies",
+"kind": "onetime",
+"total": 4.7,
+"head": "One-time operating funding totals $4.7 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 89,
+"amount": 4.7,
+"text": "$4.7 million to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements"
+}
+],
+"lists": true
+},
+{
+"page": 89,
+"dept": "Community Services",
+"unit": "Community Strategies",
+"kind": "offset",
+"total": 0.4,
+"head": "Operating decrease totals $0.4 million offset within the department with no net impact to The City and includes:",
+"parts": [
+{
+"page": 89,
+"amount": 0.4,
+"text": "$0.4 million in salary and wage expenditures"
+},
+{
+"page": 89,
+"amount": -0.4,
+"text": "$0.4 million reduction in other expenditures"
+},
+{
+"page": 89,
+"amount": -0.4,
+"text": "$0.4 million in recoveries"
+}
+],
+"lists": true
+},
+{
+"page": 89,
+"dept": "Community Services",
+"unit": "Community Strategies",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset between departments with no net impact to The City and include:",
+"parts": [
+{
+"page": 89,
+"amount": 0.0,
+"text": "$0.0 million in salary and wage expenditures"
+},
+{
+"page": 89,
+"amount": -0.1,
+"text": "$0.1 million reduction in other expenditures."
+}
+],
+"lists": true
+},
+{
+"page": 91,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"kind": "ongoing",
+"total": 83.5,
+"head": "Ongoing operating increase of $83.5 million by 2030 and include:",
+"parts": [
+{
+"page": 91,
+"amount": 11.0,
+"text": "$11.0 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 91,
+"amount": 26.7,
+"text": "$26.7 million to increase the number of Transit Peace Officers to improve visibility, response times and rider engagement on the transit system"
+},
+{
+"page": 91,
+"amount": 17.9,
+"text": "$17.9 million to hire 9-1-1 staff to keep pace with growing demand for fire, police and emergency services"
+},
+{
+"page": 91,
+"amount": 8.4,
+"text": "$8.4 million to increase the number of Community Standards Peace Officers to expand bylaw enforcement and public education as the city grows"
+},
+{
+"page": 91,
+"amount": 6.4,
+"text": "$6.4 million to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements"
+},
+{
+"page": 91,
+"amount": 4.5,
+"text": "$4.5 million to increase the number of Traffic Safety Peace Officers to educate, enforce and respond to traffic and pedestrian safety issues across Calgary"
+},
+{
+"page": 91,
+"amount": 3.5,
+"text": "$3.5 million to support modernization of Peace Officer equipment, including hiring staff to manage equipment, training, policies, and processes that support frontline service"
+},
+{
+"page": 91,
+"amount": 2.4,
+"text": "$2.4 million to increase Calgary Emergency Management Agency (CEMA) staff to strengthen emergency planning, increase capacity, and improve emergency readiness"
+},
+{
+"page": 92,
+"amount": 1.6,
+"text": "$1.6 million to expand Animal Services staff and programs to meet growing demand and allow for the Portland Animal Shelter expansion"
+},
+{
+"page": 92,
+"amount": 0.6,
+"text": "$0.6 million to modernize business technology systems with additional staff to support public safety and reliable frontline operations in service"
+},
+{
+"page": 92,
+"amount": 0.4,
+"text": "$0.4 million to provide base funding for essential software, maintenance, and licensing fees for systems used by Emergency Management & Community Safety (EMCS) frontline staff"
+},
+{
+"page": 92,
+"amount": 0.1,
+"text": "$0.1 million to support and maintain critical emergency management technology used to coordinate and respond to incidents"
+}
+],
+"lists": true
+},
+{
+"page": 92,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"kind": "offset",
+"total": 2.8,
+"head": "Operating increase of $2.8 million offset between departments with no net impact to The City is for salary and wage expenditures.",
+"parts": [],
+"lists": false
+},
+{
+"page": 92,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 92,
+"amount": 1.4,
+"text": "$1.4 million in salary and wage expenditures"
+},
+{
+"page": 92,
+"amount": 0.5,
+"text": "$0.5 million in other expenditures"
+},
+{
+"page": 92,
+"amount": -0.8,
+"text": "$0.8 million in revenues"
+},
+{
+"page": 92,
+"amount": -1.1,
+"text": "$1.1 million in recoveries Cost-recovered and partially self-supported operating funding totals $0.0 million and includes:"
+},
+{
+"page": 92,
+"amount": 1.6,
+"text": "$1.6 million in salary and wage expenditures"
+},
+{
+"page": 92,
+"amount": 0.5,
+"text": "$0.5 million in other expenditures"
+},
+{
+"page": 92,
+"amount": -0.6,
+"text": "$0.6 million in revenues"
+},
+{
+"page": 92,
+"amount": -1.5,
+"text": "$1.5 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 95,
+"dept": "Community Services",
+"unit": "Partnerships",
+"kind": "ongoing",
+"total": 8.2,
+"head": "Ongoing operating increase of $8.2 million by 2030 and includes:",
+"parts": [
+{
+"page": 95,
+"amount": 3.4,
+"text": "$3.4 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 95,
+"amount": 3.5,
+"text": "$3.5 million to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements"
+},
+{
+"page": 95,
+"amount": 1.3,
+"text": "$1.3 million to support staffing capacity to deliver on Civic Partner, Business Improvement Area, and wholly- owned subsidiary priorities, including core operational roles required to manage grants, portfolios, and evolving subsidiary responsibilities"
+}
+],
+"lists": true
+},
+{
+"page": 95,
+"dept": "Community Services",
+"unit": "Partnerships",
+"kind": "onetime",
+"total": 1.6,
+"head": "One-time operating funding of $1.6 million over 2027–2030 to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements.",
+"parts": [],
+"lists": false
+},
+{
+"page": 95,
+"dept": "Community Services",
+"unit": "Partnerships",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating decrease of $0.0 million offset between departments with no net impact to The City and includes:",
+"parts": [
+{
+"page": 95,
+"amount": -0.0,
+"text": "$0.0 million reduction in other expenditures"
+}
+],
+"lists": true
+},
+{
+"page": 95,
+"dept": "Community Services",
+"unit": "Partnerships",
+"kind": "offset",
+"total": 0.3,
+"head": "Operating increase totals $0.3 million offset within the department with no net impact to The City and includes:",
+"parts": [
+{
+"page": 95,
+"amount": 9.9,
+"text": "$9.9 million in salary and wage expenditures"
+},
+{
+"page": 95,
+"amount": 0.5,
+"text": "$0.5 million in other expenditures"
+},
+{
+"page": 95,
+"amount": -9.9,
+"text": "$9.9 million in recoveries"
+},
+{
+"page": 95,
+"amount": -0.2,
+"text": "$0.2 million in withdrawals."
+}
+],
+"lists": true
+},
+{
+"page": 98,
+"dept": "Community Services",
+"unit": "Recreation & Social Programs",
+"kind": "ongoing",
+"total": 9.6,
+"head": "Ongoing operating increase of $9.6 million by 2030 and includes:",
+"parts": [
+{
+"page": 98,
+"amount": 4.7,
+"text": "$4.7 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 98,
+"amount": 4.1,
+"text": "$4.1 million to support implementation of the Council-approved GamePLAN service level"
+},
+{
+"page": 98,
+"amount": 0.8,
+"text": "$0.8 million for additional staff for the Northeast Athletic Complex"
+}
+],
+"lists": true
+},
+{
+"page": 98,
+"dept": "Community Services",
+"unit": "Recreation & Social Programs",
+"kind": "onetime",
+"total": 0.2,
+"head": "One-time operating funding of $0.2 million over 2027–2030 to continue funding Inglewood Pool operating costs until closure.",
+"parts": [],
+"lists": false
+},
+{
+"page": 98,
+"dept": "Community Services",
+"unit": "Recreation & Social Programs",
+"kind": "offset",
+"total": 0.1,
+"head": "Operating decrease totals $0.1 million offset between departments with no net impact to The City and includes:",
+"parts": [
+{
+"page": 98,
+"amount": 0.6,
+"text": "$0.6 million in salary and wage expenditures"
+},
+{
+"page": 98,
+"amount": 1.1,
+"text": "$1.1 million in other expenditures"
+},
+{
+"page": 98,
+"amount": -1.7,
+"text": "$1.7 million in revenues"
+}
+],
+"lists": true
+},
+{
+"page": 99,
+"dept": "Community Services",
+"unit": "Recreation & Social Programs",
+"kind": "offset",
+"total": 0.2,
+"head": "Operating increase totals $0.2 million offset within the department with no net impact to The City and includes:",
+"parts": [
+{
+"page": 99,
+"amount": 2.8,
+"text": "$2.8 million in salary and wage expenditures"
+},
+{
+"page": 99,
+"amount": 1.7,
+"text": "$1.7 million in other expenditures"
+},
+{
+"page": 99,
+"amount": -0.8,
+"text": "$0.8 million in reduced recoveries"
+},
+{
+"page": 99,
+"amount": -5.2,
+"text": "$5.2 million in revenues Self-supported operating funding totals $0.0 million and includes:"
+},
+{
+"page": 99,
+"amount": 0.6,
+"text": "$0.6 million in salary and wage expenditures"
+},
+{
+"page": 99,
+"amount": 0.5,
+"text": "$0.5 million in other expenditures"
+},
+{
+"page": 99,
+"amount": -1.1,
+"text": "$1.1 million in revenues."
+}
+],
+"lists": true
+},
+{
+"page": 102,
+"dept": "Calgary Police Service",
+"unit": "Calgary Police Service",
+"kind": "ongoing",
+"total": 123.3,
+"head": "Ongoing operating increase of $123.3 million by 2030 and includes:",
+"parts": [
+{
+"page": 102,
+"amount": 95.5,
+"text": "$95.5 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 102,
+"amount": 27.8,
+"text": "$27.8 million for the Calgary Police budget request"
+}
+],
+"lists": true
+},
+{
+"page": 102,
+"dept": "Calgary Police Service",
+"unit": "Calgary Police Service",
+"kind": "onetime",
+"total": 8.8,
+"head": "One-time operating funding of $8.8 million over 2027–2030 for the Calgary Police budget request.",
+"parts": [],
+"lists": false
+},
+{
+"page": 107,
+"dept": "Civic Partners",
+"unit": "Civic Partners",
+"kind": "ongoing",
+"total": 49.5,
+"head": "Ongoing operating increase of $49.5 million by 2030 and includes:",
+"parts": [
+{
+"page": 107,
+"amount": 17.9,
+"text": "$17.9 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 107,
+"amount": 20.0,
+"text": "$20.0 million to strengthen economic development and tourism, libraries, sport, arts and cultural opportunities, community supports and more, delivered by partners supported by the Civic Partner Operating Grant"
+},
+{
+"page": 107,
+"amount": 11.6,
+"text": "$11.6 million to support new Civic Partner assets (Calgary Public Library and Werklund Centre)"
+}
+],
+"lists": true
+},
+{
+"page": 107,
+"dept": "Civic Partners",
+"unit": "Civic Partners",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 107,
+"amount": 9.0,
+"text": "$9.0 million in other expenditures"
+},
+{
+"page": 107,
+"amount": -2.0,
+"text": "$2.0 million in revenues"
+},
+{
+"page": 107,
+"amount": -7.0,
+"text": "$7.0 million in withdrawals."
+}
+],
+"lists": true
+},
+{
+"page": 113,
+"dept": "Operational Services",
+"unit": null,
+"kind": "ongoing",
+"total": 329.7,
+"head": "Ongoing operating increase of $329.7 million by 2030 and includes:",
+"parts": [
+{
+"page": 113,
+"amount": 149.5,
+"text": "$149.5 million for Calgary Transit"
+},
+{
+"page": 113,
+"amount": 22.9,
+"text": "$22.9 million for Facilities"
+},
+{
+"page": 113,
+"amount": 2.6,
+"text": "$2.6 million for GM - Operational Services"
+},
+{
+"page": 113,
+"amount": 100.3,
+"text": "$100.3 million for Mobility"
+},
+{
+"page": 113,
+"amount": 53.5,
+"text": "$53.5 million for Parks & Open Spaces"
+},
+{
+"page": 113,
+"amount": 0.7,
+"text": "$0.7 million for Fleet & Inventory"
+}
+],
+"lists": true
+},
+{
+"page": 113,
+"dept": "Operational Services",
+"unit": null,
+"kind": "onetime",
+"total": 78.5,
+"head": "One-time operating funding of $78.5 million over 2027–2030 is for Calgary Transit.",
+"parts": [],
+"lists": false
+},
+{
+"page": 113,
+"dept": "Operational Services",
+"unit": null,
+"kind": "offset",
+"total": 3.0,
+"head": "Operating increase totals $3.0 million with offsets between departments and no net budget impact to The City and includes:",
+"parts": [
+{
+"page": 113,
+"amount": 0.2,
+"text": "$0.2 million increase for Calgary Transit"
+},
+{
+"page": 113,
+"amount": 4.3,
+"text": "$4.3 million increase for Mobility"
+},
+{
+"page": 113,
+"amount": -1.5,
+"text": "$1.5 million decrease for Water Services Self-supported operating funding results in a $5.9 million decrease to the net budget and includes:"
+},
+{
+"page": 113,
+"amount": -0.5,
+"text": "$0.5 million decrease for Mobility"
+},
+{
+"page": 113,
+"amount": -5.4,
+"text": "$5.4 million decrease for Water Services"
+}
+],
+"lists": true
+},
+{
+"page": 114,
+"dept": "Operational Services",
+"unit": null,
+"kind": "ongoing",
+"total": 2.6,
+"head": "Ongoing operating increase of $2.6 million by 2030 and includes:",
+"parts": [
+{
+"page": 114,
+"amount": 0.3,
+"text": "$0.3 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 114,
+"amount": 1.2,
+"text": "$1.2 million to reduce risk to critical operations systems that keep services running, tax supported"
+},
+{
+"page": 114,
+"amount": 0.7,
+"text": "$0.7 million to support Calgary's film industry by providing a one-window approach"
+},
+{
+"page": 114,
+"amount": 0.5,
+"text": "$0.5 million to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements"
+},
+{
+"page": 114,
+"amount": 0.3,
+"text": "$0.3 million to deliver reliable and safe services by strengthening frontline and operator safety, training, wellbeing and retention"
+},
+{
+"page": 114,
+"amount": -0.3,
+"text": "Ongoing operating budget refinement reducing the budget by $0.3 million is presented in the Operational Services General Managers Office"
+}
+],
+"lists": true
+},
+{
+"page": 114,
+"dept": "Operational Services",
+"unit": null,
+"kind": "onetime",
+"total": 0.2,
+"head": "One-time operating funding of $0.2 million over 2027–2030 is to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements.",
+"parts": [],
+"lists": false
+},
+{
+"page": 114,
+"dept": "Operational Services",
+"unit": null,
+"kind": "offset",
+"total": 1.0,
+"head": "Operating increase totals $1.0 million offset within the department with no net impact to the City and includes:",
+"parts": [
+{
+"page": 114,
+"amount": 1.3,
+"text": "$1.3 million in salary and wage expenditures"
+},
+{
+"page": 114,
+"amount": 0.4,
+"text": "$0.4 million in other expenditures"
+},
+{
+"page": 114,
+"amount": -0.6,
+"text": "$0.6 million in recoveries Cost recovered operating funding totals $0.0 million and includes:"
+},
+{
+"page": 114,
+"amount": 0.3,
+"text": "$0.3 million in salary and wage expenditures"
+},
+{
+"page": 114,
+"amount": -0.3,
+"text": "$0.3 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 118,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"kind": "ongoing",
+"total": 149.5,
+"head": "Ongoing operating increase of $149.5 million by 2030 and includes:",
+"parts": [
+{
+"page": 118,
+"amount": 23.6,
+"text": "$23.6 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 118,
+"amount": 62.0,
+"text": "$62.0 million to increase Transit service for customers through RouteAhead Investment"
+},
+{
+"page": 118,
+"amount": 28.0,
+"text": "$28.0 million to reduce financial barriers to accessing transit through the Low Income Transit Pass"
+},
+{
+"page": 118,
+"amount": 8.2,
+"text": "$8.2 million to improve cleanliness of transit stops and stations"
+},
+{
+"page": 118,
+"amount": 7.3,
+"text": "$7.3 million to invest in skilled staff and modern maintenance to keep transit safe, reliable and on time (bus reliability)"
+},
+{
+"page": 118,
+"amount": 6.0,
+"text": "$6.0 million to replace end-of-life transit maintenance support vehicles"
+},
+{
+"page": 118,
+"amount": 5.5,
+"text": "$5.5 million for the Fare Technology and Payment Systems Upgrade"
+},
+{
+"page": 118,
+"amount": 2.8,
+"text": "$2.8 million to sustain reliable CTrain rail infrastructure"
+},
+{
+"page": 118,
+"amount": 2.7,
+"text": "$2.7 million to deliver reliable and safe services by strengthening frontline and operator safety, training, wellbeing and retention"
+},
+{
+"page": 118,
+"amount": 2.0,
+"text": "$2.0 million to extend the transfer window"
+},
+{
+"page": 118,
+"amount": 1.4,
+"text": "$1.4 million for Calgary Transit Access investment to maintain the current level of customer service"
+}
+],
+"lists": true
+},
+{
+"page": 118,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"kind": "onetime",
+"total": 78.5,
+"head": "One-time operating funding totals $78.5 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 118,
+"amount": 64.2,
+"text": "$64.2 million for the Ready to Operate Green Line investment"
+},
+{
+"page": 118,
+"amount": 7.3,
+"text": "$7.3 million to invest in skilled staff and modern maintenance to keep transit safe, reliable and on time (bus reliability)"
+},
+{
+"page": 118,
+"amount": 4.7,
+"text": "$4.7 million to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements"
+},
+{
+"page": 119,
+"amount": 1.3,
+"text": "$1.3 million for rail systems lifecycle upgrades, light rail vehicle refurbishment and bogie overhaul"
+},
+{
+"page": 119,
+"amount": 0.9,
+"text": "$0.9 million to deliver reliable and safe services by strengthening frontline and operator safety, training, wellbeing and retention"
+},
+{
+"page": 119,
+"amount": 0.2,
+"text": "$0.2 million to improve cleanliness of transit stops and stations"
+}
+],
+"lists": true
+},
+{
+"page": 119,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"kind": "offset",
+"total": 0.2,
+"head": "Operating increase totals $0.2 million offset between departments with no net impact to The City and includes:",
+"parts": [
+{
+"page": 119,
+"amount": 0.4,
+"text": "$0.4 million in salary and wage expenditures"
+},
+{
+"page": 119,
+"amount": -0.1,
+"text": "$0.1 million reduction in other expenditures"
+}
+],
+"lists": true
+},
+{
+"page": 119,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"kind": "offset",
+"total": 0.5,
+"head": "Operating decrease totals $0.5 million offset within the department with no net impact to The City and includes:",
+"parts": [
+{
+"page": 119,
+"amount": 6.9,
+"text": "$6.9 million in salary and wage expenditures"
+},
+{
+"page": 119,
+"amount": 2.6,
+"text": "$2.6 million in other expenditures"
+},
+{
+"page": 119,
+"amount": -10.1,
+"text": "$10.1 million in revenues."
+}
+],
+"lists": true
+},
+{
+"page": 122,
+"dept": "Operational Services",
+"unit": "Facilities",
+"kind": "ongoing",
+"total": 22.9,
+"head": "Ongoing operating increase of $22.9 million by 2030 and includes:",
+"parts": [
+{
+"page": 122,
+"amount": 11.9,
+"text": "$11.9 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 122,
+"amount": 2.7,
+"text": "$2.7 million to support reliable facilities for Fire, Parking, and other essential services"
+},
+{
+"page": 122,
+"amount": 2.4,
+"text": "$2.4 million to address Operational Services' space requirements due to portfolio growth"
+},
+{
+"page": 122,
+"amount": 2.0,
+"text": "$2.0 million to sustain Facilities' levels of service amid rising demand"
+},
+{
+"page": 122,
+"amount": 2.0,
+"text": "$2.0 million to incorporate previous one-time funding for existing buildings transferred and/or returned to The City without operating budget (base)"
+},
+{
+"page": 122,
+"amount": 1.7,
+"text": "$1.7 million to operate and maintain new City buildings, such as fire stations and recreation centres, as they open"
+},
+{
+"page": 122,
+"amount": 0.2,
+"text": "$0.2 million to deliver reliable and safe services by strengthening frontline and operator safety, training, wellbeing and retention"
+}
+],
+"lists": true
+},
+{
+"page": 122,
+"dept": "Operational Services",
+"unit": "Facilities",
+"kind": "offset",
+"total": 0.1,
+"head": "Operating decrease totals $0.1 million offset within the department with no net impact to The City and includes:",
+"parts": [
+{
+"page": 122,
+"amount": 3.0,
+"text": "$3.0 million in salary and wage expenditures"
+},
+{
+"page": 122,
+"amount": 2.3,
+"text": "$2.3 million in other expenditures"
+},
+{
+"page": 122,
+"amount": -5.4,
+"text": "$5.4 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 126,
+"dept": "Operational Services",
+"unit": "Fleet & Inventory",
+"kind": "ongoing",
+"total": 0.7,
+"head": "Ongoing operating increase of $0.7 million by 2030 and includes:",
+"parts": [
+{
+"page": 126,
+"amount": 5.8,
+"text": "$5.8 million in salary and wage expenditures"
+},
+{
+"page": 126,
+"amount": 81.4,
+"text": "$81.4 million in other expenditures"
+},
+{
+"page": 126,
+"amount": -12.7,
+"text": "$12.7 million in revenues"
+},
+{
+"page": 126,
+"amount": -73.9,
+"text": "$73.9 million in recoveries"
+}
+],
+"lists": true
+},
+{
+"page": 126,
+"dept": "Operational Services",
+"unit": "Fleet & Inventory",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 126,
+"amount": 0.2,
+"text": "$0.2 million in salary and wage expenditures"
+},
+{
+"page": 126,
+"amount": -0.2,
+"text": "$0.2 million in recoveries Cost-recovered operating funding totals $0.0 million and includes:"
+},
+{
+"page": 126,
+"amount": 12.6,
+"text": "$12.6 million in salary and wage expenditures"
+},
+{
+"page": 126,
+"amount": -12.6,
+"text": "$12.6 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 129,
+"dept": "Operational Services",
+"unit": "Mobility",
+"kind": "ongoing",
+"total": 100.3,
+"head": "Ongoing operating increase of $100.3 million by 2030 and includes:",
+"parts": [
+{
+"page": 129,
+"amount": 66.0,
+"text": "$66.0 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 129,
+"amount": 8.5,
+"text": "$8.5 million for reliable traffic and pedestrian movement"
+},
+{
+"page": 129,
+"amount": 7.6,
+"text": "$7.6 million for reliable winter maintenance"
+},
+{
+"page": 129,
+"amount": 6.4,
+"text": "$6.4 million for better road quality"
+},
+{
+"page": 129,
+"amount": 4.4,
+"text": "$4.4 million for smoother sidewalks"
+},
+{
+"page": 129,
+"amount": 3.3,
+"text": "$3.3 million for safer streets and crossings for pedestrians and drivers"
+},
+{
+"page": 129,
+"amount": 1.5,
+"text": "$1.5 million to deliver reliable and safe services by strengthening frontline and operator safety, training, wellbeing and retention"
+},
+{
+"page": 129,
+"amount": 1.5,
+"text": "$1.5 million to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements"
+},
+{
+"page": 129,
+"amount": 0.9,
+"text": "$0.9 million for reliable street lighting"
+},
+{
+"page": 129,
+"amount": 0.2,
+"text": "$0.2 million for downtown cleanliness"
+}
+],
+"lists": true
+},
+{
+"page": 129,
+"dept": "Operational Services",
+"unit": "Mobility",
+"kind": "offset",
+"total": 4.3,
+"head": "Operating increase totals $4.3 million offset between departments with no net impact to The City and includes:",
+"parts": [
+{
+"page": 130,
+"amount": 8.3,
+"text": "$8.3 million in expenditures"
+},
+{
+"page": 130,
+"amount": 4.0,
+"text": "$4.0 million increase in revenues"
+}
+],
+"lists": true
+},
+{
+"page": 130,
+"dept": "Operational Services",
+"unit": "Mobility",
+"kind": "offset",
+"total": 2.3,
+"head": "Operating increase totals $2.3 million offset within the department with no net impact to The City and includes:",
+"parts": [
+{
+"page": 130,
+"amount": -0.3,
+"text": "$0.3 million reduction in salary and wage expenditures"
+},
+{
+"page": 130,
+"amount": 14.2,
+"text": "$14.2 million in other expenditures"
+},
+{
+"page": 130,
+"amount": -11.6,
+"text": "$11.6 million reduction in contributions Self-supported operating funding results in a $0.5 million decrease to the net budget and includes:"
+},
+{
+"page": 130,
+"amount": 1.6,
+"text": "$1.6 million in salary and wage expenditures"
+},
+{
+"page": 130,
+"amount": -2.1,
+"text": "$2.1 million in revenues."
+}
+],
+"lists": true
+},
+{
+"page": 134,
+"dept": "Operational Services",
+"unit": "Parks & Open Spaces",
+"kind": "ongoing",
+"total": 53.5,
+"head": "Ongoing operating increase of $53.5 million by 2030 and includes:",
+"parts": [
+{
+"page": 134,
+"amount": 21.5,
+"text": "$21.5 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 134,
+"amount": 14.0,
+"text": "$14.0 million to improve Parks maintenance"
+},
+{
+"page": 134,
+"amount": 7.0,
+"text": "$7.0 million to invest in operations and maintenance of transferred park assets"
+},
+{
+"page": 134,
+"amount": 5.6,
+"text": "$5.6 million for healthy and safe trees and natural spaces"
+},
+{
+"page": 134,
+"amount": 2.8,
+"text": "$2.8 million to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements"
+},
+{
+"page": 134,
+"amount": 1.8,
+"text": "$1.8 million to renew parks infrastructure, including water systems and amenities"
+},
+{
+"page": 134,
+"amount": 0.8,
+"text": "$0.8 million to renew playground sites"
+}
+],
+"lists": true
+},
+{
+"page": 134,
+"dept": "Operational Services",
+"unit": "Parks & Open Spaces",
+"kind": "offset",
+"total": 0.1,
+"head": "Operating decrease totals $0.1 million offset within the department with no net impact to The City and includes:",
+"parts": [
+{
+"page": 134,
+"amount": 2.2,
+"text": "$2.2 million in salary and wage expenditures"
+},
+{
+"page": 134,
+"amount": 3.2,
+"text": "$3.2 million in other expenditures"
+},
+{
+"page": 135,
+"amount": 0.2,
+"text": "$0.2 million in contributions"
+},
+{
+"page": 135,
+"amount": -2.2,
+"text": "$2.2 million in reduced recoveries"
+},
+{
+"page": 135,
+"amount": -0.0,
+"text": "$0.0 million in revenues"
+},
+{
+"page": 135,
+"amount": -7.9,
+"text": "$7.9 million in withdrawals."
+}
+],
+"lists": true
+},
+{
+"page": 137,
+"dept": "Operational Services",
+"unit": "Waste & Recycling Services",
+"kind": "offset",
+"total": 2.6,
+"head": "Operating decrease of $2.6 million offset between departments with no net impact to The City is from $2.6 million in increased recoveries.",
+"parts": [],
+"lists": false
+},
+{
+"page": 139,
+"dept": "Operational Services",
+"unit": "Water Services",
+"kind": "ongoing",
+"total": -1.5,
+"head": "Ongoing operating decrease of $1.5 million by 2030 is for the reorganization between Water and the Chief Operating Officer's Office.",
+"parts": [],
+"lists": false
+},
+{
+"page": 141,
+"dept": "Infrastructure Services",
+"unit": null,
+"kind": "ongoing",
+"total": 37.8,
+"head": "Ongoing operating increase of $37.8 million by 2030 and includes:",
+"parts": [
+{
+"page": 141,
+"amount": 0.6,
+"text": "$0.6 million for Capital Planning & Business Services"
+},
+{
+"page": 141,
+"amount": 0.3,
+"text": "$0.3 million for Project Development"
+},
+{
+"page": 141,
+"amount": 4.3,
+"text": "$4.3 million for Public Spaces Delivery"
+},
+{
+"page": 141,
+"amount": 0.6,
+"text": "$0.6 million for Real Estate & Development Services"
+},
+{
+"page": 141,
+"amount": 32.0,
+"text": "$32.0 million for Green Line LRT - SE Project"
+}
+],
+"lists": true
+},
+{
+"page": 141,
+"dept": "Infrastructure Services",
+"unit": null,
+"kind": "onetime",
+"total": 3.0,
+"head": "One-time operating funding of $3.0 million over 2027–2030 is for Public Spaces Delivery.",
+"parts": [],
+"lists": false
+},
+{
+"page": 141,
+"dept": "Infrastructure Services",
+"unit": null,
+"kind": "offset",
+"total": 0.4,
+"head": "Operating decrease totals $0.4 million with offsets between departments and no net budget impact to The City and includes:",
+"parts": [
+{
+"page": 141,
+"amount": -0.1,
+"text": "$0.1 million decrease for Project Development"
+},
+{
+"page": 141,
+"amount": -0.3,
+"text": "$0.3 million decrease for Real Estate & Development Services Self-supported operating funding results in a $14.9 million decrease to the net budget and includes:"
+},
+{
+"page": 141,
+"amount": -18.2,
+"text": "$18.2 million decrease for Capital Planning & Business Services"
+},
+{
+"page": 141,
+"amount": 0.7,
+"text": "$0.7 million increase for Project Development"
+},
+{
+"page": 141,
+"amount": 2.6,
+"text": "$2.6 million increase for Utilities Delivery"
+}
+],
+"lists": true
+},
+{
+"page": 142,
+"dept": "Infrastructure Services",
+"unit": null,
+"kind": "ongoing",
+"total": -0.2,
+"head": "Ongoing operating decrease of $0.2 million by 2030 and includes:",
+"parts": [
+{
+"page": 142,
+"amount": 0.0,
+"text": "$0.0 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 142,
+"amount": -0.2,
+"text": "Ongoing operating budget refinement reducing the budget by $0.2 million is presented in the General Managers Office."
+}
+],
+"lists": true
+},
+{
+"page": 145,
+"dept": "Infrastructure Services",
+"unit": "Capital Planning & Business Services",
+"kind": "ongoing",
+"total": 0.6,
+"head": "Ongoing operating increase of $0.6 million by 2030 for inflation, growth, and maintaining service levels.",
+"parts": [],
+"lists": false
+},
+{
+"page": 145,
+"dept": "Infrastructure Services",
+"unit": "Capital Planning & Business Services",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 145,
+"amount": 2.2,
+"text": "$2.2 million in salary and wage expenditures"
+},
+{
+"page": 145,
+"amount": 0.1,
+"text": "$0.1 million in other expenditures"
+},
+{
+"page": 145,
+"amount": -2.3,
+"text": "$2.3 million in recoveries Cost-recovered operating funding results in a $12.9 million decrease to the net budget and includes:"
+},
+{
+"page": 145,
+"amount": 32.8,
+"text": "$32.8 million in salary and wage expenditures"
+},
+{
+"page": 145,
+"amount": 13.4,
+"text": "$13.4 million in other expenditures"
+},
+{
+"page": 145,
+"amount": -59.1,
+"text": "$59.1 million in recoveries"
+}
+],
+"lists": true
+},
+{
+"page": 148,
+"dept": "Infrastructure Services",
+"unit": "Green Line LRT - SE Project",
+"kind": "ongoing",
+"total": 32.0,
+"head": "Ongoing operating increase of $32.0 million by 2030 for inflation, growth, and maintaining service levels.",
+"parts": [],
+"lists": false
+},
+{
+"page": 150,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"kind": "ongoing",
+"total": 0.3,
+"head": "Ongoing operating increase of $0.3 million by 2030 for inflation, growth, and maintaining service levels.",
+"parts": [],
+"lists": false
+},
+{
+"page": 150,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"kind": "offset",
+"total": 0.1,
+"head": "Operating decrease of $0.1 million offset between departments with no net impact to The City is from a $0.1 million reduction in other expenditures.",
+"parts": [],
+"lists": false
+},
+{
+"page": 150,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 150,
+"amount": 5.9,
+"text": "$5.9 million in salary and wage expenditures"
+},
+{
+"page": 150,
+"amount": 0.2,
+"text": "$0.2 million in other expenditures"
+},
+{
+"page": 150,
+"amount": -6.1,
+"text": "$6.1 million in recoveries Cost-recovered operating funding totals $0.0 million and includes:"
+},
+{
+"page": 150,
+"amount": 6.6,
+"text": "$6.6 million in salary and wage expenditures"
+},
+{
+"page": 150,
+"amount": 0.8,
+"text": "$0.8 million in other expenditures"
+},
+{
+"page": 150,
+"amount": -7.4,
+"text": "$7.4 million in recoveries, fully offsetting the expenditures"
+}
+],
+"lists": true
+},
+{
+"page": 154,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"kind": "ongoing",
+"total": 4.3,
+"head": "Ongoing operating increase of $4.3 million by 2030 for inflation, growth, and maintaining service levels.",
+"parts": [],
+"lists": false
+},
+{
+"page": 154,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"kind": "onetime",
+"total": 3.0,
+"head": "One-time operating funding of $3.0 million over 2027–2030 to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements.",
+"parts": [],
+"lists": false
+},
+{
+"page": 154,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 154,
+"amount": 3.6,
+"text": "$3.6 million in salary and wage expenditures"
+},
+{
+"page": 154,
+"amount": -0.5,
+"text": "$0.5 million reduction in other expenditures"
+},
+{
+"page": 154,
+"amount": -3.1,
+"text": "$3.1 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 161,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"kind": "ongoing",
+"total": 0.6,
+"head": "Ongoing operating increase of $0.6 million by 2030 for inflation, growth, and maintaining service levels.",
+"parts": [],
+"lists": false
+},
+{
+"page": 161,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"kind": "offset",
+"total": 0.3,
+"head": "Operating decrease of $0.3 million offset between departments with no net impact to The City is from a $0.3 million reduction in other expenditures.",
+"parts": [],
+"lists": false
+},
+{
+"page": 161,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 161,
+"amount": 0.2,
+"text": "$0.2 million in other expenditures"
+},
+{
+"page": 161,
+"amount": 5.9,
+"text": "$5.9 million in contributions"
+},
+{
+"page": 161,
+"amount": -0.7,
+"text": "$0.7 million in recoveries"
+},
+{
+"page": 161,
+"amount": -5.4,
+"text": "$5.4 million in withdrawals Self-supported operating funding totals $0.0 million and includes:"
+},
+{
+"page": 161,
+"amount": 1.2,
+"text": "$1.2 million in salary and wage expenditures"
+},
+{
+"page": 161,
+"amount": -12.0,
+"text": "$12.0 million reduction in other expenditures"
+},
+{
+"page": 161,
+"amount": -15.0,
+"text": "$15.0 million reduction in contributions"
+},
+{
+"page": 161,
+"amount": -25.0,
+"text": "$25.0 million reduction in revenues"
+},
+{
+"page": 161,
+"amount": -0.8,
+"text": "$0.8 million reduction in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 165,
+"dept": "Infrastructure Services",
+"unit": "Utilities Delivery",
+"kind": "ongoing",
+"total": 2.6,
+"head": "Ongoing operating increase of $2.6 million by 2030 is for Water Utilities-related self-supported funding.",
+"parts": [],
+"lists": false
+},
+{
+"page": 168,
+"dept": "Planning & Development Services",
+"unit": null,
+"kind": "ongoing",
+"total": 9.3,
+"head": "Ongoing operating increase of $9.3 million by 2030 and includes:",
+"parts": [
+{
+"page": 168,
+"amount": 2.5,
+"text": "$2.5 million for City & Regional Planning"
+},
+{
+"page": 168,
+"amount": 1.9,
+"text": "$1.9 million for Downtown Strategy"
+},
+{
+"page": 168,
+"amount": 3.4,
+"text": "$3.4 million for Environmental Risk & Resilience"
+},
+{
+"page": 168,
+"amount": -0.2,
+"text": "$0.2 million reduction for Community Planning"
+},
+{
+"page": 168,
+"amount": 0.0,
+"text": "$0.0 million for Development, Business & Building Services"
+},
+{
+"page": 168,
+"amount": -2.3,
+"text": "$2.3 million decrease for Planning & Development Services General Manager's Office"
+}
+],
+"lists": true
+},
+{
+"page": 168,
+"dept": "Planning & Development Services",
+"unit": null,
+"kind": "onetime",
+"total": 272.2,
+"head": "One-time operating funding totals $272.2 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 168,
+"amount": 51.5,
+"text": "$51.5 million for City & Regional Planning"
+},
+{
+"page": 168,
+"amount": 214.3,
+"text": "$214.3 million for Downtown Strategy"
+},
+{
+"page": 168,
+"amount": 6.3,
+"text": "$6.3 million for Environmental Risk & Resilience"
+},
+{
+"page": 168,
+"amount": 0.1,
+"text": "$0.1 million for Planning & Development Services General Manager's Office"
+}
+],
+"lists": true
+},
+{
+"page": 168,
+"dept": "Planning & Development Services",
+"unit": null,
+"kind": "offset",
+"total": 0.2,
+"head": "Operating increase totals $0.2 million with offsets between departments and no net budget impact to The City and includes:",
+"parts": [
+{
+"page": 168,
+"amount": 0.1,
+"text": "$0.1 million increase for Environmental Risk & Resilience"
+},
+{
+"page": 168,
+"amount": 0.0,
+"text": "$0.0 million for City & Regional Planning"
+},
+{
+"page": 168,
+"amount": 0.0,
+"text": "$0.0 million for Community Planning"
+},
+{
+"page": 168,
+"amount": 0.0,
+"text": "$0.0 million for Downtown Strategy"
+},
+{
+"page": 168,
+"amount": 0.0,
+"text": "$0.0 million for Planning & Development Services General Manager's Office Self-supported operating funding results in a $7.2 million increase to the net budget and includes:"
+},
+{
+"page": 168,
+"amount": 0.5,
+"text": "$0.5 million increase for City & Regional Planning"
+},
+{
+"page": 168,
+"amount": 5.9,
+"text": "$5.9 million increase for Environmental Risk & Resilience"
+},
+{
+"page": 168,
+"amount": 0.6,
+"text": "$0.6 million increase for Community Planning"
+},
+{
+"page": 169,
+"amount": 0.2,
+"text": "$0.2 million increase for Development, Business & Building Services"
+}
+],
+"lists": true
+},
+{
+"page": 169,
+"dept": "Planning & Development Services",
+"unit": null,
+"kind": "ongoing",
+"total": -3.7,
+"head": "Ongoing operating decrease of $3.7 million by 2030 and includes:",
+"parts": [
+{
+"page": 169,
+"amount": 0.3,
+"text": "$0.3 million increase for inflation, growth, and maintaining service levels"
+},
+{
+"page": 169,
+"amount": 1.4,
+"text": "$1.4 million for permanent funding for the Planning Liaison Program"
+},
+{
+"page": 169,
+"amount": -5.3,
+"text": "Ongoing operating budget refinement reducing the budget by $5.3 million is presented in the Planning & Development Services General Managers Office"
+}
+],
+"lists": true
+},
+{
+"page": 169,
+"dept": "Planning & Development Services",
+"unit": null,
+"kind": "onetime",
+"total": 0.1,
+"head": "One-time operating funding of $0.1 million over 2027–2030 is for Calgary Plan, Zoning Bylaw and Street Manual Implementation.",
+"parts": [],
+"lists": false
+},
+{
+"page": 169,
+"dept": "Planning & Development Services",
+"unit": null,
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset between departments with no net impact to The City and include:",
+"parts": [
+{
+"page": 169,
+"amount": -1.8,
+"text": "$1.8 million reduction in salary and wage expenditures"
+},
+{
+"page": 169,
+"amount": -0.8,
+"text": "$0.8 million reduction in other expenditures"
+},
+{
+"page": 169,
+"amount": -2.6,
+"text": "$2.6 million in revenues"
+}
+],
+"lists": true
+},
+{
+"page": 169,
+"dept": "Planning & Development Services",
+"unit": null,
+"kind": "offset",
+"total": 0.1,
+"head": "Operating decrease totals $0.1 million offset within the GM's Office and includes:",
+"parts": [
+{
+"page": 169,
+"amount": 1.4,
+"text": "$1.4 million in salary and wage expenditures"
+},
+{
+"page": 169,
+"amount": 0.2,
+"text": "$0.2 million in other expenditures"
+},
+{
+"page": 169,
+"amount": -1.2,
+"text": "$1.2 million in revenues"
+},
+{
+"page": 169,
+"amount": -0.5,
+"text": "$0.5 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 172,
+"dept": "Planning & Development Services",
+"unit": "City & Regional Planning",
+"kind": "ongoing",
+"total": 2.5,
+"head": "Ongoing operating increase of $2.5 million by 2030 and includes:",
+"parts": [
+{
+"page": 172,
+"amount": 1.7,
+"text": "$1.7 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 172,
+"amount": 0.8,
+"text": "$0.8 million for the Civic Census Program"
+}
+],
+"lists": true
+},
+{
+"page": 172,
+"dept": "Planning & Development Services",
+"unit": "City & Regional Planning",
+"kind": "onetime",
+"total": 44.8,
+"head": "One-time operating funding totals $44.8 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 172,
+"amount": 20.0,
+"text": "$20.0 million for the Industrial Development Incentive Program"
+},
+{
+"page": 172,
+"amount": 12.4,
+"text": "$12.4 million for the Civic Census Program"
+},
+{
+"page": 172,
+"amount": 6.0,
+"text": "$6.0 million for the Overhead to Underground Power Program"
+},
+{
+"page": 172,
+"amount": 2.0,
+"text": "$2.0 million for the Three Phase Power Growth Program"
+},
+{
+"page": 172,
+"amount": 1.7,
+"text": "$1.7 million for Calgary Moves"
+},
+{
+"page": 172,
+"amount": 1.3,
+"text": "$1.3 million for Calgary Plan, Zoning Bylaw and Street Manual Implementation"
+},
+{
+"page": 172,
+"amount": 0.8,
+"text": "$0.8 million for the Regional Transit Strategy"
+},
+{
+"page": 172,
+"amount": 0.6,
+"text": "$0.6 million for the Foothills Annexation Operating Budget"
+},
+{
+"page": 172,
+"amount": 0.1,
+"text": "$0.1 million for City Building Program Policy Finalization"
+}
+],
+"lists": true
+},
+{
+"page": 173,
+"dept": "Planning & Development Services",
+"unit": "City & Regional Planning",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset between departments with no net impact to The City and include:",
+"parts": [
+{
+"page": 173,
+"amount": 0.5,
+"text": "$0.5 million in salary and wage expenditures"
+},
+{
+"page": 173,
+"amount": -0.5,
+"text": "$0.5 million reduction in other expenditures"
+},
+{
+"page": 173,
+"amount": -0.0,
+"text": "$0.0 million reduction in revenues"
+}
+],
+"lists": true
+},
+{
+"page": 173,
+"dept": "Planning & Development Services",
+"unit": "City & Regional Planning",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 173,
+"amount": 0.7,
+"text": "$0.7 million in salary and wage expenditures"
+},
+{
+"page": 173,
+"amount": 0.1,
+"text": "$0.1 million in other expenditures"
+},
+{
+"page": 173,
+"amount": -0.8,
+"text": "$0.8 million in revenues"
+}
+],
+"lists": true
+},
+{
+"page": 175,
+"dept": "Planning & Development Services",
+"unit": "Community Planning",
+"kind": "ongoing",
+"total": -0.2,
+"head": "Ongoing operating decrease of $0.2 million by 2030 for inflation, growth, and maintaining service levels.",
+"parts": [],
+"lists": false
+},
+{
+"page": 175,
+"dept": "Planning & Development Services",
+"unit": "Community Planning",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset between departments with no net impact to The City and include:",
+"parts": [
+{
+"page": 175,
+"amount": -1.8,
+"text": "$1.8 million reduction in salary and wage expenditures"
+},
+{
+"page": 175,
+"amount": -0.0,
+"text": "$0.0 million reduction in other expenditures"
+},
+{
+"page": 175,
+"amount": -1.8,
+"text": "$1.8 million reduction in revenues"
+}
+],
+"lists": true
+},
+{
+"page": 175,
+"dept": "Planning & Development Services",
+"unit": "Community Planning",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 175,
+"amount": 5.0,
+"text": "$5.0 million in salary and wage expenditures"
+},
+{
+"page": 175,
+"amount": 0.2,
+"text": "$0.2 million in other expenditures"
+},
+{
+"page": 175,
+"amount": -4.5,
+"text": "$4.5 million in revenues"
+},
+{
+"page": 176,
+"amount": -0.7,
+"text": "$0.7 million in recoveries"
+}
+],
+"lists": true
+},
+{
+"page": 178,
+"dept": "Planning & Development Services",
+"unit": "Development, Business & Building Services",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset between departments with no net impact to The City and include:",
+"parts": [
+{
+"page": 178,
+"amount": -1.2,
+"text": "$1.2 million reduction in salary and wage expenditures"
+},
+{
+"page": 178,
+"amount": -0.2,
+"text": "$0.2 million reduction in other expenditures"
+},
+{
+"page": 178,
+"amount": -5.8,
+"text": "$5.8 million in reduced withdrawals"
+},
+{
+"page": 178,
+"amount": -4.4,
+"text": "$4.4 million in revenues"
+}
+],
+"lists": true
+},
+{
+"page": 178,
+"dept": "Planning & Development Services",
+"unit": "Development, Business & Building Services",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 178,
+"amount": 7.7,
+"text": "$7.7 million in salary and wage expenditures"
+},
+{
+"page": 178,
+"amount": 0.8,
+"text": "$0.8 million in other expenditures"
+},
+{
+"page": 178,
+"amount": -40.6,
+"text": "$40.6 million in reduced withdrawals"
+},
+{
+"page": 179,
+"amount": -49.0,
+"text": "$49.0 million in revenues"
+}
+],
+"lists": true
+},
+{
+"page": 181,
+"dept": "Planning & Development Services",
+"unit": "Downtown Strategy",
+"kind": "ongoing",
+"total": 1.9,
+"head": "Ongoing operating increase of $1.9 million by 2030 and includes:",
+"parts": [
+{
+"page": 181,
+"amount": 0.7,
+"text": "$0.7 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 181,
+"amount": 1.0,
+"text": "$1.0 million for Explore Downtown YYC Marketing and Communications to support residents, visitors, local businesses and partners"
+},
+{
+"page": 181,
+"amount": 0.3,
+"text": "$0.3 million for cross-corporate support for costs incurred to deliver Downtown Programming and Activation"
+}
+],
+"lists": true
+},
+{
+"page": 181,
+"dept": "Planning & Development Services",
+"unit": "Downtown Strategy",
+"kind": "onetime",
+"total": 67.9,
+"head": "One-time operating funding totals $67.9 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 181,
+"amount": 67.5,
+"text": "$67.5 million for the Downtown Office Conversion Program"
+},
+{
+"page": 181,
+"amount": 0.4,
+"text": "$0.4 million for Calgary Plan, Zoning Bylaw and Street Manual Implementation"
+}
+],
+"lists": true
+},
+{
+"page": 181,
+"dept": "Planning & Development Services",
+"unit": "Downtown Strategy",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset between departments with no net impact to The City and include:",
+"parts": [
+{
+"page": 181,
+"amount": 0.0,
+"text": "$0.0 million in salary and wage expenditures"
+}
+],
+"lists": true
+},
+{
+"page": 181,
+"dept": "Planning & Development Services",
+"unit": "Downtown Strategy",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 181,
+"amount": 0.0,
+"text": "$0.0 million in other expenditures."
+}
+],
+"lists": true
+},
+{
+"page": 184,
+"dept": "Planning & Development Services",
+"unit": "Environmental Risk & Resilience",
+"kind": "ongoing",
+"total": 3.4,
+"head": "Ongoing operating increase of $3.4 million by 2030 and includes:",
+"parts": [
+{
+"page": 184,
+"amount": 1.3,
+"text": "$1.3 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 184,
+"amount": 1.7,
+"text": "$1.7 million for Legacy and Contaminated Sites Management"
+},
+{
+"page": 184,
+"amount": 0.4,
+"text": "$0.4 million for Community Collaboration, Outreach, Engagement and Communications"
+},
+{
+"page": 184,
+"amount": 0.0,
+"text": "$0.0 million for Strategy and Policy Updates"
+}
+],
+"lists": true
+},
+{
+"page": 184,
+"dept": "Planning & Development Services",
+"unit": "Environmental Risk & Resilience",
+"kind": "onetime",
+"total": 6.3,
+"head": "One-time operating funding totals $6.3 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 184,
+"amount": 2.8,
+"text": "$2.8 million for Safe & Resilient Homes and Communities"
+},
+{
+"page": 184,
+"amount": 1.6,
+"text": "$1.6 million for Risk Assessment Data, Tools and Management Plans"
+},
+{
+"page": 184,
+"amount": 0.7,
+"text": "$0.7 million for Leveraging Partnerships"
+},
+{
+"page": 184,
+"amount": 0.4,
+"text": "$0.4 million for Community Collaboration, Outreach, Engagement and Communications"
+},
+{
+"page": 184,
+"amount": 0.3,
+"text": "$0.3 million for Risk Disclosure and Verification Standards"
+},
+{
+"page": 184,
+"amount": 0.2,
+"text": "$0.2 million for Sustainable Building Resources for Industry and Developers"
+},
+{
+"page": 184,
+"amount": 0.2,
+"text": "$0.2 million to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements"
+},
+{
+"page": 184,
+"amount": 0.1,
+"text": "$0.1 million for the Clean Energy Improvement Program (CEIP)"
+}
+],
+"lists": true
+},
+{
+"page": 184,
+"dept": "Planning & Development Services",
+"unit": "Environmental Risk & Resilience",
+"kind": "offset",
+"total": 0.1,
+"head": "Operating decrease of $0.1 million offset between departments with no net impact to The City is from a $0.1 million reduction in salary and wage expenditures.",
+"parts": [],
+"lists": false
+},
+{
+"page": 185,
+"dept": "Planning & Development Services",
+"unit": "Environmental Risk & Resilience",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 185,
+"amount": 0.0,
+"text": "$0.0 million in salary and wage expenditures"
+},
+{
+"page": 185,
+"amount": -0.0,
+"text": "$0.0 million reduction in other expenditures"
+},
+{
+"page": 185,
+"amount": -0.6,
+"text": "$0.6 million in reduced recoveries"
+},
+{
+"page": 185,
+"amount": -0.5,
+"text": "$0.5 million in revenues"
+}
+],
+"lists": true
+},
+{
+"page": 188,
+"dept": "Council",
+"unit": null,
+"kind": "ongoing",
+"total": 2.7,
+"head": "Ongoing operating increase of $2.7 million by 2030 and includes:",
+"parts": [
+{
+"page": 188,
+"amount": 2.1,
+"text": "$2.1 million for Office of the Councillors"
+},
+{
+"page": 188,
+"amount": 0.2,
+"text": "$0.2 million for Mayor's Office"
+},
+{
+"page": 188,
+"amount": 0.3,
+"text": "$0.3 million for City Auditor's Office"
+},
+{
+"page": 188,
+"amount": 0.1,
+"text": "$0.1 million to expand the Audit Committee capacity"
+}
+],
+"lists": true
+},
+{
+"page": 188,
+"dept": "Council",
+"unit": null,
+"kind": "onetime",
+"total": 2.3,
+"head": "One-time operating funding totals $2.3 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 188,
+"amount": 1.6,
+"text": "$1.6 million for the Council Innovation Fund in Office of the Councillors"
+},
+{
+"page": 188,
+"amount": 0.7,
+"text": "$0.7 million for the Council Community Fund in Office of the Councillors"
+}
+],
+"lists": true
+},
+{
+"page": 189,
+"dept": "Council",
+"unit": null,
+"kind": "ongoing",
+"total": 0.1,
+"head": "Ongoing operating increase of $0.1 million by 2030 and includes:",
+"parts": [
+{
+"page": 189,
+"amount": 0.0,
+"text": "$0.0 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 189,
+"amount": 0.1,
+"text": "$0.1 million for the increased audit budget"
+}
+],
+"lists": true
+},
+{
+"page": 191,
+"dept": "Council",
+"unit": "City Auditor's Office",
+"kind": "ongoing",
+"total": 0.2,
+"head": "Ongoing operating increase of $0.2 million by 2030 and includes:",
+"parts": [
+{
+"page": 191,
+"amount": 0.1,
+"text": "$0.1 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 191,
+"amount": 0.2,
+"text": "$0.2 million for an additional Whistle-blower Program Investigator."
+}
+],
+"lists": true
+},
+{
+"page": 193,
+"dept": "Corporate Services",
+"unit": null,
+"kind": "ongoing",
+"total": 94.2,
+"head": "Ongoing operating increase of $94.2 million by 2030 and includes:",
+"parts": [
+{
+"page": 193,
+"amount": 12.4,
+"text": "$12.4 million for Cyber Security"
+},
+{
+"page": 193,
+"amount": 4.6,
+"text": "$4.6 million for Assessment & Tax"
+},
+{
+"page": 193,
+"amount": 4.1,
+"text": "$4.1 million for Finance"
+},
+{
+"page": 193,
+"amount": 4.6,
+"text": "$4.6 million for Supply Management"
+},
+{
+"page": 193,
+"amount": 2.6,
+"text": "$2.6 million for City Clerk's Office"
+},
+{
+"page": 193,
+"amount": 16.9,
+"text": "$16.9 million for Corporate Security"
+},
+{
+"page": 193,
+"amount": 2.8,
+"text": "$2.8 million for Law"
+},
+{
+"page": 193,
+"amount": 6.1,
+"text": "$6.1 million for 311 & Insights"
+},
+{
+"page": 193,
+"amount": 7.1,
+"text": "$7.1 million for Human Resources"
+},
+{
+"page": 193,
+"amount": 16.0,
+"text": "$16.0 million for Information Technology"
+},
+{
+"page": 193,
+"amount": 8.5,
+"text": "$8.5 million for Marketing & Communications"
+},
+{
+"page": 193,
+"amount": 3.1,
+"text": "$3.1 million for Occupational Health & Safety"
+},
+{
+"page": 193,
+"amount": 4.5,
+"text": "$4.5 million for Chief Operating Office – City Services"
+},
+{
+"page": 193,
+"amount": 1.6,
+"text": "$1.6 million for Chief Operating Office – Water Services"
+},
+{
+"page": 193,
+"amount": 0.2,
+"text": "$0.2 million for Chief Administrative Office"
+},
+{
+"page": 193,
+"amount": -0.8,
+"text": "$0.8 million decrease for Corporate Planning & Financial Services General Manager's Office"
+},
+{
+"page": 193,
+"amount": -0.1,
+"text": "$0.1 million decrease for People, Innovation & Collaboration Services General Manager's Office"
+}
+],
+"lists": true
+},
+{
+"page": 193,
+"dept": "Corporate Services",
+"unit": null,
+"kind": "onetime",
+"total": 54.9,
+"head": "One-time operating funding totals $54.9 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 193,
+"amount": 0.7,
+"text": "$0.7 million for Cyber Security"
+},
+{
+"page": 193,
+"amount": 5.2,
+"text": "$5.2 million for Finance"
+},
+{
+"page": 193,
+"amount": 0.1,
+"text": "$0.1 million for Supply Management"
+},
+{
+"page": 193,
+"amount": 24.6,
+"text": "$24.6 million for City Clerk's Office"
+},
+{
+"page": 193,
+"amount": 1.3,
+"text": "$1.3 million for Corporate Security"
+},
+{
+"page": 193,
+"amount": 8.0,
+"text": "$8.0 million for 311 & Insights"
+},
+{
+"page": 193,
+"amount": 2.3,
+"text": "$2.3 million for Human Resources"
+},
+{
+"page": 194,
+"amount": 0.4,
+"text": "$0.4 million for Information Technology"
+},
+{
+"page": 194,
+"amount": 0.6,
+"text": "$0.6 million for Occupational Health & Safety"
+},
+{
+"page": 194,
+"amount": 11.9,
+"text": "$11.9 million for Chief Operating Office – City Services"
+},
+{
+"page": 194,
+"amount": 0.1,
+"text": "$0.1 million for Chief Administrative Office"
+}
+],
+"lists": true
+},
+{
+"page": 194,
+"dept": "Corporate Services",
+"unit": null,
+"kind": "offset",
+"total": 1.8,
+"head": "Operating decrease totals $1.8 million with offsets between departments and no net budget impact to The City and includes:",
+"parts": [
+{
+"page": 194,
+"amount": 0.7,
+"text": "$0.7 million increase for Cyber Security"
+},
+{
+"page": 194,
+"amount": -0.4,
+"text": "$0.4 million decrease for Finance"
+},
+{
+"page": 194,
+"amount": -3.3,
+"text": "$3.3 million decrease for Corporate Security"
+},
+{
+"page": 194,
+"amount": 1.5,
+"text": "$1.5 million for Chief Operating Office – City Services"
+},
+{
+"page": 194,
+"amount": -0.4,
+"text": "$0.4 million decrease for Corporate Planning & Financial Services General Manager's Office"
+}
+],
+"lists": true
+},
+{
+"page": 195,
+"dept": "Corporate Services",
+"unit": null,
+"kind": "ongoing",
+"total": -0.8,
+"head": "Ongoing operating decrease of $0.8 million by 2030 and includes:",
+"parts": [
+{
+"page": 195,
+"amount": 0.1,
+"text": "$0.1 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 195,
+"amount": -0.9,
+"text": "Ongoing operating budget refinement reducing the budget by $0.9 million by 2030 is presented in the General Managers Office"
+}
+],
+"lists": true
+},
+{
+"page": 195,
+"dept": "Corporate Services",
+"unit": null,
+"kind": "offset",
+"total": 0.4,
+"head": "Operating decrease of $0.4 million offset between departments with no net impact to The City is from:",
+"parts": [
+{
+"page": 195,
+"amount": -0.4,
+"text": "$0.4 million reduction in salary and wage expenditures"
+},
+{
+"page": 195,
+"amount": -0.0,
+"text": "$0.0 million reduction in other expenditures"
+}
+],
+"lists": true
+},
+{
+"page": 195,
+"dept": "Corporate Services",
+"unit": null,
+"kind": "ongoing",
+"total": -0.1,
+"head": "Ongoing operating decrease of $0.1 million by 2030 and includes:",
+"parts": [
+{
+"page": 195,
+"amount": 0.1,
+"text": "$0.1 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 195,
+"amount": -0.2,
+"text": "Ongoing operating budget refinement reducing the budget by $0.2 million by 2030 is presented in the General Managers Office."
+}
+],
+"lists": true
+},
+{
+"page": 199,
+"dept": "Corporate Services",
+"unit": "311 & Insights",
+"kind": "ongoing",
+"total": 6.1,
+"head": "Ongoing operating increase of $6.1 million by 2030 and includes:",
+"parts": [
+{
+"page": 199,
+"amount": 0.3,
+"text": "$0.3 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 199,
+"amount": 5.8,
+"text": "$5.8 million for Critical 311 Software Funding & Replacement"
+}
+],
+"lists": true
+},
+{
+"page": 199,
+"dept": "Corporate Services",
+"unit": "311 & Insights",
+"kind": "onetime",
+"total": 8.0,
+"head": "One-time operating funding totals $8.0 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 199,
+"amount": 7.8,
+"text": "$7.8 million for Critical 311 Software Funding & Replacement"
+},
+{
+"page": 199,
+"amount": 0.2,
+"text": "$0.2 million to improve public trust by strengthening public engagement practice"
+}
+],
+"lists": true
+},
+{
+"page": 199,
+"dept": "Corporate Services",
+"unit": "311 & Insights",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 199,
+"amount": 0.3,
+"text": "$0.3 million in salary and wage expenditures"
+},
+{
+"page": 199,
+"amount": 0.0,
+"text": "$0.0 million in other expenditures"
+},
+{
+"page": 199,
+"amount": -0.3,
+"text": "$0.3 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 201,
+"dept": "Corporate Services",
+"unit": "Assessment & Tax",
+"kind": "ongoing",
+"total": 4.6,
+"head": "Ongoing operating increase of $4.6 million by 2030 and includes:",
+"parts": [
+{
+"page": 201,
+"amount": 3.9,
+"text": "$3.9 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 201,
+"amount": 0.6,
+"text": "$0.6 million for Property Assessment and Tax System ongoing support"
+},
+{
+"page": 201,
+"amount": 0.1,
+"text": "$0.1 million for Accelerating Housing Development: Bill 20 and Residential Sub-Classes"
+}
+],
+"lists": true
+},
+{
+"page": 201,
+"dept": "Corporate Services",
+"unit": "Assessment & Tax",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 201,
+"amount": 0.2,
+"text": "$0.2 million in salary and wage expenditures"
+},
+{
+"page": 201,
+"amount": -0.2,
+"text": "$0.2 million in revenues."
+}
+],
+"lists": true
+},
+{
+"page": 203,
+"dept": "Corporate Services",
+"unit": "Chief Administrator's Office",
+"kind": "ongoing",
+"total": 0.2,
+"head": "Ongoing operating increase of $0.2 million by 2030 and includes:",
+"parts": [
+{
+"page": 203,
+"amount": 0.4,
+"text": "$0.4 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 203,
+"amount": -0.2,
+"text": "Ongoing operating budget refinement reducing the budget by $0.2 million rby 2030 is presented in the General Managers Office"
+}
+],
+"lists": true
+},
+{
+"page": 203,
+"dept": "Corporate Services",
+"unit": "Chief Administrator's Office",
+"kind": "onetime",
+"total": 0.1,
+"head": "One-time operating funding of $0.1 million over 2027–2030 for improving performance reporting across the corporation",
+"parts": [],
+"lists": false
+},
+{
+"page": 203,
+"dept": "Corporate Services",
+"unit": "Chief Administrator's Office",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 203,
+"amount": 0.2,
+"text": "$0.2 million in other expenditures"
+},
+{
+"page": 203,
+"amount": -0.2,
+"text": "$0.2 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 205,
+"dept": "Corporate Services",
+"unit": "Chief Operating Office - City Services",
+"kind": "ongoing",
+"total": 4.5,
+"head": "Ongoing operating increase of $4.5 million by 2030 is for Resourcing Prairie Economic Gateway Delivery.",
+"parts": [],
+"lists": false
+},
+{
+"page": 205,
+"dept": "Corporate Services",
+"unit": "Chief Operating Office - City Services",
+"kind": "onetime",
+"total": 11.9,
+"head": "One-time operating funding totals $11.9 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 205,
+"amount": 7.7,
+"text": "$7.7 million for the proposed one-time carryforward from the 2023–2026 Business Plans and Budgets for the Prairie Economic Gateway Initiative"
+},
+{
+"page": 205,
+"amount": 4.2,
+"text": "$4.2 million for Resourcing Prairie Economic Gateway Delivery"
+}
+],
+"lists": true
+},
+{
+"page": 205,
+"dept": "Corporate Services",
+"unit": "Chief Operating Office - City Services",
+"kind": "offset",
+"total": 1.5,
+"head": "Operating increase totals $1.5 million offset between departments with no net impact to The City and includes:",
+"parts": [
+{
+"page": 205,
+"amount": 1.2,
+"text": "$1.2 million in salary and wage expenditures"
+},
+{
+"page": 205,
+"amount": 0.3,
+"text": "$0.3 million in other expenditures"
+}
+],
+"lists": true
+},
+{
+"page": 205,
+"dept": "Corporate Services",
+"unit": "Chief Operating Office - City Services",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 205,
+"amount": 1.2,
+"text": "$1.2 million in salary and wage expenditures"
+},
+{
+"page": 206,
+"amount": 0.3,
+"text": "$0.3 million in other expenditures"
+},
+{
+"page": 206,
+"amount": -1.5,
+"text": "$1.5 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 208,
+"dept": "Corporate Services",
+"unit": "City Clerk's Office",
+"kind": "ongoing",
+"total": 2.6,
+"head": "Ongoing operating increase of $2.6 million by 2030 and includes:",
+"parts": [
+{
+"page": 208,
+"amount": 1.2,
+"text": "$1.2 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 208,
+"amount": 0.5,
+"text": "$0.5 million for the operating cost of capital for the Election Management System"
+},
+{
+"page": 208,
+"amount": 0.3,
+"text": "$0.3 million for the operating cost of capital for the Appeals & Tribunals Case Management System"
+},
+{
+"page": 208,
+"amount": 0.3,
+"text": "$0.3 million for the Ward Community Event Fund"
+},
+{
+"page": 208,
+"amount": 0.2,
+"text": "$0.2 million for the operating cost of capital for the Council & Committee Meeting Management System (eSCRIBE)"
+},
+{
+"page": 208,
+"amount": 0.2,
+"text": "$0.2 million for Legislated and Council Program Capacity"
+}
+],
+"lists": true
+},
+{
+"page": 208,
+"dept": "Corporate Services",
+"unit": "City Clerk's Office",
+"kind": "onetime",
+"total": 24.6,
+"head": "One-time operating funding totals $24.6 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 208,
+"amount": 23.9,
+"text": "$23.9 million for the election one-time budget"
+},
+{
+"page": 208,
+"amount": 0.3,
+"text": "$0.3 million for Council technology and transition costs"
+},
+{
+"page": 208,
+"amount": 0.3,
+"text": "$0.3 million to establish a Fire Services Committee"
+},
+{
+"page": 208,
+"amount": 0.1,
+"text": "$0.1 million for the Council Compensation Review Committee."
+}
+],
+"lists": true
+},
+{
+"page": 211,
+"dept": "Corporate Services",
+"unit": "Corporate Security",
+"kind": "ongoing",
+"total": 16.9,
+"head": "Ongoing operating increase of $16.9 million by 2030 and includes:",
+"parts": [
+{
+"page": 211,
+"amount": 1.4,
+"text": "$1.4 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 211,
+"amount": 8.9,
+"text": "$8.9 million for City of Calgary guard services budget stabilization"
+},
+{
+"page": 211,
+"amount": 3.2,
+"text": "$3.2 million to sustain Corporate Security services to meet current demand"
+},
+{
+"page": 211,
+"amount": 1.8,
+"text": "$1.8 million to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements"
+},
+{
+"page": 211,
+"amount": 1.4,
+"text": "$1.4 million for the operating cost of capital to sustain Corporate Security programs"
+},
+{
+"page": 211,
+"amount": 0.2,
+"text": "$0.2 million to address rising global security licensing costs"
+}
+],
+"lists": true
+},
+{
+"page": 211,
+"dept": "Corporate Services",
+"unit": "Corporate Security",
+"kind": "onetime",
+"total": 1.3,
+"head": "One-time operating funding totals $1.3 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 211,
+"amount": 0.7,
+"text": "$0.7 million to address rising global security licensing costs"
+},
+{
+"page": 211,
+"amount": 0.3,
+"text": "$0.3 million for City of Calgary guard services budget stabilization"
+},
+{
+"page": 211,
+"amount": 0.1,
+"text": "$0.1 million to sustain Corporate Security services to meet current demand"
+},
+{
+"page": 211,
+"amount": 0.1,
+"text": "$0.1 million to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements"
+}
+],
+"lists": true
+},
+{
+"page": 214,
+"dept": "Corporate Services",
+"unit": "Cyber Security",
+"kind": "ongoing",
+"total": 12.4,
+"head": "Ongoing operating increase of $12.4 million by 2030 and includes:",
+"parts": [
+{
+"page": 214,
+"amount": 5.7,
+"text": "$5.7 million for the operating impact of new capital necessary to sustain Cyber Security Programs"
+},
+{
+"page": 214,
+"amount": 2.2,
+"text": "$2.2 million for Cyber Security resources essential to establish the new Cyber Security Business Unit"
+},
+{
+"page": 214,
+"amount": 2.1,
+"text": "$2.1 million for Cyber Security resources required to address current and escalating cyber security demand"
+},
+{
+"page": 214,
+"amount": 2.4,
+"text": "$2.4 million for the budget required to address the shift to subscription-based software models"
+}
+],
+"lists": true
+},
+{
+"page": 214,
+"dept": "Corporate Services",
+"unit": "Cyber Security",
+"kind": "onetime",
+"total": 0.7,
+"head": "One-time operating funding totals $0.7 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 214,
+"amount": 0.5,
+"text": "$0.5 million for Cyber Security resources essential to establish the new Cyber Security Business Unit"
+},
+{
+"page": 214,
+"amount": 0.2,
+"text": "$0.2 million for Cyber Security resources required to address current and escalating Cyber Security demand"
+},
+{
+"page": 214,
+"amount": 0.0,
+"text": "$0.0 million for the operating impact of new capital necessary to sustain Cyber Security Programs"
+}
+],
+"lists": true
+},
+{
+"page": 214,
+"dept": "Corporate Services",
+"unit": "Cyber Security",
+"kind": "offset",
+"total": 0.7,
+"head": "Operating increase totals $0.7 million offset between departments with no net impact to The City and includes:",
+"parts": [
+{
+"page": 214,
+"amount": 0.7,
+"text": "$0.7 million in salary and wage expenditures"
+},
+{
+"page": 214,
+"amount": 0.0,
+"text": "$0.0 million in other expenditures."
+}
+],
+"lists": true
+},
+{
+"page": 217,
+"dept": "Corporate Services",
+"unit": "Finance",
+"kind": "ongoing",
+"total": 4.1,
+"head": "Ongoing operating increase of $4.1 million by 2030 and includes:",
+"parts": [
+{
+"page": 217,
+"amount": 1.8,
+"text": "$1.8 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 217,
+"amount": 1.0,
+"text": "$1.0 million for Customer to Cash program software licensing, implementation costs and sustainment support"
+},
+{
+"page": 217,
+"amount": 0.4,
+"text": "$0.4 million for financial statement working paper automation, multi-entity corporate reporting, and governance platform"
+},
+{
+"page": 217,
+"amount": 0.3,
+"text": "$0.3 million for additional Portfolio Finance staff to support increased volumes from operating business units"
+},
+{
+"page": 217,
+"amount": 0.3,
+"text": "$0.3 million for the Chartered Professional Accountant (CPA) Pre-approved program"
+},
+{
+"page": 217,
+"amount": 0.3,
+"text": "$0.3 million for one additional staff member in Treasury's Capital Advisory team to support increased capital delivery demands"
+}
+],
+"lists": true
+},
+{
+"page": 217,
+"dept": "Corporate Services",
+"unit": "Finance",
+"kind": "onetime",
+"total": 5.2,
+"head": "One-time operating funding totals $5.2 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 217,
+"amount": 2.4,
+"text": "$2.4 million for Customer to Cash program software licensing, implementation costs and sustainment support"
+},
+{
+"page": 217,
+"amount": 2.1,
+"text": "$2.1 million for Enterprise Planning Module (The City's budgeting system) replacement implementation and sustainment costs"
+},
+{
+"page": 217,
+"amount": 0.7,
+"text": "$0.7 million for Finance digital transformation support"
+}
+],
+"lists": true
+},
+{
+"page": 217,
+"dept": "Corporate Services",
+"unit": "Finance",
+"kind": "offset",
+"total": 0.4,
+"head": "Operating decrease totals $0.4 million offset between departments with no net impact to The City and includes:",
+"parts": [
+{
+"page": 217,
+"amount": -0.3,
+"text": "$0.3 million reduction in salary and wage expenditures"
+},
+{
+"page": 217,
+"amount": -0.0,
+"text": "$0.0 million reduction in other expenditures"
+}
+],
+"lists": true
+},
+{
+"page": 217,
+"dept": "Corporate Services",
+"unit": "Finance",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 217,
+"amount": 3.3,
+"text": "$3.3 million in salary and wage expenditures"
+},
+{
+"page": 217,
+"amount": 0.1,
+"text": "$0.1 million in other expenditures"
+},
+{
+"page": 217,
+"amount": -3.4,
+"text": "$3.4 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 220,
+"dept": "Corporate Services",
+"unit": "Human Resources",
+"kind": "ongoing",
+"total": 7.1,
+"head": "Ongoing operating increase of $7.1 million by 2030 and includes:",
+"parts": [
+{
+"page": 220,
+"amount": 5.7,
+"text": "$5.7 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 220,
+"amount": 0.9,
+"text": "$0.9 million for Human Resources Operating Model, workforce support to deliver reliable City services"
+},
+{
+"page": 220,
+"amount": 0.5,
+"text": "$0.5 million for Human Resources Modernization, improving systems and processes to deliver efficient services"
+}
+],
+"lists": true
+},
+{
+"page": 220,
+"dept": "Corporate Services",
+"unit": "Human Resources",
+"kind": "onetime",
+"total": 2.3,
+"head": "One-time operating funding of $2.3 million over 2027–2030 is for Human Resources Modernization, improving systems and processes to deliver efficient services.",
+"parts": [],
+"lists": false
+},
+{
+"page": 220,
+"dept": "Corporate Services",
+"unit": "Human Resources",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 220,
+"amount": 0.5,
+"text": "$0.5 million in salary and wage expenditures"
+},
+{
+"page": 220,
+"amount": 0.3,
+"text": "$0.3 million in other expenditures"
+},
+{
+"page": 220,
+"amount": -0.5,
+"text": "$0.5 million in recoveries"
+},
+{
+"page": 220,
+"amount": -0.3,
+"text": "$0.3 million in withdrawals."
+}
+],
+"lists": true
+},
+{
+"page": 223,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"kind": "ongoing",
+"total": 16.0,
+"head": "Ongoing operating increase of $16.0 million by 2030 is for inflation, growth, and maintaining service levels.",
+"parts": [],
+"lists": false
+},
+{
+"page": 223,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 223,
+"amount": 2.0,
+"text": "$2.0 million in salary and wage expenditures"
+},
+{
+"page": 223,
+"amount": 18.7,
+"text": "$18.7 million in other expenditures"
+},
+{
+"page": 223,
+"amount": 3.1,
+"text": "$3.1 million in contributions"
+},
+{
+"page": 223,
+"amount": -0.5,
+"text": "$0.5 million in revenues"
+},
+{
+"page": 223,
+"amount": -23.4,
+"text": "$23.4 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 227,
+"dept": "Corporate Services",
+"unit": "Law",
+"kind": "ongoing",
+"total": 2.8,
+"head": "Ongoing operating increase of $2.8 million by 2030 and includes:",
+"parts": [
+{
+"page": 227,
+"amount": 2.4,
+"text": "$2.4 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 227,
+"amount": 0.3,
+"text": "$0.3 million for the operating cost of capital for C-Law Software"
+},
+{
+"page": 227,
+"amount": 0.1,
+"text": "$0.1 million for the operating cost of capital for the new Claims Management System."
+}
+],
+"lists": true
+},
+{
+"page": 230,
+"dept": "Corporate Services",
+"unit": "Marketing & Communications",
+"kind": "ongoing",
+"total": 8.5,
+"head": "Ongoing operating increase of $8.5 million by 2030 and includes:",
+"parts": [
+{
+"page": 230,
+"amount": 1.7,
+"text": "$1.7 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 230,
+"amount": 6.1,
+"text": "$6.1 million to shift critical City website funding from capital to operating"
+},
+{
+"page": 230,
+"amount": 0.7,
+"text": "$0.7 million for software and tools to enable Marketing & Communications (MC) service delivery"
+}
+],
+"lists": true
+},
+{
+"page": 230,
+"dept": "Corporate Services",
+"unit": "Marketing & Communications",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 230,
+"amount": 3.1,
+"text": "$3.1 million in salary and wage expenditures"
+},
+{
+"page": 230,
+"amount": 0.1,
+"text": "$0.1 million in other expenditures"
+},
+{
+"page": 230,
+"amount": -3.3,
+"text": "$3.3 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 233,
+"dept": "Corporate Services",
+"unit": "Occupational Health & Safety",
+"kind": "ongoing",
+"total": 3.1,
+"head": "Ongoing operating increase of $3.1 million by 2030 and includes:",
+"parts": [
+{
+"page": 233,
+"amount": 0.3,
+"text": "$0.3 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 233,
+"amount": 2.4,
+"text": "$2.4 million for Safety Service Demand"
+},
+{
+"page": 233,
+"amount": 0.5,
+"text": "$0.5 million for Safety Intelligence Technology Investment"
+}
+],
+"lists": true
+},
+{
+"page": 233,
+"dept": "Corporate Services",
+"unit": "Occupational Health & Safety",
+"kind": "onetime",
+"total": 0.6,
+"head": "One-time operating funding totals $0.6 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 233,
+"amount": 0.4,
+"text": "$0.4 million to implement the cross-corporate strategies of the Safer Together plan to coordinate community safety and wellbeing improvements"
+},
+{
+"page": 233,
+"amount": 0.1,
+"text": "$0.1 million for Safety Intelligence Technology Investment"
+},
+{
+"page": 233,
+"amount": 0.1,
+"text": "$0.1 million for Safety Service Demand"
+}
+],
+"lists": true
+},
+{
+"page": 233,
+"dept": "Corporate Services",
+"unit": "Occupational Health & Safety",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 233,
+"amount": 0.6,
+"text": "$0.6 million in salary and wage expenditures"
+},
+{
+"page": 233,
+"amount": 0.0,
+"text": "$0.0 million in other expenditures"
+},
+{
+"page": 233,
+"amount": -0.7,
+"text": "$0.7 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 236,
+"dept": "Corporate Services",
+"unit": "Supply Management",
+"kind": "ongoing",
+"total": 4.6,
+"head": "Ongoing operating increase of $4.6 million by 2030 and includes:",
+"parts": [
+{
+"page": 236,
+"amount": 0.3,
+"text": "$0.3 million for inflation, growth, and maintaining service levels"
+},
+{
+"page": 236,
+"amount": 3.3,
+"text": "$3.3 million for additional procurement staff to support city growth and infrastructure needs"
+},
+{
+"page": 236,
+"amount": 0.8,
+"text": "$0.8 million for dedicated legal support for Supply Management procurements and contracts"
+},
+{
+"page": 236,
+"amount": 0.2,
+"text": "$0.2 million for software licensing to improve procurement analytics and strengthen procurement oversight"
+}
+],
+"lists": true
+},
+{
+"page": 236,
+"dept": "Corporate Services",
+"unit": "Supply Management",
+"kind": "onetime",
+"total": 0.1,
+"head": "One-time operating funding of $0.1 million over 2027–2030 for software licensing to improve procurement analytics and strengthen procurement oversight.",
+"parts": [],
+"lists": false
+},
+{
+"page": 236,
+"dept": "Corporate Services",
+"unit": "Supply Management",
+"kind": "offset",
+"total": 0.0,
+"head": "Operating adjustments total $0.0 million offset within the department with no net impact to The City and include:",
+"parts": [
+{
+"page": 236,
+"amount": 0.7,
+"text": "$0.7 million in salary and wage expenditures"
+},
+{
+"page": 236,
+"amount": 0.0,
+"text": "$0.0 million in other expenditures"
+},
+{
+"page": 236,
+"amount": -0.7,
+"text": "$0.7 million in recoveries."
+}
+],
+"lists": true
+},
+{
+"page": 239,
+"dept": "Corporate Programs",
+"unit": "Corporate Programs",
+"kind": "ongoing",
+"total": 137.6,
+"head": "Ongoing operating increase of $137.6 million by 2030 and includes:",
+"parts": [
+{
+"page": 239,
+"amount": 28.0,
+"text": "$28.0 million to recognize the impact of changes to photo radar regulations"
+},
+{
+"page": 239,
+"amount": 108.9,
+"text": "$108.9 million to provide sustainable funding for infrastructure maintenance"
+},
+{
+"page": 239,
+"amount": 0.7,
+"text": "$0.7 million to support the future broader implementation of the Zero-Based Review program"
+}
+],
+"lists": true
+},
+{
+"page": 239,
+"dept": "Corporate Programs",
+"unit": "Corporate Programs",
+"kind": "onetime",
+"total": 117.5,
+"head": "One-time operating funding totals $117.5 million over 2027–2030 and includes:",
+"parts": [
+{
+"page": 239,
+"amount": 113.4,
+"text": "$113.4 million to renew The City's digital infrastructure supporting finance, supply chain and human resources"
+},
+{
+"page": 239,
+"amount": 2.9,
+"text": "$2.9 million to conduct a pilot zero-based review across three business units to identify recurring efficiencies and cost savings"
+},
+{
+"page": 239,
+"amount": 1.1,
+"text": "$1.1 million to support the future broader implementation of the Zero-Based Review program."
+}
+],
+"lists": true
+}
+],
+"cases": [
+{
+"page": 84,
+"dept": "Community Services",
+"unit": "Calgary Fire",
+"amount": 5.2,
+"text": "Includes increase of $5.2 million to support technology infrastructure, funded by Reserves, Tax-Supported Debt (A480500).",
+"case": "CFD Communications Technology Lifecycle",
+"cases": [
+"CFD Communications Technology Lifecycle"
+]
+},
+{
+"page": 84,
+"dept": "Community Services",
+"unit": "Calgary Fire",
+"amount": 0.9,
+"text": "Includes increase of $0.9 million to support Emergency Response Stations, funded by Reserves, Tax-Supported Debt (P042_B01).",
+"case": "CFD Facility General Lifecycle and Privacy & Accessibility Improvements",
+"cases": [
+"CFD Facility General Lifecycle and Privacy & Accessibility Improvements"
+]
+},
+{
+"page": 84,
+"dept": "Community Services",
+"unit": "Calgary Fire",
+"amount": 17.0,
+"text": "Includes increase of $17.0 million to support training facilities, funded by Tax-Supported Debt (A480512).",
+"case": "Fire Training Academy",
+"cases": [
+"Fire Training Academy"
+]
+},
+{
+"page": 84,
+"dept": "Community Services",
+"unit": "Calgary Fire",
+"amount": 52.1,
+"text": "Includes increase of $52.1 million to support fire and emergency services vehicles, funded by Grants, Tax- Supported Debt (P044_D02).",
+"case": "CFD Fire and Emergency Services Vehicle Lifecycle",
+"cases": [
+"CFD Fire and Emergency Services Vehicle Lifecycle"
+]
+},
+{
+"page": 84,
+"dept": "Community Services",
+"unit": "Calgary Fire",
+"amount": 16.6,
+"text": "Includes increase of $16.6 million to deliver new fire apparatus, funded by Grants (P044_D02).",
+"case": "CFD Investments to Address Community Growth",
+"cases": [
+"CFD Investments to Address Community Growth"
+]
+},
+{
+"page": 84,
+"dept": "Community Services",
+"unit": "Calgary Fire",
+"amount": 102.4,
+"text": "Includes increase of $102.4 million to build emergency response stations, funded by Developer & Other Contributions, Reserves, Tax-supported Debt (A480508, A480513, A480514, A480515).",
+"case": "New Fire and Emergency Response Station Program",
+"cases": [
+"New Fire and Emergency Response Station Program"
+]
+},
+{
+"page": 84,
+"dept": "Community Services",
+"unit": "Calgary Fire",
+"amount": 32.3,
+"text": "Includes increase of $32.3 million to support firefight safety, funded by Reserves (P044_009).",
+"case": "CFD General and Personal Protective Equipment Lifecycle",
+"cases": [
+"CFD General and Personal Protective Equipment Lifecycle"
+]
+},
+{
+"page": 84,
+"dept": "Community Services",
+"unit": "Calgary Fire",
+"amount": 2.7,
+"text": "Includes increase of $2.7 million to lifecycle replacement for training equipment, funded by Reserves (P044_009).",
+"case": "CFD Training Equipment Lifecycle",
+"cases": [
+"CFD Training Equipment Lifecycle"
+]
+},
+{
+"page": 87,
+"dept": "Community Services",
+"unit": "Chief Housing Office",
+"amount": 23.3,
+"text": "Includes increase of $23.3 million to extend the life of affordable housing assets, funded by Grants (A482001).",
+"case": "Housing Lifecycle City Owned",
+"cases": [
+"Housing Lifecycle City Owned"
+]
+},
+{
+"page": 87,
+"dept": "Community Services",
+"unit": "Chief Housing Office",
+"amount": 11.4,
+"text": "Includes increase of $11.4 million to extend the life of affordable housing assets, funded by Grants, Tax- Supported Debt (A414000).",
+"case": "Housing Lifecycle Calgary Housing Owned",
+"cases": [
+"Housing Lifecycle Calgary Housing Owned"
+]
+},
+{
+"page": 87,
+"dept": "Community Services",
+"unit": "Chief Housing Office",
+"amount": 36.0,
+"text": "Includes increase of $36.0 million to support development of non-market housing supply by external housing partners, funded by Tax-Supported Debt (A480552).",
+"case": "Non-Market Housing Capital Funding",
+"cases": [
+"Non-Market Housing Capital Funding"
+]
+},
+{
+"page": 87,
+"dept": "Community Services",
+"unit": "Chief Housing Office",
+"amount": 109.1,
+"text": "Includes increase of $109.1 million to expand non-market housing supply and advance transit-oriented development, funded by Tax-Supported Debt (A480552).",
+"case": "Housing Subsidiaries Capital Funding",
+"cases": [
+"Housing Subsidiaries Capital Funding"
+]
+},
+{
+"page": 87,
+"dept": "Community Services",
+"unit": "Chief Housing Office",
+"amount": 18.0,
+"text": "Includes increase of $18.0 million to support development of non-market housing supply by Indigenous housing partners, funded by Tax-Supported Debt (A480552).",
+"case": "Indigenous Housing Capital Funding",
+"cases": [
+"Indigenous Housing Capital Funding"
+]
+},
+{
+"page": 87,
+"dept": "Community Services",
+"unit": "Chief Housing Office",
+"amount": 20.0,
+"text": "Includes increase of $20.0 million to lifecycle maintenance of Silvera, funded by Reserves, Tax-Supported Debt (A480350).",
+"case": "Silvera for Seniors Lodge Lifecycle",
+"cases": [
+"Silvera for Seniors Lodge Lifecycle"
+]
+},
+{
+"page": 93,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"amount": 17.9,
+"text": "Includes increase of $17.9 million to support maintenance and development of facilities, funded by Tax- Supported Debt (A440016).",
+"case": "9-1-1 Facility Continuity",
+"cases": [
+"9-1-1 Facility Continuity"
+]
+},
+{
+"page": 93,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"amount": 3.2,
+"text": "Includes increase of $3.2 million to maintain readiness and capability to respond to large scale disasters, funded by Grants, Reserves (A480453).",
+"case": "Canada Task Force 2",
+"cases": [
+"Canada Task Force 2"
+]
+},
+{
+"page": 93,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"amount": 16.4,
+"text": "Includes increase of $16.4 million to maintain, upgrade and enhance 911 technology, funded by Grants (P045_009).",
+"case": "9-1-1 Critical Technology and Modernization",
+"cases": [
+"9-1-1 Critical Technology and Modernization"
+]
+},
+{
+"page": 93,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"amount": 7.1,
+"text": "Includes increase of $7.1 million to support procurement and sustainment of core equipment and technology, funded by Grants, Reserves (A480452).",
+"case": "Disaster Preparedness Equipment & Supplies",
+"cases": [
+"Disaster Preparedness Equipment & Supplies"
+]
+},
+{
+"page": 93,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"amount": 4.6,
+"text": "Includes increase of $4.6 million to manage replacement of equipment and technology, funded by Reserves (A480450).",
+"case": "Emergency Management Equipment Lifecycle",
+"cases": [
+"Emergency Management Equipment Lifecycle"
+]
+},
+{
+"page": 93,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"amount": 3.1,
+"text": "Includes increase of $3.1 million to support Emergency Operations Centre, funded by Reserves, Tax-Supported Debt (A480456).",
+"case": "Emergency Operations Centre Lifecycle and Upgrades",
+"cases": [
+"Emergency Operations Centre Lifecycle and Upgrades"
+]
+},
+{
+"page": 93,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"amount": 3.1,
+"text": "Includes increase of $3.1 million to support planning of new integrated facility, funded by Tax-Supported Debt (A480459).",
+"case": "Emergency Services Training Facility",
+"cases": [
+"Emergency Services Training Facility"
+]
+},
+{
+"page": 93,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"amount": 13.0,
+"text": "Includes increase of $13.0 million to support life-cycling and new equipment that supports Community and Vehicle Standards, funded by Reserves (A480407).",
+"case": "Peace Officer Equipment Lifecycle",
+"cases": [
+"Peace Officer Equipment Lifecycle"
+]
+},
+{
+"page": 93,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"amount": 15.1,
+"text": "Includes increase of $15.1 million to support 911 essential infrastructure lifecycle, funded by Reserves, Tax- Supported Debt (P045_005).",
+"case": "9-1-1 Critical Infrastructure",
+"cases": [
+"9-1-1 Critical Infrastructure"
+]
+},
+{
+"page": 93,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"amount": 13.1,
+"text": "Includes increase of $13.1 million to support assessment and procurement of new equipment, funded by Reserves (A480457).",
+"case": "Peace Officer Equipment Modernization",
+"cases": [
+"Peace Officer Equipment Modernization"
+]
+},
+{
+"page": 93,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"amount": 10.0,
+"text": "Includes increase of $10.0 million to support renovations to existing and expansion to new facilities, funded by Reserves, Tax-Supported Debt (A480458).",
+"case": "Peace Officer Facility Upgrades",
+"cases": [
+"Peace Officer Facility Upgrades"
+]
+},
+{
+"page": 93,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"amount": 10.8,
+"text": "Includes increase of $10.8 million to support technology modernization for Community Standards and Public Vehicle Standards, funded by Reserves, Tax-Supported Debt (A480408).",
+"case": "Peace Officer Technology Modernization",
+"cases": [
+"Peace Officer Technology Modernization"
+]
+},
+{
+"page": 93,
+"dept": "Community Services",
+"unit": "Emergency Management & Community Safety",
+"amount": 1.8,
+"text": "Includes increase of $1.8 million to support technology for coordinated emergency response, funded by Reserves, Tax-Supported Debt (A480455).",
+"case": "Emergency Management Technology Modernization",
+"cases": [
+"Emergency Management Technology Modernization"
+]
+},
+{
+"page": 96,
+"dept": "Community Services",
+"unit": "Partnerships",
+"amount": 2.0,
+"text": "Includes increase of $2.0 million to support partner-operated facilities, funded by Reserves, Tax-Supported Debt (A482003).",
+"case": "Lifecycle and Improvements for Partner Operated Facilities",
+"cases": [
+"Lifecycle and Improvements for Partner Operated Facilities"
+]
+},
+{
+"page": 96,
+"dept": "Community Services",
+"unit": "Partnerships",
+"amount": 5.1,
+"text": "Includes increase of $5.1 million to support partner-operating facilities, funded by Reserves, Tax-Supported Debt (A482005).",
+"case": "Lifecycle and Improvements for Partner Operated Facilities",
+"cases": [
+"Lifecycle and Improvements for Partner Operated Facilities"
+]
+},
+{
+"page": 99,
+"dept": "Community Services",
+"unit": "Recreation & Social Programs",
+"amount": 24.5,
+"text": "Includes increase of $24.5 million to purchase land for new recreation facilities, funded by Developer & Other Contributions, Reserves (A446496).",
+"case": "Recreation Land Program",
+"cases": [
+"Recreation Land Program"
+]
+},
+{
+"page": 99,
+"dept": "Community Services",
+"unit": "Recreation & Social Programs",
+"amount": 8.4,
+"text": "Includes increase of $8.4 million to advance GamePLAN through data-driven capital-enabling studies and technology lifecycle, funded by Tax-Supported Debt (A446494).",
+"case": "Recreation Capital Program",
+"cases": [
+"Recreation Capital Program"
+]
+},
+{
+"page": 99,
+"dept": "Community Services",
+"unit": "Recreation & Social Programs",
+"amount": 3.1,
+"text": "Includes increase of $3.1 million to support lifecycle of equipment, funded by Reserves (A446493).",
+"case": "Recreation Machinery and Equipment",
+"cases": [
+"Recreation Machinery and Equipment"
+]
+},
+{
+"page": 99,
+"dept": "Community Services",
+"unit": "Recreation & Social Programs",
+"amount": 16.5,
+"text": "Includes increase of $16.5 million to support recreation technology, funded by Tax-Supported Debt (A446497).",
+"case": "Recreation Technology Solution",
+"cases": [
+"Recreation Technology Solution"
+]
+},
+{
+"page": 103,
+"dept": "Calgary Police Service",
+"unit": "Calgary Police Service",
+"amount": 55.2,
+"text": "Includes increase of $55.2 million to support technology systems and infrastructure, funded by Reserves, Tax- Supported Debt (P039_394).",
+"case": "Information Technology",
+"cases": [
+"Information Technology"
+]
+},
+{
+"page": 103,
+"dept": "Calgary Police Service",
+"unit": "Calgary Police Service",
+"amount": 7.5,
+"text": "Includes increase of $7.5 million to ensure equipment and tools are up to date, funded by Reserves, Tax- Supported Debt (P031_315).",
+"case": "Equipment and Tools",
+"cases": [
+"Equipment and Tools"
+]
+},
+{
+"page": 103,
+"dept": "Calgary Police Service",
+"unit": "Calgary Police Service",
+"amount": 56.1,
+"text": "Includes increase of $56.1 million to address critical and urgent maintenance needs to keep buildings safe, funded by Reserves, Tax-Supported Debt (P038_381).",
+"case": "Facility Infrastructure",
+"cases": [
+"Facility Infrastructure"
+]
+},
+{
+"page": 103,
+"dept": "Calgary Police Service",
+"unit": "Calgary Police Service",
+"amount": 73.1,
+"text": "Includes increase of $73.1 million to support fleet for workforce growth, funded by Reserves, Tax-Supported Debt (P037_370).",
+"case": "Police Vehicles",
+"cases": [
+"Police Vehicles"
+]
+},
+{
+"page": 111,
+"dept": "Civic Partners",
+"unit": "Civic Partners",
+"amount": 27.0,
+"text": "Includes increase of $27.0 million to support the construction of new libraries and revitalization of libraries, funded by Grants, Developer & Other Contributions, Tax-Supported Debt (A414095).",
+"case": "Calgary Public Library Investment Program",
+"cases": [
+"Calgary Public Library Investment Program"
+]
+},
+{
+"page": 111,
+"dept": "Civic Partners",
+"unit": "Civic Partners",
+"amount": 44.4,
+"text": "Includes increase of $44.4 million to provide matching funds to Civic Partners who operate City-owned facilities, funded by Reserves (P633_002).",
+"case": "Civic Partner Infrastructure Grant",
+"cases": [
+"Civic Partner Infrastructure Grant"
+]
+},
+{
+"page": 111,
+"dept": "Civic Partners",
+"unit": "Civic Partners",
+"amount": 48.5,
+"text": "Includes increase of $48.5 million to support annual lifecycle maintenance costs operated by legislated-bodies at City-owned facilities, funded by Reserves, Tax-Supported Debt (A414129).",
+"case": "Legislated Bodies Lifecycle Maintenance and Improvements",
+"cases": [
+"Legislated Bodies Lifecycle Maintenance and Improvements"
+]
+},
+{
+"page": 111,
+"dept": "Civic Partners",
+"unit": "Civic Partners",
+"amount": 60.0,
+"text": "Includes increase of $60.0 million to support capital investment with Civic Partners, funded by Grants, Reserves, Tax-Supported Debt (A414005).",
+"case": "Major Partners Capital Program",
+"cases": [
+"Major Partners Capital Program"
+]
+},
+{
+"page": 115,
+"dept": "Operational Services",
+"unit": null,
+"amount": 23.5,
+"text": "Includes increase of $23.5 million to invest in a comprehensive security program for industrial control systems, funded by Tax-Supported Debt (A482306).",
+"case": "Industrial Control Systems Security Enhancements",
+"cases": [
+"Industrial Control Systems Security Enhancements"
+]
+},
+{
+"page": 119,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 83.8,
+"text": "Includes increase of $83.8 million to support transit buildings maintenance and renewal, funded by Grants, Reserves (P656_04W).",
+"case": "Transit Building Lifecycle Maintenance",
+"cases": [
+"Transit Building Lifecycle Maintenance"
+]
+},
+{
+"page": 119,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 300.0,
+"text": "Includes increase of $300.0 million to procure buses, funded by Grants, Reserves (P665_02W).",
+"case": "RouteAhead Implementation Plan Bus Fleet Procurement (Primary Transit Network)",
+"cases": [
+"RouteAhead Implementation Plan Bus Fleet Procurement (Primary Transit Network)"
+]
+},
+{
+"page": 119,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 85.8,
+"text": "Includes increase of $85.8 million to support supports procurement of 60-foot buses, funded by Grants, Reserves (P665_02W).",
+"case": "60-Foot Bus Replacement Program",
+"cases": [
+"60-Foot Bus Replacement Program"
+]
+},
+{
+"page": 119,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 60.0,
+"text": "Includes increase of $60.0 million to expand bus service, funded by Grants, Reserves (P665_02W).",
+"case": "RouteAhead Implementation Plan Bus Fleet Procurement (Base Transit Network)",
+"cases": [
+"RouteAhead Implementation Plan Bus Fleet Procurement (Base Transit Network)"
+]
+},
+{
+"page": 119,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 4.0,
+"text": "Includes increase of $4.0 million to support procurement of new vehicles for Public Transit Access, funded by Grants (P665_02W).",
+"case": "Calgary Transit Access Vehicle Renewal",
+"cases": [
+"Calgary Transit Access Vehicle Renewal"
+]
+},
+{
+"page": 119,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 39.2,
+"text": "Includes increase of $39.2 million to replace aging 40-foot buses, funded by Grants, Reserves (P665_02W).",
+"case": "40-Foot Bus Replacement Program",
+"cases": [
+"40-Foot Bus Replacement Program"
+]
+},
+{
+"page": 119,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 29.4,
+"text": "Includes increase of $29.4 million to support shuttle fleet replacement, funded by Grants (P665_02W).",
+"case": "Shuttle Procurement Program",
+"cases": [
+"Shuttle Procurement Program"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 5.8,
+"text": "Includes increase of $5.8 million to support bus refurbishments, funded by Grants (P657_01W).",
+"case": "Articulated Bus Refurbishment Program",
+"cases": [
+"Articulated Bus Refurbishment Program"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 17.3,
+"text": "Includes increase of $17.3 million to support mid-life buses overhaul, funded by Grants (P657_01W).",
+"case": "Compressed Natural Gas (CNG) Bus Mid-Life Powertrain Replacement",
+"cases": [
+"Compressed Natural Gas (CNG) Bus Mid-Life Powertrain Replacement"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 27.8,
+"text": "Includes increase of $27.8 million to support phased replacement of diesel bus powertrains, funded by Grants (P657_01W).",
+"case": "Diesel Bus Powertrain Refurbishment Program",
+"cases": [
+"Diesel Bus Powertrain Refurbishment Program"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 1.8,
+"text": "Includes increase of $1.8 million to support annual replacement driver seats, funded by Grants (P657_01W).",
+"case": "Transit Driver Seat Replacement Program",
+"cases": [
+"Transit Driver Seat Replacement Program"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 13.4,
+"text": "Includes increase of $13.4 million to support Light Rail Vehicle (LRV) maintenance, funded by Grants, Reserves (P657_03W).",
+"case": "Light Rail Vehicle (LRV) Maintenance Equipment Replacement",
+"cases": [
+"Light Rail Vehicle (LRV) Maintenance Equipment Replacement"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 0.6,
+"text": "Includes increase of $0.6 million to support maintenance tools and equipment, funded by Grants, Reserves (P657_03W).",
+"case": "Bus Maintenance Tools and Equipment",
+"cases": [
+"Bus Maintenance Tools and Equipment"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 235.7,
+"text": "Includes increase of $235.7 million to support procurement of new LRVs, funded by Grants, Reserves (P664_07W).",
+"case": "Light Rail Vehicle Replacement – Series 5, 6, and 7",
+"cases": [
+"Light Rail Vehicle Replacement – Series 5, 6, and 7"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 17.7,
+"text": "Includes increase of $17.7 million to support refurbishment of LRV parts, funded by Grants (P657_02W).",
+"case": "Light Rail Vehicle Refurbishment & Bogie Overhaul",
+"cases": [
+"Light Rail Vehicle Refurbishment & Bogie Overhaul"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 46.5,
+"text": "Includes increase of $46.5 million to support Light Rail Transit infrastructure upgrades, funded by Grants, Reserves (P655_14W).",
+"case": "Light Rail Transit (LRT) Infrastructure Lifecycle Upgrades",
+"cases": [
+"Light Rail Transit (LRT) Infrastructure Lifecycle Upgrades"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 71.4,
+"text": "Includes increase of $71.4 million to support maintenance, renewal and upgrade of transit's rail system, funded by Grants, Reserves (P655_17W).",
+"case": "Rail Systems Lifecycle Upgrades",
+"cases": [
+"Rail Systems Lifecycle Upgrades"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 3.0,
+"text": "Includes increase of $3.0 million to support light rail transit worker safety, funded by Grants (P655_17W).",
+"case": "Rail Worker Safety Protection Equipment",
+"cases": [
+"Rail Worker Safety Protection Equipment"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 22.8,
+"text": "Includes increase of $22.8 million to support bus technologies, funded by Grants (P564_002).",
+"case": "Transit Tech Lifecycle: Bus Systems",
+"cases": [
+"Transit Tech Lifecycle: Bus Systems"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 12.7,
+"text": "Includes increase of $12.7 million to support payment system upgrades, funded by Grants, Reserves (P564_002).",
+"case": "Fare Technology and Payment Systems Upgrade",
+"cases": [
+"Fare Technology and Payment Systems Upgrade"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 6.9,
+"text": "Includes increase of $6.9 million to support specialized transit technology upgrades, funded by Grants (P564_002).",
+"case": "Calgary Transit Access Technology Lifecycle Upgrades",
+"cases": [
+"Calgary Transit Access Technology Lifecycle Upgrades"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 14.2,
+"text": "Includes increase of $14.2 million to support light rail vehicle technology renewals, funded by Grants (P564_002).",
+"case": "Light Rail Vehicle (LRV) Customer Technology Lifecycle Upgrades",
+"cases": [
+"Light Rail Vehicle (LRV) Customer Technology Lifecycle Upgrades"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 2.5,
+"text": "Includes increase of $2.5 million to support transit systems optimization, funded by Grants (P563_001).",
+"case": "Transit Safety & Reliability Enhancements",
+"cases": [
+"Transit Safety & Reliability Enhancements"
+]
+},
+{
+"page": 120,
+"dept": "Operational Services",
+"unit": "Calgary Transit",
+"amount": 3.6,
+"text": "Includes increase of $3.6 million to support accessibility in transit system, funded by Grants (P563_001).",
+"case": "Transit System Accessibility Enhancements",
+"cases": [
+"Transit System Accessibility Enhancements"
+]
+},
+{
+"page": 123,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 14.3,
+"text": "Includes increase of $14.3 million to support maintenance and upgrade to aging athletic parks, funded by Tax- Supported Debt (A446552).",
+"case": "Athletic Parks Lifecycle and Upgrades",
+"cases": [
+"Athletic Parks Lifecycle and Upgrades"
+]
+},
+{
+"page": 123,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 30.7,
+"text": "Includes increase of $30.7 million to support life-cycling of community operated facilities, funded by Reserves (P498_001).",
+"case": "Capital Conservation Grant (CCG) Program",
+"cases": [
+"Capital Conservation Grant (CCG) Program"
+]
+},
+{
+"page": 123,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 2.9,
+"text": "Includes increase of $2.9 million to support corporately coordinated facility operations, funded by Reserves, Tax-Supported Debt (A480753).",
+"case": "Corporate Coordinated Operations and Maintenance Program",
+"cases": [
+"Corporate Coordinated Operations and Maintenance Program"
+]
+},
+{
+"page": 123,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 4.0,
+"text": "Includes increase of $4.0 million to maintain and upgrade facility operational systems and databases, funded by Reserves, Tax-Supported Debt (A480754).",
+"case": "Facility Data and Technology Annual Investment Program",
+"cases": [
+"Facility Data and Technology Annual Investment Program"
+]
+},
+{
+"page": 123,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 15.5,
+"text": "Includes increase of $15.5 million to support demolitions of end-of-life facilities, funded by Reserves (A480787).",
+"case": "Facility Asset Sustainment Demolitions Annual Investment Program",
+"cases": [
+"Facility Asset Sustainment Demolitions Annual Investment Program"
+]
+},
+{
+"page": 123,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 3.4,
+"text": "Includes increase of $3.4 million to support facilities resiliency, funded by Tax-Supported Debt (A480775).",
+"case": "Facility Energy Management Annual Investment Program",
+"cases": [
+"Facility Energy Management Annual Investment Program"
+]
+},
+{
+"page": 123,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 275.9,
+"text": "Includes increase of $275.9 million to support facility asset maintenance and enhancements, funded by Reserves (A480750).",
+"case": "Facility Asset Sustainment Annual Investment Program",
+"cases": [
+"Facility Asset Sustainment Annual Investment Program"
+]
+},
+{
+"page": 123,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 81.0,
+"text": "Includes increase of $81.0 million to support major upgrades and renovations to the Municipal Complex, funded by Tax-Supported Debt (A480789).",
+"case": "Municipal Complex Upgrades",
+"cases": [
+"Municipal Complex Upgrades"
+]
+},
+{
+"page": 123,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 46.6,
+"text": "Includes increase of $46.6 million to support operations workplace centre to accommodate rapid staff growth, funded by Tax-Supported Debt (A480792).",
+"case": "Operations Workplace Centres Program",
+"cases": [
+"Operations Workplace Centres Program"
+]
+},
+{
+"page": 124,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 4.0,
+"text": "Includes increase of $4.0 million to support Plus 15 bridges, funded by Tax-Supported Debt (A481350).",
+"case": "Plus 15 Capital Investment",
+"cases": [
+"Plus 15 Capital Investment"
+]
+},
+{
+"page": 124,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 1.2,
+"text": "Includes increase of $1.2 million to address failing facade on the historic Public Building, funded by Reserves (A480752).",
+"case": "Public Building Exterior Inspections",
+"cases": [
+"Public Building Exterior Inspections"
+]
+},
+{
+"page": 124,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 0.5,
+"text": "Includes increase of $0.5 million to support record management needs, funded by Reserves, Tax-Supported Debt (A480790).",
+"case": "Records Repository",
+"cases": [
+"Records Repository"
+]
+},
+{
+"page": 124,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 1.2,
+"text": "Includes increase of $1.2 million to support workplace emergency preparedness, funded by Reserves (P779_729).",
+"case": "Workplace Continuity Management",
+"cases": [
+"Workplace Continuity Management"
+]
+},
+{
+"page": 124,
+"dept": "Operational Services",
+"unit": "Facilities",
+"amount": 37.7,
+"text": "Includes increase of $37.7 million to support workplace renovations, funded by Reserves (A480777).",
+"case": "Workplace Planning Sustainment Annual Investment Program",
+"cases": [
+"Workplace Planning Sustainment Annual Investment Program"
+]
+},
+{
+"page": 127,
+"dept": "Operational Services",
+"unit": "Fleet & Inventory",
+"amount": 14.5,
+"text": "Includes increase of $14.5 million to replace aging legacy systems, funded by Reserves, Tax-Supported Debt (A480800).",
+"case": "Technology Improvements",
+"cases": [
+"Technology Improvements"
+]
+},
+{
+"page": 127,
+"dept": "Operational Services",
+"unit": "Fleet & Inventory",
+"amount": 18.7,
+"text": "Includes increase of $18.7 million to upgrade Fleet & inventory facilities to address increasing demand and aging assets, funded by Reserves (A480810).",
+"case": "Facilities & Equipment Lifecycle",
+"cases": [
+"Facilities & Equipment Lifecycle"
+]
+},
+{
+"page": 127,
+"dept": "Operational Services",
+"unit": "Fleet & Inventory",
+"amount": 12.2,
+"text": "Includes increase of $12.2 million to support fuel infrastructure and system upgrades funded by Reserves, Tax- Supported Debt (P811_003).",
+"case": "Fuel Infrastructure and System Upgrades",
+"cases": [
+"Fuel Infrastructure and System Upgrades"
+]
+},
+{
+"page": 127,
+"dept": "Operational Services",
+"unit": "Fleet & Inventory",
+"amount": 3.9,
+"text": "Includes increase of $3.9 million to support fleet vehicle diversification, funded by Tax-Supported Debt (A414470).",
+"case": "Fleet Fuel Diversification Program",
+"cases": [
+"Fleet Fuel Diversification Program"
+]
+},
+{
+"page": 127,
+"dept": "Operational Services",
+"unit": "Fleet & Inventory",
+"amount": 1.2,
+"text": "Includes increase of $1.2 million to support ongoing maintenance of inventory management systems, funded by Reserves, Tax-Supported Debt (A415001).",
+"case": "Inventory Systems Improvements",
+"cases": [
+"Inventory Systems Improvements"
+]
+},
+{
+"page": 127,
+"dept": "Operational Services",
+"unit": "Fleet & Inventory",
+"amount": 144.1,
+"text": "Includes increase of $144.1 million for new vehicles and equipment during a significant period of population growth, funded by Self-Supported Debt (P871_001).",
+"case": "Vehicle & Equipment Growth",
+"cases": [
+"Vehicle & Equipment Growth"
+]
+},
+{
+"page": 127,
+"dept": "Operational Services",
+"unit": "Fleet & Inventory",
+"amount": 408.4,
+"text": "Includes increase of $408.4 million to lifecycle vehicles and equipment during a significant period of population growth, funded by Self-Supported Debt (P871_000).",
+"case": "Vehicle & Equipment Replacement",
+"cases": [
+"Vehicle & Equipment Replacement"
+]
+},
+{
+"page": 127,
+"dept": "Operational Services",
+"unit": "Fleet & Inventory",
+"amount": 7.1,
+"text": "Includes increase of $7.1 million to support warehouse facilities lifecycle, funded by Reserves, Tax-Supported Debt (P736_002).",
+"case": "Warehouse Facilities",
+"cases": [
+"Warehouse Facilities"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 4.9,
+"text": "Includes increase of $4.9 million to eliminate physical gaps and retrofits accessibility features across the municipal right-of-way, funded by Grants, Tax-Supported Debt (A481360).",
+"case": "Missing Sidewalks and Accessibility Improvements",
+"cases": [
+"Missing Sidewalks and Accessibility Improvements"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 29.4,
+"text": "Includes increase of $29.4 million to support replacement of deteriorated concrete infrastructure, including sidewalks, curbs, and gutters, funded by Grants, Reserves, Tax-Supported Debt (A481354).",
+"case": "Concrete Rehabilitation",
+"cases": [
+"Concrete Rehabilitation"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 43.4,
+"text": "Includes increase of $43.4 million to fund the annual construction of new traffic signals, funded by Developer & Other Contributions, Tax-Supported Debt (A481352).",
+"case": "New Levy Funded Traffic Signals / Development Infrastructure - Arterial Development",
+"cases": [
+"New Levy Funded Traffic Signals / Development Infrastructure - Arterial Development"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 0.8,
+"text": "Includes increase of $0.8 million to reconstruct and maintain the municipal network of roadside ditches, funded by Reserves, Tax-Supported Debt (A432411).",
+"case": "Ditch Reconstruction",
+"cases": [
+"Ditch Reconstruction"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 6.0,
+"text": "Includes increase of $6.0 million to support mandatory replacement of core Mobility software systems, funded by Reserves, Tax-Supported Debt (P128_135).",
+"case": "Technology Improvements",
+"cases": [
+"Technology Improvements"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 1.0,
+"text": "Includes increase of $1.0 million to support targeted lifecycle of gravel roads and alleys, funded by Reserves, Tax-Supported Debt (A481364).",
+"case": "Gravel Road and Alley Renewal",
+"cases": [
+"Gravel Road and Alley Renewal"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 6.2,
+"text": "Includes increase of $6.2 million for required structural improvement and infrastructure replacements across Mobility facilities, funded by Grants, Reserves, Tax-Supported Debt (A481357).",
+"case": "Mobility Facilities and Depots",
+"cases": [
+"Mobility Facilities and Depots"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 9.8,
+"text": "Includes increase of $9.8 million to support lifecycle replacement of The City's mobility network infrastructure, funded by Grants, Tax-Supported Debt (A481359).",
+"case": "Mobility Infrastructure Lifecycle",
+"cases": [
+"Mobility Infrastructure Lifecycle"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 9.1,
+"text": "Includes increase of $9.1 million to support citywide installation of new traffic signals, funded by Grants, Reserves, Tax-Supported Debt (P127_130).",
+"case": "New Traffic Signals and Pedestrian Signals",
+"cases": [
+"New Traffic Signals and Pedestrian Signals"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 8.0,
+"text": "Includes increase of $8.0 million to expand the Traffic Management Centre's (TMC) deployment, funded by Tax- Supported Debt (A481361).",
+"case": "Next Generation Mobility / Intelligent Transportation Systems (ITS)",
+"cases": [
+"Next Generation Mobility / Intelligent Transportation Systems (ITS)"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 14.8,
+"text": "Includes increase of $14.8 million to support traffic and signal timing optimization, funded by Grants, Tax- Supported Debt (A481355).",
+"case": "Operational Improvements and Congestion Management",
+"cases": [
+"Operational Improvements and Congestion Management"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 55.7,
+"text": "Includes increase of $55.7 million to support rehabilitation and modernization of parking facilities, funded by Reserves (A426956).",
+"case": "Calgary Parking Facilities",
+"cases": [
+"Calgary Parking Facilities"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 15.3,
+"text": "Includes increase of $15.3 million to modernize the ParkPlus platform and other core systems to support parking operations and services, funded by Reserves (A426957).",
+"case": "Calgary Parking Technology",
+"cases": [
+"Calgary Parking Technology"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 3.7,
+"text": "Includes increase of $3.7 million to fund the construction of new pathways and the conversion of existing trails to complete critical links within Calgary's pedestrian and cycling network, funded by Grants, Tax-Supported Debt (P503_933).",
+"case": "Missing Pathways and Trail Conversions Program",
+"cases": [
+"Missing Pathways and Trail Conversions Program"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 7.7,
+"text": "Includes increase of $7.7 million to support structural upgrades and rehabilitations on deteriorating municipal pathways and trails, funded by Grants, Tax-Supported Debt (P503_933).",
+"case": "Pathways and Trails Lifecycle",
+"cases": [
+"Pathways and Trails Lifecycle"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 420.2,
+"text": "Includes increase of $420.2 million to support pavement rehabilitation, funded by Grants, Reserves, Tax- Supported Debt (P128_132).",
+"case": "Pavement Rehabilitation Program",
+"cases": [
+"Pavement Rehabilitation Program"
+]
+},
+{
+"page": 131,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 4.7,
+"text": "Includes increase of $4.7 million to fund lifecycle replacements and mechanical upgrades for the City's Asphalt Plant and Crusher Plant, funded by Reserves, Tax-Supported Debt (P128_136).",
+"case": "Plants Capital",
+"cases": [
+"Plants Capital"
+]
+},
+{
+"page": 132,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 37.1,
+"text": "Includes increase of $37.1 million to fund construction replacing the Manchester Asphalt Plant, funded by Reserves, Tax-Supported Debt (P128_136).",
+"case": "Manchester Asphalt Plant Lifecycle Replacement",
+"cases": [
+"Manchester Asphalt Plant Lifecycle Replacement"
+]
+},
+{
+"page": 132,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 4.1,
+"text": "Includes increase of $4.1 million to support engineering modifications to railway crossings, funded by Grants, Tax-Supported Debt (P133_001).",
+"case": "Railway Crossings",
+"cases": [
+"Railway Crossings"
+]
+},
+{
+"page": 132,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 5.4,
+"text": "Includes increase of $5.4 million to support structural upgrades to under-designed rural and gravel roads, funded by Grants, Reserves, Tax-Supported Debt (A481365).",
+"case": "Road Upgrading Program",
+"cases": [
+"Road Upgrading Program"
+]
+},
+{
+"page": 132,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 3.1,
+"text": "Includes increase of $3.1 million to implement the installation and lifecycle replacement of crash attenuation infrastructure, funded by Reserves, Tax-Supported Debt (A481371).",
+"case": "Roadside Safety Barrier Program",
+"cases": [
+"Roadside Safety Barrier Program"
+]
+},
+{
+"page": 132,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 93.6,
+"text": "Includes increase of $93.6 million to support an annual safety program that delivers physical roadway retrofits and geometric modifications citywide, funded by Grants, Reserves, Tax-Supported Debt (P127_141).",
+"case": "Mobility Safety & Speed Management Improvements Program",
+"cases": [
+"Mobility Safety & Speed Management Improvements Program"
+]
+},
+{
+"page": 132,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 20.0,
+"text": "Includes increase of $20.0 million for construction of the new Shepard Snow Storage Site to replace the Highfield Snow Storage facility, funded by Tax-Supported Debt (A481370).",
+"case": "Shepard Snow Storage Site",
+"cases": [
+"Shepard Snow Storage Site"
+]
+},
+{
+"page": 132,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 12.0,
+"text": "Includes increase of $12.0 million to modernize the communication networks linking the Traffic Management Centre (TMC), funded by Grants, Tax-Supported Debt (A481356).",
+"case": "Signal Communications",
+"cases": [
+"Signal Communications"
+]
+},
+{
+"page": 132,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 42.6,
+"text": "Includes increase of $42.6 million to upgrade and replace aging street lighting infrastructure, funded by Reserves, Tax-Supported Debt (P128_100).",
+"case": "Street Light Lifecycle and System Upgrades",
+"cases": [
+"Street Light Lifecycle and System Upgrades"
+]
+},
+{
+"page": 132,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 29.0,
+"text": "Includes increase of $29.0 million to support lifecycle replacement of the municipality's aging traffic and pedestrian signal network assets, funded by Reserves, Tax-Supported Debt (P128_130).",
+"case": "Traffic and Pedestrian Signal Lifecycle Program",
+"cases": [
+"Traffic and Pedestrian Signal Lifecycle Program"
+]
+},
+{
+"page": 132,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 25.0,
+"text": "Includes increase of $25.0 million for replacement of high-risk task relays in ENMAX padmount transformers, funded by Reserves, Tax-Supported Debt (A481362).",
+"case": "Transformer Relay Safety Replacement - High Risk Task Program",
+"cases": [
+"Transformer Relay Safety Replacement - High Risk Task Program"
+]
+},
+{
+"page": 132,
+"dept": "Operational Services",
+"unit": "Mobility",
+"amount": 2.2,
+"text": "Includes increase of $2.2 million to replace and purchase new fleet to support parking, funded by Reserves (A426955).",
+"case": "Calgary Parking Fleet",
+"cases": [
+"Calgary Parking Fleet"
+]
+},
+{
+"page": 135,
+"dept": "Operational Services",
+"unit": "Parks & Open Spaces",
+"amount": 1.6,
+"text": "Includes increase of $1.6 million to support development of new and existing cemeteries, funded by Reserves, Tax-Supported Debt (P504_632).",
+"case": "Cemetery Upgrades",
+"cases": [
+"Cemetery Upgrades"
+]
+},
+{
+"page": 135,
+"dept": "Operational Services",
+"unit": "Parks & Open Spaces",
+"amount": 4.6,
+"text": "Includes increase of $4.6 million to maintain and replace aging City-operating golf courses, funded by Tax- Supported Debt (P505_643).",
+"case": "Golf Course Lifecycle",
+"cases": [
+"Golf Course Lifecycle"
+]
+},
+{
+"page": 135,
+"dept": "Operational Services",
+"unit": "Parks & Open Spaces",
+"amount": 40.0,
+"text": "Includes increase of $40.0 million to support land acquisition, funded by Reserves (A423350).",
+"case": "Land Acquisition Joint Use Coordinating Committee",
+"cases": [
+"Land Acquisition Joint Use Coordinating Committee"
+]
+},
+{
+"page": 135,
+"dept": "Operational Services",
+"unit": "Parks & Open Spaces",
+"amount": 3.2,
+"text": "Includes increase of $3.2 million to replace and upgrade parks technology, funded by Tax-Supported Debt (A420150).",
+"case": "Parks Technology AIP",
+"cases": [
+"Parks Technology AIP"
+]
+},
+{
+"page": 135,
+"dept": "Operational Services",
+"unit": "Parks & Open Spaces",
+"amount": 153.5,
+"text": "Includes increase of $153.5 million to support ongoing repairs and replacements of park assets, funded by Reserves, Tax-Supported Debt (A420185).",
+"case": "Park Infrastructure Lifecycle",
+"cases": [
+"Park Infrastructure Lifecycle"
+]
+},
+{
+"page": 135,
+"dept": "Operational Services",
+"unit": "Parks & Open Spaces",
+"amount": 54.4,
+"text": "Includes increase of $54.4 million to support tree replacement, funded by Reserves, Tax-Supported Debt (P502_028).",
+"case": "Urban Forestry - Lifecycle",
+"cases": [
+"Urban Forestry - Lifecycle"
+]
+},
+{
+"page": 135,
+"dept": "Operational Services",
+"unit": "Parks & Open Spaces",
+"amount": 18.9,
+"text": "Includes increase of $18.9 million to grow Calgary's urban forest, funded by Reserves, Tax-Supported Debt (P502_026).",
+"case": "Urban Forestry - MDP Target",
+"cases": [
+"Urban Forestry - MDP Target"
+]
+},
+{
+"page": 146,
+"dept": "Infrastructure Services",
+"unit": "Capital Planning & Business Services",
+"amount": 1.4,
+"text": "Includes increase of $1.4 million to support infrastructure asset management tool, funded by Reserves (A482151).",
+"case": "Better Value for City Assets (BVCA) Framework",
+"cases": [
+"Better Value for City Assets (BVCA) Framework"
+]
+},
+{
+"page": 146,
+"dept": "Infrastructure Services",
+"unit": "Capital Planning & Business Services",
+"amount": 10.3,
+"text": "Includes increase of $10.3 million to support technology solution for infrastructure asset management, funded by Tax-Supported Debt (A480706).",
+"case": "Corporate Asset Management Technology",
+"cases": [
+"Corporate Asset Management Technology"
+]
+},
+{
+"page": 146,
+"dept": "Infrastructure Services",
+"unit": "Capital Planning & Business Services",
+"amount": 9.6,
+"text": "Includes increase of $9.6 million to support building condition assessment program and enhanced inspection program, funded by Reserves (A482155).",
+"case": "Facility Inspections Programs",
+"cases": [
+"Facility Inspections Programs"
+]
+},
+{
+"page": 146,
+"dept": "Infrastructure Services",
+"unit": "Capital Planning & Business Services",
+"amount": 7.2,
+"text": "Includes increase of $7.2 million to modernize and sustain the City’s core engineering, Computer Aided Design (CAD), Geographic Information System (GIS), and data platforms that support infrastructure planning, design, construction, and operations, funded by Tax-Supported Debt (A480708).",
+"case": "Engineering Platforms Modernization and Sustainment Program",
+"cases": [
+"Engineering Platforms Modernization and Sustainment Program"
+]
+},
+{
+"page": 146,
+"dept": "Infrastructure Services",
+"unit": "Capital Planning & Business Services",
+"amount": 5.5,
+"text": "Includes increase of $5.5 million to support proactive inspection, assessment and resolution of high-risks for City facilities, funded by Reserves, Tax-Supported Debt (A482157).",
+"case": "Critical Infrastructure Annual Investment Program",
+"cases": [
+"Critical Infrastructure Annual Investment Program"
+]
+},
+{
+"page": 146,
+"dept": "Infrastructure Services",
+"unit": "Capital Planning & Business Services",
+"amount": 3.5,
+"text": "Includes increase of $3.5 million to support major mobility assets, funded by Reserves (A482109).",
+"case": "Major Mobility Planning",
+"cases": [
+"Major Mobility Planning"
+]
+},
+{
+"page": 146,
+"dept": "Infrastructure Services",
+"unit": "Capital Planning & Business Services",
+"amount": 1.4,
+"text": "Includes increase of $1.4 million to support Plus 15 bridges, funded by Reserves (A482158).",
+"case": "Plus 15 Operating & Building Condition Assessments",
+"cases": [
+"Plus 15 Operating & Building Condition Assessments"
+]
+},
+{
+"page": 146,
+"dept": "Infrastructure Services",
+"unit": "Capital Planning & Business Services",
+"amount": 10.3,
+"text": "Includes increase of $10.3 million to provide enterprise technology, data, governance, and project management capabilities, funded by Tax-Supported Debt (A480705).",
+"case": "Project Management and Technology",
+"cases": [
+"Project Management and Technology"
+]
+},
+{
+"page": 146,
+"dept": "Infrastructure Services",
+"unit": "Capital Planning & Business Services",
+"amount": 2.4,
+"text": "Includes increase of $2.4 million to support survey control networks, funded by Tax-Supported Debt (A480702).",
+"case": "Survey Control Program",
+"cases": [
+"Survey Control Program"
+]
+},
+{
+"page": 151,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"amount": 16.6,
+"text": "Includes increase of $16.6 million to refresh previous functional plans to progress the functional planning of Green Line North and South future extensions, funded by Grants, Tax-Supported Debt (A482168).",
+"case": "Advance Green Line Project Development (SE Extension to Seton and advance North Corridor)",
+"cases": [
+"Advance Green Line Project Development (SE Extension to Seton and advance North Corridor)"
+]
+},
+{
+"page": 151,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"amount": 8.0,
+"text": "Includes increase of $8.0 million to prioritize and develop designs for Calgary citywide pathway network, funded by Reserves, Tax-Supported Debt (A482161).",
+"case": "Calgary Pathway Program Design Development",
+"cases": [
+"Calgary Pathway Program Design Development"
+]
+},
+{
+"page": 151,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"amount": 175.0,
+"text": "Includes increase of $175.0 million to support net new and major community focused and emergency services facility upgrades, funded by Grants, Tax-Supported Debt (A482165).",
+"case": "Community Facilities Portfolio Program",
+"cases": [
+"Community Facilities Portfolio Program"
+]
+},
+{
+"page": 151,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"amount": 20.0,
+"text": "Includes increase of $20.0 million to support community spaces, funded by Tax-Supported Debt (A482163).",
+"case": "Community Spaces Investment Program (CSIP)",
+"cases": [
+"Community Spaces Investment Program (CSIP)"
+]
+},
+{
+"page": 151,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"amount": 59.4,
+"text": "Includes increase of $59.4 million for Stage 1 and 2 pre-planning and feasibility work, funded by Reserves, Tax- Supported Debt (A480761).",
+"case": "Facility Planning Project Development",
+"cases": [
+"Facility Planning Project Development"
+]
+},
+{
+"page": 151,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"amount": 19.5,
+"text": "Includes increase of $19.5 million to enable timely acquisition of land, funded by Reserves (A482167).",
+"case": "Land Acquisition for Facilities Program",
+"cases": [
+"Land Acquisition for Facilities Program"
+]
+},
+{
+"page": 151,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"amount": 13.3,
+"text": "Includes increase of $13.3 million to initiate and support long-term transportation planning exercises, funded by Reserves, Tax-Supported Debt (A482159).",
+"case": "Mobility Functional Planning Studies Program",
+"cases": [
+"Mobility Functional Planning Studies Program"
+]
+},
+{
+"page": 151,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"amount": 188.7,
+"text": "Includes increase of $188.7 million for net new and major operational facility upgrades, funded by Grants, Tax- Supported Debt (A482164).",
+"case": "Operations Facilities Portfolio Program",
+"cases": [
+"Operations Facilities Portfolio Program"
+]
+},
+{
+"page": 151,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"amount": 9.8,
+"text": "Includes increase of $9.8 million to support early capital planning for parks, funded by Reserves, Tax-Supported Debt (A482160).",
+"case": "Parks Project Development Program",
+"cases": [
+"Parks Project Development Program"
+]
+},
+{
+"page": 151,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"amount": 15.0,
+"text": "Includes increase of $15.0 million to renovate the existing Portland animal shelter, funded by Grants, Tax- Supported Debt (A482166).",
+"case": "Portland Animal Shelter",
+"cases": [
+"Portland Animal Shelter"
+]
+},
+{
+"page": 151,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"amount": 21.4,
+"text": "Includes increase of $21.4 million to support emergency services infrastructure, funded by Grants, Reserves (A482170).",
+"case": "Prairie Economic Gateway - Emergency Response Needs",
+"cases": [
+"Prairie Economic Gateway - Emergency Response Needs"
+]
+},
+{
+"page": 152,
+"dept": "Infrastructure Services",
+"unit": "Project Development",
+"amount": 36.5,
+"text": "Includes increase of $36.5 million for technical studies required for future transit functional planning projects, funded by Reserves (A482162).",
+"case": "Transit Functional Planning Studies Fund",
+"cases": [
+"Transit Functional Planning Studies Fund"
+]
+},
+{
+"page": 156,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 20.8,
+"text": "Includes increase of $20.8 million to fund 12 Avenue SE improvements, funded by Tax-Supported Debt (A446563).",
+"case": "12 Ave SE Redevelopment Plan supporting the Event Centre",
+"cases": [
+"12 Ave SE Redevelopment Plan supporting the Event Centre"
+]
+},
+{
+"page": 156,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 141.9,
+"text": "Includes increase of $141.9 million to deliver a grade-separated interchange at Macleod Trail and 194 Avenue South, funded by Developer & Other Contributions (A481405).",
+"case": "194 Avenue S and Macleod Trail Interchange",
+"cases": [
+"194 Avenue S and Macleod Trail Interchange"
+]
+},
+{
+"page": 156,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 13.2,
+"text": "Includes increase of $13.2 million to support the build-out of Calgary’s Pathway Network, closing gaps to schools, parks and along multi-community corridors, funded by Tax-Supported Debt (A446454).",
+"case": "Calgary Pathway Program",
+"cases": [
+"Calgary Pathway Program"
+]
+},
+{
+"page": 156,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 27.1,
+"text": "Includes increase of $27.1 million to support airport trail widening, funded by Developer & Other Contributions, Reserves, Tax-Supported Debt (P859_001).",
+"case": "Airport Trail Widening (60 St to 68 St NE)",
+"cases": [
+"Airport Trail Widening (60 St to 68 St NE)"
+]
+},
+{
+"page": 156,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 1.7,
+"text": "Includes increase of $1.7 million to support Blue Line Light Rail Transit, funded by Tax-Supported Debt (A446554).",
+"case": "Airport Transit Connector: East Leg (Blue Line to Airport)",
+"cases": [
+"Airport Transit Connector: East Leg (Blue Line to Airport)"
+]
+},
+{
+"page": 156,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 71.4,
+"text": "Includes increase of $71.4 million to support Blue Line Light Rail Transit, funded by Grants, Reserves, Tax- Supported Debt (A446555).",
+"case": "Blue Line Light Rail Transit (LRT) Extension: Saddletown to 88 Ave NE",
+"cases": [
+"Blue Line Light Rail Transit (LRT) Extension: Saddletown to 88 Ave NE"
+]
+},
+{
+"page": 156,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 178.1,
+"text": "Includes increase of $178.1 million to support large-scale structural rehabilitation and preservation of major bridges, funded by Grants, Developer & Other Contributions, Tax-Supported Debt (P128_885).",
+"case": "Bridge Rehab and Protection",
+"cases": [
+"Bridge Rehab and Protection"
+]
+},
+{
+"page": 156,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 14.6,
+"text": "Includes increase of $14.6 million to support pathway network expansion, funded by Tax-Supported Debt (A446601).",
+"case": "Build Back Better - Pathways & Repaving",
+"cases": [
+"Build Back Better - Pathways & Repaving"
+]
+},
+{
+"page": 156,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 20.1,
+"text": "Includes increase of $20.1 million to support cemeteries design and development, funded by Tax-Supported Debt (P504_631).",
+"case": "Cemetery Development",
+"cases": [
+"Cemetery Development"
+]
+},
+{
+"page": 156,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 70.0,
+"text": "Includes increase of $70.0 million to support the City’s portion of the new Foothills Fieldhouse, funded by Reserves (A447999).",
+"case": "GamePLAN – Wave 1 Projects",
+"cases": [
+"GamePLAN – Wave 1 Projects"
+]
+},
+{
+"page": 156,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 1.2,
+"text": "Includes increase of $1.2 million to address mobility network gaps, funded by Developer & Other Contributions (A446453).",
+"case": "Mobility Network Gaps",
+"cases": [
+"Mobility Network Gaps"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 31.4,
+"text": "Includes increase of $31.4 million to advance priority downtown streetscape and public realm improvements, funded by Developer & Other Contributions, Grants, Tax-Supported Debt (P616_000).",
+"case": "Downtown Streetscape and Public Realm Program",
+"cases": [
+"Downtown Streetscape and Public Realm Program"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 185.0,
+"text": "Includes increase of $185.0 million to Forest Lawn Civic Centre - rebuilding and upgrading Bob Bahan Aquatic facility, funded by Reserves, Grants, Tax-supported Debt (A446570).",
+"case": "GamePLAN – Wave 1 Projects",
+"cases": [
+"GamePLAN – Wave 1 Projects"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 3.1,
+"text": "Includes increase of $3.1 million to fund deterrents such as fencing and fire-resistant treatments at bridge sites prone to illicit encampments, funded by Reserves, Tax-Supported Debt (A446568).",
+"case": "Encampment Fire Protection – Bridge Infrastructure",
+"cases": [
+"Encampment Fire Protection – Bridge Infrastructure"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 12.0,
+"text": "Includes increase of $12.0 million to support strategic land acquisition, funded by Reserves (P221_000).",
+"case": "Future Land Acquisition Program",
+"cases": [
+"Future Land Acquisition Program"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 28.9,
+"text": "Includes increase of $28.9 million to support the new Kingsland Athletic Park and the new Belmont Athletic Park, funded by Reserves, Grants, Tax-supported Debt (A446561).",
+"case": "GamePLAN – Wave 1 Projects",
+"cases": [
+"GamePLAN – Wave 1 Projects"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 8.4,
+"text": "Includes increase of $8.4 million to support design of a half interchange to connect the north and south cells of the West View Area Structure Plan, funded by Developer & Other Contributions, Tax-Supported Debt (A446565).",
+"case": "Highway 1 and 133 Street NW Half Interchange",
+"cases": [
+"Highway 1 and 133 Street NW Half Interchange"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 3.7,
+"text": "Includes increase of $3.7 million to support community amenities, sidewalk and pathway upgrades and park spaces improvement, funded by Tax-Supported Debt (A446455).",
+"case": "Local Area Investment Fund",
+"cases": [
+"Local Area Investment Fund"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 25.1,
+"text": "Includes increase of $25.1 million to support corridor improvements of Calgary's identified main streets, funded by Developer & Other Contributions, Grants, Tax-Supported Debt (P612_000).",
+"case": "Main Streets Program Enhancements",
+"cases": [
+"Main Streets Program Enhancements"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 44.3,
+"text": "Includes increase of $44.3 million to support full-depth reconstruction of roadway corridors experiencing structural failures, funded by Developer & Other Contributions, Grants, Tax-Supported Debt (P854_000).",
+"case": "Major Road Reconstruction",
+"cases": [
+"Major Road Reconstruction"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 80.4,
+"text": "Includes increase of $80.4 million to support max Green / North Central Bus Rapid Transit, funded by Developer & Other Contributions, Grants, Tax-Supported Debt (A446556).",
+"case": "MAX Green Bus Rapid Transit (BRT) / North Central BRT / Max 301 North Improvements",
+"cases": [
+"MAX Green Bus Rapid Transit (BRT) / North Central BRT / Max 301 North Improvements"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 10.2,
+"text": "Includes increase of $10.2 million to support the construction and upgrade of noise barriers, funded by Developer & Other Contributions, Tax-Supported Debt (P202_000).",
+"case": "Noise Attenuation Retrofit Program",
+"cases": [
+"Noise Attenuation Retrofit Program"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 44.8,
+"text": "Includes increase of $44.8 million to upgrade and redevelopment of existing parks, funded by Tax-Supported Debt (P500_006).",
+"case": "Park Delivery 2 - Upgrade Existing Regional Parks",
+"cases": [
+"Park Delivery 2 - Upgrade Existing Regional Parks"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 31.1,
+"text": "Includes increase of $31.1 million to support development and acquisition of new regional parks and major green spaces, funded by Tax-Supported Debt (P500_004).",
+"case": "Park Delivery 1 - Development of New Regional Parks",
+"cases": [
+"Park Delivery 1 - Development of New Regional Parks"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 15.0,
+"text": "Includes increase of $15.0 million to support ecological networks, supporting biodiversity, ecosystems and diverse species, funded by Reserves, Tax-Supported Debt (P500_008).",
+"case": "Habitat Restoration",
+"cases": [
+"Habitat Restoration"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 55.1,
+"text": "Includes increase of $55.1 million to support the plan, design and delivery of various park improvements, funded by Reserves, Tax-Supported Debt (A446600).",
+"case": "Parks and Playgrounds Amenities (PAPA)",
+"cases": [
+"Parks and Playgrounds Amenities (PAPA)"
+]
+},
+{
+"page": 157,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 4.3,
+"text": "Includes increase of $4.3 million to support structural repair and lifecycle rehabilitation of aging park transportation structure infrastructure, funded by Grants, Reserves, Tax-Supported Debt (A446567).",
+"case": "Parks Bridge Structure Capital Rehabilitation Program",
+"cases": [
+"Parks Bridge Structure Capital Rehabilitation Program"
+]
+},
+{
+"page": 158,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 33.9,
+"text": "Includes increase of $33.9 million to support major structural rehabilitation and lifecycle replacement of aging pedestrian and cyclist bridges, funded by Grants, Tax-Supported Debt (A446566).",
+"case": "Pedestrian Bridge Lifecycle Program",
+"cases": [
+"Pedestrian Bridge Lifecycle Program"
+]
+},
+{
+"page": 158,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 0.8,
+"text": "Includes increase of $0.8 million to fund engineering consulting services for new pedestrian bridges in areas with high demand for active transportation, funded by Grants, Reserves, Tax-Supported Debt (P223_000).",
+"case": "New Pedestrian Bridge Program",
+"cases": [
+"New Pedestrian Bridge Program"
+]
+},
+{
+"page": 158,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 2.0,
+"text": "Includes increase of $2.0 million to support construction of Bridgeland Pedestrian Bridge, funded by Developer & Other Contributions (P223_000).",
+"case": "Pedestrian Bridge Lifecycle Program",
+"cases": [
+"Pedestrian Bridge Lifecycle Program"
+]
+},
+{
+"page": 158,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 74.4,
+"text": "Includes increase of $74.4 million to support the widening of Peigan Trail, funded by Developer & Other Contributions, Tax-Supported Debt (A446458).",
+"case": "Peigan Trail Widening (Barlow Trail to Stoney Trail SE)",
+"cases": [
+"Peigan Trail Widening (Barlow Trail to Stoney Trail SE)"
+]
+},
+{
+"page": 158,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 223.1,
+"text": "Includes increase of $223.1 million to support Prairie Economic Gateway, funded by Developer & Other Contributions, Grants, Reserves (A446562).",
+"case": "Prairie Economic Gateway – 114 Avenue SE Grade Separation at Canadian Pacific Kansas City (CPKC)",
+"cases": [
+"Prairie Economic Gateway – 114 Avenue SE Grade Separation at Canadian Pacific Kansas City (CPKC)",
+"Prairie Economic Gateway – Primary East-West Link via 114 AV SE: Canadian Pacific Kansas City (CPKC) Rail Grade Separation to 116 ST SE",
+"Prairie Economic Gateway – Missing Link between 114 Avenue SE CPKC Rail Grade Separation and Stoney Trail",
+"Prairie Economic Gateway – Glenmore Trail East – Widening from 84 Street SE to 116 Street (Stoney Trail to Rainbow Road)",
+"Prairie Economic Gateway – Secondary East-West Link via Glenmore Trail",
+"Prairie Economic Gateway – Primary East-West Link via 114 Avenue",
+"Prairie Economic Gateway – Missing Link between 114 Av & Glenmore Trail",
+"Prairie Economic Gateway – Missing Interchange at Glenmore and Range Road 283"
+]
+},
+{
+"page": 158,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 10.7,
+"text": "Includes increase of $10.7 million to support technical design and physical site-readiness, funded by Grants, Tax-Supported Debt (P832_001).",
+"case": "Detailed Design & Enabling Works Program",
+"cases": [
+"Detailed Design & Enabling Works Program"
+]
+},
+{
+"page": 158,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 16.7,
+"text": "Includes increase of $16.7 million to support enhancement of public spaces, pedestrian infrastructure, open space upgrades, and community facilities, funded by Reserves, Developer & Other Contributions, Tax- Supported Debt (A446456).",
+"case": "Citywide Growth Strategy – Established Area Public Realm Enhancements",
+"cases": [
+"Citywide Growth Strategy – Established Area Public Realm Enhancements"
+]
+},
+{
+"page": 158,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 6.4,
+"text": "Includes increase of $6.4 million to support the city-wide replacement of retaining walls, funded by Reserves, Tax-Supported Debt (A446557).",
+"case": "Retaining Wall Replacement Program",
+"cases": [
+"Retaining Wall Replacement Program"
+]
+},
+{
+"page": 158,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 2.1,
+"text": "Includes increase of $2.1 million to support the complete replacement of the decking material on the recently constructed Rocky Ridge NW boardwalk, funded by Tax-Supported Debt (A446569).",
+"case": "Rocky Ridge Boardwalk Decking Replacement",
+"cases": [
+"Rocky Ridge Boardwalk Decking Replacement"
+]
+},
+{
+"page": 158,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 63.2,
+"text": "Includes increase of $63.2 million to support stabilization and continuous monitoring of degraded hillside across the municipality, funded by Reserves, Tax-Supported Debt (P129_145).",
+"case": "Hillsides Program – Slope Remediation",
+"cases": [
+"Hillsides Program – Slope Remediation"
+]
+},
+{
+"page": 158,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 20.7,
+"text": "Includes increase of $20.7 million to support lifecycle rehabilitation and targeted replacement of high-priority municipal sound attenuation walls, funded by Reserves, Tax-Supported Debt (A481351).",
+"case": "Sound Wall Lifecycle",
+"cases": [
+"Sound Wall Lifecycle"
+]
+},
+{
+"page": 158,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 1.0,
+"text": "Includes increase of $1.0 million to fund The City's obligations in new subdivisions where cost-sharing arrangements exist through Development Agreements, funded by Tax-Supported Debt (P129_143).",
+"case": "Private Subdivision Construction – City Obligations",
+"cases": [
+"Private Subdivision Construction – City Obligations"
+]
+},
+{
+"page": 158,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 3.2,
+"text": "Includes increase of $3.2 million to addresses aging timber stair infrastructure across multiple locations within Calgary, funded by Reserves, Tax-Supported Debt (A446558).",
+"case": "Timber Stair Replacement",
+"cases": [
+"Timber Stair Replacement"
+]
+},
+{
+"page": 159,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 25.4,
+"text": "Includes increase of $25.4 million to complete initiatives already underway for the development of high- density housing, retail, and services in key growth areas, funded by Developer & Other Contributions, Grants, Tax-Supported Debt (A446457).",
+"case": "Citywide Growth Strategy - Transit-Oriented Development Projects",
+"cases": [
+"Citywide Growth Strategy - Transit-Oriented Development Projects"
+]
+},
+{
+"page": 159,
+"dept": "Infrastructure Services",
+"unit": "Public Spaces Delivery",
+"amount": 1.1,
+"text": "Includes increase of $1.1 million to support street and community improvements, funded by Reserves, Tax- Supported Debt (P127_140).",
+"case": "Various Street Improvements",
+"cases": [
+"Various Street Improvements"
+]
+},
+{
+"page": 162,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 40.5,
+"text": "Includes increase of $40.5 million to support land development, funded by Reserves (P696_BD1).",
+"case": "Land Development",
+"cases": [
+"Land Development"
+]
+},
+{
+"page": 162,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 13.0,
+"text": "Includes increase of $13.0 million to support land development, funded by Reserves (P697_GPS).",
+"case": "Land Development",
+"cases": [
+"Land Development"
+]
+},
+{
+"page": 162,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 1.0,
+"text": "Includes increase of $1.0 million to support future mixed used developments, funded by Reserves (P705_DLS).",
+"case": "Mixed Use Redevelopment",
+"cases": [
+"Mixed Use Redevelopment"
+]
+},
+{
+"page": 162,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 3.3,
+"text": "Includes increase of $3.3 million to support maintenance of the City's leased portfolios, funded by Reserves (P698_IR1).",
+"case": "Misc Land Improvements",
+"cases": [
+"Misc Land Improvements"
+]
+},
+{
+"page": 162,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 0.5,
+"text": "Includes increase of $0.5 million to support servicing of the City's general lands for sale, funded by Reserves (P705_GLS).",
+"case": "Misc Land Improvements",
+"cases": [
+"Misc Land Improvements"
+]
+},
+{
+"page": 162,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 10.0,
+"text": "Includes increase of $10.0 million to support land acquisition for future industrial development, funded by Reserves (P699_001).",
+"case": "Land Acquisition -Industrial Lands",
+"cases": [
+"Land Acquisition -Industrial Lands"
+]
+},
+{
+"page": 162,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 60.0,
+"text": "Includes increase of $60.0 million to support proactive land acquisition, funded by Reserves (P695_001).",
+"case": "Land Acquisition Civic",
+"cases": [
+"Land Acquisition Civic"
+]
+},
+{
+"page": 162,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 21.0,
+"text": "Includes increase of $21.0 million to support capital maintenance and improvements of the City's leased portfolios, funded by Reserves (P698_LL1).",
+"case": "Misc Land Improvements",
+"cases": [
+"Misc Land Improvements"
+]
+},
+{
+"page": 162,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 11.1,
+"text": "Includes increase of $11.1 million to support future mixed used developments, funded by Reserves (A482300).",
+"case": "Mixed Use Redevelopment",
+"cases": [
+"Mixed Use Redevelopment"
+]
+},
+{
+"page": 162,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 0.5,
+"text": "Includes increase of $0.5 million to support future mixed used developments, funded by Reserves (A482301).",
+"case": "Mixed Use Redevelopment",
+"cases": [
+"Mixed Use Redevelopment"
+]
+},
+{
+"page": 163,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 0.4,
+"text": "Includes increase of $0.4 million to support future mixed used developments, funded by Reserves (P705_PDV).",
+"case": "Mixed Use Redevelopment",
+"cases": [
+"Mixed Use Redevelopment"
+]
+},
+{
+"page": 163,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 6.5,
+"text": "Includes increase of $6.5 million to support future mixed used development, funded by Reserves (A480854).",
+"case": "Mixed Use Redevelopment",
+"cases": [
+"Mixed Use Redevelopment"
+]
+},
+{
+"page": 163,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 2.5,
+"text": "Includes increase of $2.5 million to support land development, funded by Reserves (A480851).",
+"case": "Land Development",
+"cases": [
+"Land Development"
+]
+},
+{
+"page": 163,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 3.0,
+"text": "Includes increase of $3.0 million to support land development, funded by Reserves (P697_SHP).",
+"case": "Land Development",
+"cases": [
+"Land Development"
+]
+},
+{
+"page": 163,
+"dept": "Infrastructure Services",
+"unit": "Real Estate & Development Services",
+"amount": 5.4,
+"text": "Includes increase of $5.4 million to enable management of land, including to support modernization and improvement of real estate business systems and digital platforms, funded by Reserves (P705_TCH).",
+"case": "Misc Land Improvements",
+"cases": [
+"Misc Land Improvements"
+]
+},
+{
+"page": 165,
+"dept": "Infrastructure Services",
+"unit": "Utilities Delivery",
+"amount": 455.0,
+"text": "Includes an increase of $455.0 million for stormwater collection, conveyance, storage and system renewal, funded by Reserves and Self-Supported Debt (P897_000).",
+"case": "Stormwater Management Program",
+"cases": [
+"Stormwater Management Program"
+]
+},
+{
+"page": 165,
+"dept": "Infrastructure Services",
+"unit": "Utilities Delivery",
+"amount": 76.6,
+"text": "Includes an increase of $76.6 million for water technology, equipment and facility upgrades, funded by Reserves (P899_000).",
+"case": "Facilities Equipment & Technology (Water) Program",
+"cases": [
+"Facilities Equipment & Technology (Water) Program"
+]
+},
+{
+"page": 166,
+"dept": "Infrastructure Services",
+"unit": "Utilities Delivery",
+"amount": 265.8,
+"text": "Includes an increase of $239.1 million and $26.7 million in 2031 for safe, reliable and compliant Waste & Recycling facilities and equipment, funded by Reserves and Self-Supported Debt (P258_000).",
+"case": "Waste & Recycling Services - Facilities & Equipment Program",
+"cases": [
+"Waste & Recycling Services - Facilities & Equipment Program"
+]
+},
+{
+"page": 166,
+"dept": "Infrastructure Services",
+"unit": "Utilities Delivery",
+"amount": 125.3,
+"text": "Includes an increase of $125.3 million for landfill and treatment infrastructure renewal and compliance, funded by Reserves and Self-Supported Debt (P256_000).",
+"case": "Waste & Recycling Services - Landfill/Treatment Infrastructure Program",
+"cases": [
+"Waste & Recycling Services - Landfill/Treatment Infrastructure Program"
+]
+},
+{
+"page": 166,
+"dept": "Infrastructure Services",
+"unit": "Utilities Delivery",
+"amount": 684.4,
+"text": "Includes an increase of $684.4 million for trunk sewers, lift stations and wastewater collection network renewal, funded by Reserves and Self-Supported Debt (P895_000).",
+"case": "Wastewater Collection Network Program",
+"cases": [
+"Wastewater Collection Network Program"
+]
+},
+{
+"page": 166,
+"dept": "Infrastructure Services",
+"unit": "Utilities Delivery",
+"amount": 2293.1,
+"text": "Includes an increase of $2,293.1 million for wastewater treatment capacity, process improvements and control- system upgrades, funded by Reserves and Self-Supported Debt (P894_000).",
+"case": "Wastewater Treatment Plants Program",
+"cases": [
+"Wastewater Treatment Plants Program"
+]
+},
+{
+"page": 166,
+"dept": "Infrastructure Services",
+"unit": "Utilities Delivery",
+"amount": 1143.0,
+"text": "Includes an increase of $1,143.0 million for water mains, pumping, storage and metering infrastructure, funded by Reserves and Self-Supported Debt (P892_000).",
+"case": "Water Distribution Network Program",
+"cases": [
+"Water Distribution Network Program"
+]
+},
+{
+"page": 166,
+"dept": "Infrastructure Services",
+"unit": "Utilities Delivery",
+"amount": 824.3,
+"text": "Includes an increase of $824.3 million for water treatment plant renewal, controls and capacity optimization, funded by Reserves and Self-Supported Debt (P891_000).",
+"case": "Water Treatment Plants Program",
+"cases": [
+"Water Treatment Plants Program"
+]
+},
+{
+"page": 170,
+"dept": "Planning & Development Services",
+"unit": null,
+"amount": 25.4,
+"text": "Includes increase of $25.4 million to maintain, enhance and replace current systems, funded by Reserves (P067_002, A470151, A481251).",
+"case": "New Technology – Digital Platform (LMS)",
+"cases": [
+"New Technology – Digital Platform (LMS)",
+"Technology Maintenance",
+"Technology Enhancements"
+]
+},
+{
+"page": 173,
+"dept": "Planning & Development Services",
+"unit": "City & Regional Planning",
+"amount": 4.9,
+"text": "Includes increase of $4.9 million to support mobility infrastructure improvements, funded by Tax-Supported Debt (A481682).",
+"case": "Local Area Plan (LAP) Mobility Implementation",
+"cases": [
+"Local Area Plan (LAP) Mobility Implementation"
+]
+},
+{
+"page": 173,
+"dept": "Planning & Development Services",
+"unit": "City & Regional Planning",
+"amount": 15.7,
+"text": "Includes increase of $15.7 million to address mobility network gaps in developing subdivision areas, funded by Tax-Supported Debt (A481680).",
+"case": "Mobility Network Gaps",
+"cases": [
+"Mobility Network Gaps"
+]
+},
+{
+"page": 173,
+"dept": "Planning & Development Services",
+"unit": "City & Regional Planning",
+"amount": 2.4,
+"text": "Includes increase of $2.4 million for technical evaluations to align future mobility infrastructure upgrades, funded by Reserves (A481681).",
+"case": "Mobility Network Planning Studies",
+"cases": [
+"Mobility Network Planning Studies"
+]
+},
+{
+"page": 182,
+"dept": "Planning & Development Services",
+"unit": "Downtown Strategy",
+"amount": 12.5,
+"text": "Includes increase of $12.5 million to ensure downtown amenities and safety enhancements keep pace with residential growth, funded by Tax-Supported Debt (A463920).",
+"case": "Downtown Amenity Fund",
+"cases": [
+"Downtown Amenity Fund"
+]
+},
+{
+"page": 185,
+"dept": "Planning & Development Services",
+"unit": "Environmental Risk & Resilience",
+"amount": 1.1,
+"text": "Includes increase of $1.1 million to support energy efficiency and resilience in City-owned assets operated by Civic Partners, funded by Reserves, Tax-Supported Debt (A410895).",
+"case": "Civic Partners Energy Efficiency and Climate Risk Reduction Program",
+"cases": [
+"Civic Partners Energy Efficiency and Climate Risk Reduction Program"
+]
+},
+{
+"page": 185,
+"dept": "Planning & Development Services",
+"unit": "Environmental Risk & Resilience",
+"amount": 0.9,
+"text": "Includes increase of $0.9 million to support corporate environmental risk management platform, funded by Reserves, Tax-Supported Debt (A410896).",
+"case": "Technology to track and report on cross-corporate risks and regulatory compliance",
+"cases": [
+"Technology to track and report on cross-corporate risks and regulatory compliance"
+]
+},
+{
+"page": 185,
+"dept": "Planning & Development Services",
+"unit": "Environmental Risk & Resilience",
+"amount": 0.3,
+"text": "Includes increase of $0.3 million to modernize The City's utility and energy data systems, funded by Tax- Supported Debt (A410889).",
+"case": "Energy Reporting: Enhancement and Modernization Project",
+"cases": [
+"Energy Reporting: Enhancement and Modernization Project"
+]
+},
+{
+"page": 185,
+"dept": "Planning & Development Services",
+"unit": "Environmental Risk & Resilience",
+"amount": 0.3,
+"text": "Includes increase of $0.3 million to formalize the Environmentally Significant Areas Data Framework, funded by Reserves, Tax-Supported Debt (A410890).",
+"case": "Environmentally Significant Areas (ESA) and Ecological Network Geodatabase",
+"cases": [
+"Environmentally Significant Areas (ESA) and Ecological Network Geodatabase"
+]
+},
+{
+"page": 185,
+"dept": "Planning & Development Services",
+"unit": "Environmental Risk & Resilience",
+"amount": 0.5,
+"text": "Includes increase of $0.5 million to protect existing natural assets and integrate natural infrastructure into City planning, funded by Reserves, Tax-Supported Debt (A410894).",
+"case": "Natural Infrastructure Investments to reduce physical climate and environmental risk",
+"cases": [
+"Natural Infrastructure Investments to reduce physical climate and environmental risk"
+]
+},
+{
+"page": 185,
+"dept": "Planning & Development Services",
+"unit": "Environmental Risk & Resilience",
+"amount": 0.4,
+"text": "Includes increase of $0.4 million to optimize energy usage, funded by Reserves, Tax-Supported Debt (A410891).",
+"case": "Implementing Operational Efficiency of City Facilities through retro- commissioning",
+"cases": [
+"Implementing Operational Efficiency of City Facilities through retro- commissioning"
+]
+},
+{
+"page": 186,
+"dept": "Planning & Development Services",
+"unit": "Environmental Risk & Resilience",
+"amount": 0.7,
+"text": "Includes increase of $0.7 million to develop new climate, energy, environmental tools to address emerging needs, funded by Reserves, Tax-Supported Debt (A410893).",
+"case": "Technology tools to support reducing physical climate risk on infrastructure and assets",
+"cases": [
+"Technology tools to support reducing physical climate risk on infrastructure and assets"
+]
+},
+{
+"page": 186,
+"dept": "Planning & Development Services",
+"unit": "Environmental Risk & Resilience",
+"amount": 3.5,
+"text": "Includes increase of $3.5 million to support high-impact environmental and climate improvements to City- owned and City-funded buildings, funded by Grants, Tax-Supported Debt (A410892).",
+"case": "Sustainable Building Investment Fund",
+"cases": [
+"Sustainable Building Investment Fund"
+]
+},
+{
+"page": 195,
+"dept": "Corporate Services",
+"unit": null,
+"amount": 0.3,
+"text": "Includes increase of $0.3 million for FOIP File Management, funded by Tax-Supported Debt (A481003).",
+"case": "Enhancements to the Access & Privacy File Management System.",
+"cases": [
+"Enhancements to the Access & Privacy File Management System."
+]
+},
+{
+"page": 201,
+"dept": "Corporate Services",
+"unit": "Assessment & Tax",
+"amount": 1.3,
+"text": "Includes increase of $1.3 million to modernize customer service technology, funded by Reserves, Tax- Supported Debt (A480100).",
+"case": "Customer Service Modernization",
+"cases": [
+"Customer Service Modernization"
+]
+},
+{
+"page": 201,
+"dept": "Corporate Services",
+"unit": "Assessment & Tax",
+"amount": 1.7,
+"text": "Includes increase of $1.7 million to modernize the core tax system, funded by Tax-Supported Debt (A480100).",
+"case": "Tax System Modernization",
+"cases": [
+"Tax System Modernization"
+]
+},
+{
+"page": 209,
+"dept": "Corporate Services",
+"unit": "City Clerk's Office",
+"amount": 1.5,
+"text": "Includes increase of $1.5 million to support Council and Committee meeting management system, funded by Tax-Supported Debt (A481005).",
+"case": "Council/Committee Meeting Management System",
+"cases": [
+"Council/Committee Meeting Management System"
+]
+},
+{
+"page": 209,
+"dept": "Corporate Services",
+"unit": "City Clerk's Office",
+"amount": 0.5,
+"text": "Includes increase of $0.5 million to support election supply chain management, funded by Tax-Supported Debt (A481004).",
+"case": "Election Logistics & Security Enhancements",
+"cases": [
+"Election Logistics & Security Enhancements"
+]
+},
+{
+"page": 209,
+"dept": "Corporate Services",
+"unit": "City Clerk's Office",
+"amount": 2.0,
+"text": "Includes increase of $2.0 million to support election management system, funded by Tax-Supported Debt (A481004).",
+"case": "Election Management System",
+"cases": [
+"Election Management System"
+]
+},
+{
+"page": 209,
+"dept": "Corporate Services",
+"unit": "City Clerk's Office",
+"amount": 2.5,
+"text": "Includes increase of $2.5 million to support emergency preparedness, funded by Tax-Supported Debt (A481006).",
+"case": "Council Meeting & Election Facility Readiness & Emergency Preparedness",
+"cases": [
+"Council Meeting & Election Facility Readiness & Emergency Preparedness"
+]
+},
+{
+"page": 209,
+"dept": "Corporate Services",
+"unit": "City Clerk's Office",
+"amount": 2.5,
+"text": "Includes increase of $2.5 million to support management system, funded by Tax-Supported Debt (A481007).",
+"case": "Tribunal Case Management System",
+"cases": [
+"Tribunal Case Management System"
+]
+},
+{
+"page": 212,
+"dept": "Corporate Services",
+"unit": "Corporate Security",
+"amount": 15.1,
+"text": "Includes increase of $15.1 million to maintain existing corporate security infrastructure, funded by Reserves, Tax-Supported Debt (A471001).",
+"case": "Corporate Security Lifecycle & Upgrades",
+"cases": [
+"Corporate Security Lifecycle & Upgrades"
+]
+},
+{
+"page": 212,
+"dept": "Corporate Services",
+"unit": "Corporate Security",
+"amount": 17.6,
+"text": "Includes increase of $17.6 million to support corporate security, funded by Reserves, Tax-Supported Debt (A481080).",
+"case": "Physical Security Program",
+"cases": [
+"Physical Security Program"
+]
+},
+{
+"page": 215,
+"dept": "Corporate Services",
+"unit": "Cyber Security",
+"amount": 11.3,
+"text": "Includes increase of $11.3 million to execute The City's cyber security strategy, funded by Reserves, Tax- Supported Debt (A481090).",
+"case": "Cyber Security Program",
+"cases": [
+"Cyber Security Program"
+]
+},
+{
+"page": 218,
+"dept": "Corporate Services",
+"unit": "Finance",
+"amount": 2.0,
+"text": "Includes increase of $2.0 million support operational efficiency and customer payment experience, funded by Tax-Supported Debt (A480203).",
+"case": "Finance Point of Sale/eCommerce",
+"cases": [
+"Finance Point of Sale/eCommerce"
+]
+},
+{
+"page": 221,
+"dept": "Corporate Services",
+"unit": "Human Resources",
+"amount": 12.9,
+"text": "Includes increase of $12.9 million for technology investments needed to modernize workforce services and support the implementation of The City's Enterprise Resource Planning Transformation Program, funded by Tax-Supported Debt (P795_001).",
+"case": "HR Software Improvements",
+"cases": [
+"HR Software Improvements"
+]
+},
+{
+"page": 221,
+"dept": "Corporate Services",
+"unit": "Human Resources",
+"amount": 1.0,
+"text": "Includes increase of $1.0 million to review and improve HR system and processes, funded by Reserves, Tax- Supported Debt (P795_001).",
+"case": "HR Service Improvements - Payroll Transformation",
+"cases": [
+"HR Service Improvements - Payroll Transformation"
+]
+},
+{
+"page": 221,
+"dept": "Corporate Services",
+"unit": "Human Resources",
+"amount": 0.5,
+"text": "Includes increase of $0.5 million for replacement of The City's learning management system, funded by Reserves, Tax-Supported Debt (P795_001).",
+"case": "HR Software Learning Management System",
+"cases": [
+"HR Software Learning Management System"
+]
+},
+{
+"page": 224,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 2.8,
+"text": "Includes increase of $2.8 million to support AI and automation, funded by Reserves (A416999).",
+"case": "Artificial Intelligence (AI) and Automation for Service Modernization",
+"cases": [
+"Artificial Intelligence (AI) and Automation for Service Modernization"
+]
+},
+{
+"page": 224,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 2.5,
+"text": "Includes increase of $2.5 million to lifecycle and maintain the business intelligence systems, funded by Reserves, Tax-Supported Debt (P744_011).",
+"case": "Business Intelligence",
+"cases": [
+"Business Intelligence"
+]
+},
+{
+"page": 224,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 12.1,
+"text": "Includes increase of $12.1 million to support the ongoing lifecycle and upgrades of the data network, funded by Reserves, Tax-Supported Debt (P741_180).",
+"case": "Calgary City Net",
+"cases": [
+"Calgary City Net"
+]
+},
+{
+"page": 224,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 4.3,
+"text": "Includes increase of $4.3 million to support access services, funded by Reserves, Tax-Supported Debt (P741_101).",
+"case": "Client Access",
+"cases": [
+"Client Access"
+]
+},
+{
+"page": 224,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 4.8,
+"text": "Includes increase of $4.8 million to support the lifecycle replacement of The City's telephony infrastructure, funded by Reserves, Tax-Supported Debt (P741_040).",
+"case": "Communications Infrastructure",
+"cases": [
+"Communications Infrastructure"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 7.3,
+"text": "Includes increase of $7.3 million to sustain geographic information systems platforms and applications, funded by Tax-Supported Debt (A480703).",
+"case": "Corporate GIS Upgrades",
+"cases": [
+"Corporate GIS Upgrades"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 5.6,
+"text": "Includes increase of $5.6 million to support accurate and current imagery data, funded by Reserves, Tax- Supported Debt (P813_555).",
+"case": "Corporate Imagery Program",
+"cases": [
+"Corporate Imagery Program"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 4.4,
+"text": "Includes increase of $4.4 million for lifecycle, maintenance, and growth of environmental management systems, funded by Reserves, Tax-Supported Debt (P741_160).",
+"case": "Data Centre Environmental (Lifecycle Replacement)",
+"cases": [
+"Data Centre Environmental (Lifecycle Replacement)"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 12.5,
+"text": "Includes increase of $12.5 million to support technology solutions to enhance the delivery of City services, funded by Reserves (P803_001).",
+"case": "Development Pool",
+"cases": [
+"Development Pool"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 1.8,
+"text": "Includes increase of $1.8 million to support enterprise management systems to increase transparency and improve corporate effectiveness, funded by Reserves, Tax-Supported Debt (A480300).",
+"case": "Enterprise Info Management",
+"cases": [
+"Enterprise Info Management"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 6.3,
+"text": "Includes increase of $6.3 million to lifecycle, maintain, and enhance data centres, funded by Reserves, Tax- Supported Debt (P741_140).",
+"case": "Enterprise Servers",
+"cases": [
+"Enterprise Servers"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 6.9,
+"text": "Includes increase of $6.9 million to maintain and lifecycle The City's data centre storage infrastructure, funded by Reserves, Tax-Supported Debt (P741_100).",
+"case": "Enterprise Storage Units",
+"cases": [
+"Enterprise Storage Units"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 2.9,
+"text": "Includes increase of $2.9 million to support sustainment of the digital enterprise resource planning system, funded by Reserves, Tax-Supported Debt (A415960).",
+"case": "Enterprise Support Systems",
+"cases": [
+"Enterprise Support Systems"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 12.5,
+"text": "Includes increase of $12.5 million to support continuation of the fibre infrastructure strategy, funded by Reserves (P751_001).",
+"case": "Fibre Optics",
+"cases": [
+"Fibre Optics"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 24.9,
+"text": "Includes increase of $24.9 million to support the lifecycle replacement of computer devices and printers, funded by Reserves (P741_050).",
+"case": "Lifecycle Replacement-Desktop",
+"cases": [
+"Lifecycle Replacement-Desktop"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 0.6,
+"text": "Includes increase of $0.6 million to support external portal, funded by Reserves, Tax-Supported Debt (A480301).",
+"case": "Modernize Open Data",
+"cases": [
+"Modernize Open Data"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 1.4,
+"text": "Includes increase of $1.4 million to support new product development and system integrations, funded by Tax- Supported Debt (A480709).",
+"case": "Modernize City Online",
+"cases": [
+"Modernize City Online"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 2.2,
+"text": "Includes increase of $2.2 million to support lifecycle replacement of aging network infrastructure, funded by Reserves, Tax-Supported Debt (P741_020).",
+"case": "Network Infrastructure",
+"cases": [
+"Network Infrastructure"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 5.4,
+"text": "Includes increase of $5.4 million to support updates to supply and financial reporting, funded by Tax- Supported Debt (P735_001).",
+"case": "PeopleSoft FSCM",
+"cases": [
+"PeopleSoft FSCM"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 5.4,
+"text": "Includes increase of $5.4 million to support human capital management, funded by Tax-Supported Debt (P735_004).",
+"case": "PeopleSoft HCM",
+"cases": [
+"PeopleSoft HCM"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 1.7,
+"text": "Includes increase of $1.7 million to support essential infrastructure and systems required for City Service Resiliency and Disaster Recovery, funded by Reserves (P741_103).",
+"case": "Service Resiliency and Disaster Recovery",
+"cases": [
+"Service Resiliency and Disaster Recovery"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 4.2,
+"text": "Includes increase of $4.2 million to support technology advancement, funded by Reserves (A416995).",
+"case": "Smart Calgary",
+"cases": [
+"Smart Calgary"
+]
+},
+{
+"page": 225,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 10.0,
+"text": "Includes increase of $10.0 million to support software applications and supporting technologies, funded by Reserves, Tax-Supported Debt (P741_190).",
+"case": "Software Lifecycle Replacement",
+"cases": [
+"Software Lifecycle Replacement"
+]
+},
+{
+"page": 228,
+"dept": "Corporate Services",
+"unit": "Law",
+"amount": 0.3,
+"text": "Includes increase of $0.3 million to software enhancements to increase efficiency, funded by Tax-Supported Debt (A481100).",
+"case": "C-Law Software Enhancements",
+"cases": [
+"C-Law Software Enhancements"
+]
+},
+{
+"page": 228,
+"dept": "Corporate Services",
+"unit": "Law",
+"amount": 0.6,
+"text": "Includes increase of $0.6 million for a new system to modernize claims processing, funded by Tax-Supported Debt (P709_001).",
+"case": "Claims Management System",
+"cases": [
+"Claims Management System"
+]
+},
+{
+"page": 231,
+"dept": "Corporate Services",
+"unit": "Marketing & Communications",
+"amount": 7.5,
+"text": "Includes increase of $7.5 million to strengthen and protect The City's essential websites and digital tools, funded by Reserves, Tax-Supported Debt (P794_003).",
+"case": "Critical Continuity & Digital Infrastructure",
+"cases": [
+"Critical Continuity & Digital Infrastructure"
+]
+},
+{
+"page": 231,
+"dept": "Corporate Services",
+"unit": "Marketing & Communications",
+"amount": 0.4,
+"text": "Includes increase of $0.4 million to replace and upgrade core employee technology used to deliver creative and web services, funded by Reserves (P794_005).",
+"case": "Operational Service Delivery",
+"cases": [
+"Operational Service Delivery"
+]
+},
+{
+"page": 234,
+"dept": "Corporate Services",
+"unit": "Occupational Health & Safety",
+"amount": 3.3,
+"text": "Includes increase of $3.3 million for software solutions to modernize safety systems, funded by Tax-Supported Debt (P815_12F).",
+"case": "Occupational Health and Safety Technology",
+"cases": [
+"Occupational Health and Safety Technology"
+]
+},
+{
+"page": 234,
+"dept": "Corporate Services",
+"unit": "Occupational Health & Safety",
+"amount": 0.4,
+"text": "Includes increase of $0.4 million for safety equipment to maintain legislated requirements, funded by Reserves (A481099).",
+"case": "Occupational Health and Safety Equipment",
+"cases": [
+"Occupational Health and Safety Equipment"
+]
+},
+{
+"page": 250,
+"dept": null,
+"unit": null,
+"amount": 5476.3,
+"text": "Includes an increase of $5,476.3 million to support Water Utilities capital investment, funded by reserves, self- supported debt.",
+"case": "Stormwater Management Program",
+"cases": [
+"Stormwater Management Program",
+"Facilities Equipment & Technology (Water) Program",
+"Wastewater Collection Network Program",
+"Wastewater Treatment Plants Program",
+"Water Distribution Network Program",
+"Water Treatment Plants Program"
+]
+}
+],
+"nocase": [
+{
+"page": 132,
+"unit": "Mobility",
+"dept": "Operational Services",
+"amount": 1.4,
+"text": "Includes increase of $1.4 million in 2026 for fleet acquisition, funded by Reserves (A426955). Operational Services Parks & Open Spaces Parks and Open Spaces connect Calgarians with nature, our herita"
+},
+{
+"page": 135,
+"unit": "Parks & Open Spaces",
+"dept": "Operational Services",
+"amount": 0.1,
+"text": "Includes increase of $0.1 million in 2026 to match with external funding received, funded by Developer's Contribution (A420185)."
+},
+{
+"page": 156,
+"unit": "Public Spaces Delivery",
+"dept": "Infrastructure Services",
+"amount": 0.1,
+"text": "Includes increase of $0.1 million for pathway extension and road opening, funded by Developer & Other Contributions (A481407)."
+},
+{
+"page": 156,
+"unit": "Public Spaces Delivery",
+"dept": "Infrastructure Services",
+"amount": 0.1,
+"text": "Includes increase of $0.1 million for restoration of public-realm improvements, funded by Developer's Contribution (P152_002)."
+},
+{
+"page": 158,
+"unit": "Public Spaces Delivery",
+"dept": "Infrastructure Services",
+"amount": 0.1,
+"text": "Includes increase of $0.1 million to support SW-West ring road connection and 90th Avenue and Southland Drive SW extension, funded by Developer & Other Contributions and Grants (P570_001)."
+}
+],
+"carry": [
+{
+"page": 86,
+"dept": "Community Services",
+"unit": "Chief Housing Office",
+"amount": 9.0,
+"text": "$9.0 million one-time budget carryforward from the 2023–2026 Business Plans and Budgets, committed to"
+},
+{
+"page": 89,
+"dept": "Community Services",
+"unit": "Community Strategies",
+"amount": 0.7,
+"text": "$0.7 million one-time budget carryforward from the 2023–2026 Business Plans and Budgets for the Community"
+},
+{
+"page": 173,
+"dept": "Planning & Development Services",
+"unit": "City & Regional Planning",
+"amount": 6.7,
+"text": "$6.7 million one-time budget carryforward from the 2023–2026 Business Plans and Budgets includes:"
+},
+{
+"page": 181,
+"dept": "Planning & Development Services",
+"unit": "Downtown Strategy",
+"amount": 146.4,
+"text": "$146.4 million one-time budget carryforward from the 2023–2026 Business Plans and Budgets includes:"
+},
+{
+"page": 223,
+"dept": "Corporate Services",
+"unit": "Information Technology",
+"amount": 0.4,
+"text": "$0.4 million one-time budget carryforward from the 2023–2026 Business Plans and Budgets for software"
+}
+]
+}

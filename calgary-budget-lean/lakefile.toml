@@ -1,0 +1,5 @@
+name = "CalgaryBudget"
+defaultTargets = ["CalgaryBudget"]
+
+[[lean_lib]]
+name = "CalgaryBudget"

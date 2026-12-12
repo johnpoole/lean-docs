@@ -1,0 +1,1279 @@
+{
+"stats": {
+"relations": 2463,
+"exact": 2161,
+"rounding": 298,
+"off": 4,
+"ratios": 428,
+"ratios_ok": 392,
+"ratios_off": 36,
+"rows": 1344,
+"image_rows": 24,
+"requests": 384,
+"future": 89,
+"lists": 137,
+"cases": 267,
+"kinds": 61,
+"rkinds": 9,
+"cap_matched": 248,
+"cap_total": 260,
+"op_matched": 131,
+"op_total": 145,
+"ratesum_equal": 25,
+"ratesum": 35
+},
+"kinds": [
+{
+"id": "rel01",
+"kind": "operating: ongoing + one-time = total",
+"n": 720,
+"exact": 686,
+"rounding": 34,
+"off": 0,
+"where": [
+"p. 102, Calgary Police Service"
+],
+"offs": []
+},
+{
+"id": "rel02",
+"kind": "operating: net budget = expenditures - recoveries - revenue + contribution - withdrawal",
+"n": 240,
+"exact": 153,
+"rounding": 87,
+"off": 0,
+"where": [
+"p. 102, Calgary Police Service"
+],
+"offs": []
+},
+{
+"id": "rel03",
+"kind": "business units add up to the department (operating)",
+"n": 40,
+"exact": 24,
+"rounding": 16,
+"off": 0,
+"where": [
+"p. 114, Operational Services"
+],
+"offs": []
+},
+{
+"id": "rel04",
+"kind": "business units add up to the department (capital)",
+"n": 30,
+"exact": 20,
+"rounding": 10,
+"off": 0,
+"where": [
+"p. 115, Operational Services"
+],
+"offs": []
+},
+{
+"id": "rel05",
+"kind": "staff counts add up to the total",
+"n": 45,
+"exact": 35,
+"rounding": 10,
+"off": 0,
+"where": [
+"p. 104, Calgary Police Service"
+],
+"offs": []
+},
+{
+"id": "rel06",
+"kind": "capital projects add up to the total",
+"n": 165,
+"exact": 120,
+"rounding": 45,
+"off": 0,
+"where": [
+"p. 103, Calgary Police Service"
+],
+"offs": []
+},
+{
+"id": "rel07",
+"kind": "department net budget is the same in both of its tables",
+"n": 35,
+"exact": 35,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 113 and p. 114"
+],
+"offs": []
+},
+{
+"id": "rel08",
+"kind": "business unit net budget is the same on its own page and in its department's table",
+"n": 200,
+"exact": 200,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 114 and p. 118"
+],
+"offs": []
+},
+{
+"id": "rel09",
+"kind": "business unit capital total is the same on its own page and in its department's table",
+"n": 155,
+"exact": 155,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 115 and p. 119"
+],
+"offs": []
+},
+{
+"id": "rel10",
+"kind": "summary: revenue lines add up to total revenue",
+"n": 6,
+"exact": 3,
+"rounding": 3,
+"off": 0,
+"where": [
+"p. 5"
+],
+"offs": []
+},
+{
+"id": "rel11",
+"kind": "summary: ongoing + one-time = expenditures before reserves",
+"n": 6,
+"exact": 4,
+"rounding": 2,
+"off": 0,
+"where": [
+"p. 5"
+],
+"offs": []
+},
+{
+"id": "rel12",
+"kind": "summary: expenditures + net reserve activity = total expenditures",
+"n": 6,
+"exact": 6,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 5"
+],
+"offs": []
+},
+{
+"id": "rel13",
+"kind": "summary: total expenditures equal total revenue",
+"n": 6,
+"exact": 6,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 5 and p. 5"
+],
+"offs": []
+},
+{
+"id": "rel14",
+"kind": "summary: \"change in 2027\" is 2027 less 2026",
+"n": 11,
+"exact": 9,
+"rounding": 2,
+"off": 0,
+"where": [
+"p. 5"
+],
+"offs": []
+},
+{
+"id": "rel15",
+"kind": "summary: capital funding sources add up to the grand total",
+"n": 6,
+"exact": 3,
+"rounding": 3,
+"off": 0,
+"where": [
+"p. 5"
+],
+"offs": []
+},
+{
+"id": "rel16",
+"kind": "consolidated: revenues per annual report",
+"n": 5,
+"exact": 3,
+"rounding": 2,
+"off": 0,
+"where": [
+"p. 6"
+],
+"offs": []
+},
+{
+"id": "rel17",
+"kind": "consolidated: other contributions and transfers",
+"n": 5,
+"exact": 3,
+"rounding": 2,
+"off": 0,
+"where": [
+"p. 6"
+],
+"offs": []
+},
+{
+"id": "rel18",
+"kind": "consolidated: expenditures per annual report",
+"n": 5,
+"exact": 1,
+"rounding": 4,
+"off": 0,
+"where": [
+"p. 6"
+],
+"offs": []
+},
+{
+"id": "rel19",
+"kind": "consolidated: annual surplus = revenues + other contributions - expenditures",
+"n": 5,
+"exact": 2,
+"rounding": 3,
+"off": 0,
+"where": [
+"p. 6"
+],
+"offs": []
+},
+{
+"id": "rel20",
+"kind": "the same figure on two pages",
+"n": 151,
+"exact": 151,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 11 and p. 5"
+],
+"offs": []
+},
+{
+"id": "rel21",
+"kind": "operating revenue: lines add up to the total",
+"n": 6,
+"exact": 1,
+"rounding": 5,
+"off": 0,
+"where": [
+"p. 53"
+],
+"offs": []
+},
+{
+"id": "rel22",
+"kind": "operating revenue: \"change for 2027\" is 2027 less 2026",
+"n": 11,
+"exact": 10,
+"rounding": 1,
+"off": 0,
+"where": [
+"p. 53"
+],
+"offs": []
+},
+{
+"id": "rel23",
+"kind": "summary \"all other revenue\" = licences + fines + grants + return on equity + other",
+"n": 6,
+"exact": 4,
+"rounding": 2,
+"off": 0,
+"where": [
+"p. 5 and p. 53"
+],
+"offs": []
+},
+{
+"id": "rel24",
+"kind": "expenditures by department add up to the total",
+"n": 6,
+"exact": 2,
+"rounding": 4,
+"off": 0,
+"where": [
+"p. 64"
+],
+"offs": []
+},
+{
+"id": "rel25",
+"kind": "contributions to reserves add up",
+"n": 6,
+"exact": 5,
+"rounding": 1,
+"off": 0,
+"where": [
+"p. 64"
+],
+"offs": []
+},
+{
+"id": "rel26",
+"kind": "expenditures by department: \"change in 2027\" is 2027 less 2026",
+"n": 13,
+"exact": 9,
+"rounding": 3,
+"off": 1,
+"where": [
+"p. 64"
+],
+"offs": [
+{
+"where": "p. 64",
+"what": "Corporate Programs: change in 2027",
+"col": "2027 less 2026",
+"printed": 205.0,
+"computed": 203.0
+}
+]
+},
+{
+"id": "rel27",
+"kind": "net reserve activity (p. 5) = contributions to reserves (p. 64) less reserve withdrawals (p. 53)",
+"n": 6,
+"exact": 6,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 5, p. 53 and p. 64"
+],
+"offs": []
+},
+{
+"id": "rel28",
+"kind": "department expenditures net of recoveries (p. 64) = the department's own expenditures less recoveries",
+"n": 45,
+"exact": 39,
+"rounding": 6,
+"off": 0,
+"where": [
+"p. 64 and p. 102"
+],
+"offs": []
+},
+{
+"id": "rel29",
+"kind": "tax-supported and utility: total City expenditure",
+"n": 5,
+"exact": 3,
+"rounding": 2,
+"off": 0,
+"where": [
+"p. 65"
+],
+"offs": []
+},
+{
+"id": "rel30",
+"kind": "tax-supported and utility: total utility expenditure",
+"n": 5,
+"exact": 3,
+"rounding": 2,
+"off": 0,
+"where": [
+"p. 65"
+],
+"offs": []
+},
+{
+"id": "rel31",
+"kind": "tax-supported and utility: tax-supported expenditures",
+"n": 5,
+"exact": 5,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 65"
+],
+"offs": []
+},
+{
+"id": "rel32",
+"kind": "property tax: base + growth + increase = total",
+"n": 5,
+"exact": 5,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 55"
+],
+"offs": []
+},
+{
+"id": "rel33",
+"kind": "property tax: total + bylaw adjustments",
+"n": 5,
+"exact": 5,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 55"
+],
+"offs": []
+},
+{
+"id": "rel34",
+"kind": "property tax: each year's base is the year before's total",
+"n": 4,
+"exact": 4,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 55"
+],
+"offs": []
+},
+{
+"id": "rel35",
+"kind": "property tax: residential + non-residential = total",
+"n": 5,
+"exact": 5,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 56"
+],
+"offs": []
+},
+{
+"id": "rel36",
+"kind": "water bill: dollar change is the difference between years",
+"n": 4,
+"exact": 4,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 60"
+],
+"offs": []
+},
+{
+"id": "rel37",
+"kind": "utility revenue: water + wastewater + stormwater = total",
+"n": 5,
+"exact": 4,
+"rounding": 1,
+"off": 0,
+"where": [
+"p. 60"
+],
+"offs": []
+},
+{
+"id": "rel38",
+"kind": "cart charges add up",
+"n": 5,
+"exact": 5,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 61"
+],
+"offs": []
+},
+{
+"id": "rel39",
+"kind": "cart charges: the increase is the difference between years",
+"n": 12,
+"exact": 12,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 61"
+],
+"offs": []
+},
+{
+"id": "rel40",
+"kind": "reserves: commitments + remaining balance = total",
+"n": 6,
+"exact": 6,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 66"
+],
+"offs": []
+},
+{
+"id": "rel41",
+"kind": "reserves: the three kinds add up to the total",
+"n": 2,
+"exact": 2,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 66"
+],
+"offs": []
+},
+{
+"id": "rel42",
+"kind": "detailed reserves add up",
+"n": 8,
+"exact": 8,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 67"
+],
+"offs": []
+},
+{
+"id": "rel43",
+"kind": "capital funding sources add up (p. 69)",
+"n": 5,
+"exact": 3,
+"rounding": 2,
+"off": 0,
+"where": [
+"p. 69"
+],
+"offs": []
+},
+{
+"id": "rel44",
+"kind": "ten largest capital projects + others = total budget",
+"n": 5,
+"exact": 3,
+"rounding": 2,
+"off": 0,
+"where": [
+"p. 70"
+],
+"offs": []
+},
+{
+"id": "rel45",
+"kind": "utility capital by line of service adds up",
+"n": 4,
+"exact": 3,
+"rounding": 1,
+"off": 0,
+"where": [
+"p. 70"
+],
+"offs": []
+},
+{
+"id": "rel46",
+"kind": "wastewater line of service = treatment plant + collection network",
+"n": 4,
+"exact": 4,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 70"
+],
+"offs": []
+},
+{
+"id": "rel47",
+"kind": "department capital totals add up to the capital budget",
+"n": 5,
+"exact": 4,
+"rounding": 1,
+"off": 0,
+"where": [
+"p. 69 and the department pages"
+],
+"offs": []
+},
+{
+"id": "rel48",
+"kind": "department net budgets add up to zero",
+"n": 5,
+"exact": 3,
+"rounding": 2,
+"off": 0,
+"where": [
+"the nine department pages"
+],
+"offs": []
+},
+{
+"id": "rel49",
+"kind": "department staff totals add up to the City total",
+"n": 5,
+"exact": 0,
+"rounding": 5,
+"off": 0,
+"where": [
+"p. 52 and the department pages"
+],
+"offs": []
+},
+{
+"id": "rel50",
+"kind": "combined growth = population growth + inflation (CPI)",
+"n": 5,
+"exact": 3,
+"rounding": 2,
+"off": 0,
+"where": [
+"p. 51"
+],
+"offs": []
+},
+{
+"id": "rel51",
+"kind": "combined growth = population growth + inflation (MPI)",
+"n": 5,
+"exact": 5,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 51"
+],
+"offs": []
+},
+{
+"id": "rel52",
+"kind": "budget requests add up to the printed total",
+"n": 20,
+"exact": 7,
+"rounding": 13,
+"off": 0,
+"where": [
+"p. 252"
+],
+"offs": []
+},
+{
+"id": "rel53",
+"kind": "a note total equals the parts it lists",
+"n": 58,
+"exact": 42,
+"rounding": 15,
+"off": 1,
+"where": [
+"p. 102"
+],
+"offs": [
+{
+"where": "p. 168",
+"what": "Planning & Development Services: ongoing operating",
+"col": "note",
+"printed": 9.3,
+"computed": 5.3
+}
+]
+},
+{
+"id": "rel54",
+"kind": "a department's note and the business unit's own note give the same amount",
+"n": 49,
+"exact": 48,
+"rounding": 0,
+"off": 1,
+"where": [
+"p. 113 and p. 118"
+],
+"offs": [
+{
+"where": "p. 188 and p. 191",
+"what": "City Auditor's Office: ongoing operating",
+"col": "note",
+"printed": 0.3,
+"computed": 0.2
+}
+]
+},
+{
+"id": "rel55",
+"kind": "a capital note naming several business cases equals the sum of those requests",
+"n": 3,
+"exact": 1,
+"rounding": 2,
+"off": 0,
+"where": [
+"p. 158"
+],
+"offs": []
+},
+{
+"id": "rel56",
+"kind": "a capital request equals the increases the capital notes give for its business case",
+"n": 248,
+"exact": 247,
+"rounding": 1,
+"off": 0,
+"where": [
+"p. 28 and p. 103"
+],
+"offs": []
+},
+{
+"id": "rel57",
+"kind": "typical non-residential tax change (p. 57) equals the non-residential increase (p. 56)",
+"n": 3,
+"exact": 2,
+"rounding": 0,
+"off": 1,
+"where": [
+"p. 56 and p. 57"
+],
+"offs": [
+{
+"where": "p. 56 and p. 57",
+"what": "Non-residential increase",
+"col": "2029",
+"printed": 7.1,
+"computed": 7.5
+}
+]
+},
+{
+"id": "rel58",
+"kind": "median home tax change (p. 57) equals the residential increase (p. 56)",
+"n": 3,
+"exact": 3,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 56 and p. 57"
+],
+"offs": []
+},
+{
+"id": "rel59",
+"kind": "summary of requests by priority (p. 13) adds up",
+"n": 3,
+"exact": 1,
+"rounding": 2,
+"off": 0,
+"where": [
+"p. 13"
+],
+"offs": []
+},
+{
+"id": "rel60",
+"kind": "financial summary (p. 11, a picture): required = requests less available funding",
+"n": 12,
+"exact": 12,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 11"
+],
+"offs": []
+},
+{
+"id": "rel61",
+"kind": "financial summary (p. 11, a picture): tax increase = ongoing part + capital part",
+"n": 4,
+"exact": 4,
+"rounding": 0,
+"off": 0,
+"where": [
+"p. 11"
+],
+"offs": []
+}
+],
+"rkinds": [
+{
+"id": "ratio01",
+"kind": "operating revenue: per cent change",
+"n": 11,
+"off": 0,
+"offs": []
+},
+{
+"id": "ratio02",
+"kind": "expenditures by department: per cent change",
+"n": 13,
+"off": 0,
+"offs": []
+},
+{
+"id": "ratio03",
+"kind": "property tax: stated increase on existing properties",
+"n": 5,
+"off": 0,
+"offs": []
+},
+{
+"id": "ratio04",
+"kind": "typical property: per cent change matches the dollar amounts",
+"n": 16,
+"off": 0,
+"offs": []
+},
+{
+"id": "ratio05",
+"kind": "water bill: per cent change matches the dollar amounts",
+"n": 4,
+"off": 0,
+"offs": []
+},
+{
+"id": "ratio06",
+"kind": "staff per 1,000 residents matches staff and population",
+"n": 365,
+"off": 36,
+"offs": [
+{
+"where": "p. 81",
+"what": "Community Services: Total",
+"col": "2026",
+"printed": 2.3,
+"lo": 2.2927,
+"hi": 2.2948
+},
+{
+"where": "p. 81",
+"what": "Community Services: Total",
+"col": "2028",
+"printed": 2.52,
+"lo": 2.509,
+"hi": 2.5112
+},
+{
+"where": "p. 81",
+"what": "Community Services: Total",
+"col": "2029",
+"printed": 2.55,
+"lo": 2.5392,
+"hi": 2.5414
+},
+{
+"where": "p. 116",
+"what": "Operational Services: Total",
+"col": "2026",
+"printed": 4.88,
+"lo": 4.8712,
+"hi": 4.8749
+},
+{
+"where": "p. 116",
+"what": "Operational Services: Total",
+"col": "2028",
+"printed": 5.53,
+"lo": 5.5399,
+"hi": 5.5439
+},
+{
+"where": "p. 116",
+"what": "Operational Services: Total",
+"col": "2030",
+"printed": 5.68,
+"lo": 5.6878,
+"hi": 5.6917
+},
+{
+"where": "p. 143",
+"what": "Infrastructure Services: Total",
+"col": "2026",
+"printed": 0.59,
+"lo": 0.5769,
+"hi": 0.5779
+},
+{
+"where": "p. 143",
+"what": "Infrastructure Services: Total",
+"col": "2027",
+"printed": 0.68,
+"lo": 0.6732,
+"hi": 0.6742
+},
+{
+"where": "p. 143",
+"what": "Infrastructure Services: Total",
+"col": "2028",
+"printed": 0.66,
+"lo": 0.6662,
+"hi": 0.6672
+},
+{
+"where": "p. 143",
+"what": "Infrastructure Services: Total",
+"col": "2030",
+"printed": 0.64,
+"lo": 0.646,
+"hi": 0.647
+},
+{
+"where": "p. 170",
+"what": "Planning & Development Services: Total",
+"col": "2026",
+"printed": 0.74,
+"lo": 0.7272,
+"hi": 0.7283
+},
+{
+"where": "p. 170",
+"what": "Planning & Development Services: Total",
+"col": "2027",
+"printed": 0.71,
+"lo": 0.7036,
+"hi": 0.7047
+},
+{
+"where": "p. 170",
+"what": "Planning & Development Services: Total",
+"col": "2028",
+"printed": 0.7,
+"lo": 0.6937,
+"hi": 0.6947
+},
+{
+"where": "p. 170",
+"what": "Planning & Development Services: Total",
+"col": "2030",
+"printed": 0.68,
+"lo": 0.6721,
+"hi": 0.6731
+},
+{
+"where": "p. 189",
+"what": "Council: Total",
+"col": "2028",
+"printed": 0.05,
+"lo": 0.0443,
+"hi": 0.045
+},
+{
+"where": "p. 189",
+"what": "Council: Total",
+"col": "2029",
+"printed": 0.05,
+"lo": 0.0436,
+"hi": 0.0442
+},
+{
+"where": "p. 196",
+"what": "Corporate Services: Chief Administrator's Office",
+"col": "2026",
+"printed": 0.0,
+"lo": 0.0338,
+"hi": 0.0344
+},
+{
+"where": "p. 196",
+"what": "Corporate Services: Chief Administrator's Office",
+"col": "2027",
+"printed": 0.0,
+"lo": 0.0332,
+"hi": 0.0339
+},
+{
+"where": "p. 196",
+"what": "Corporate Services: Chief Administrator's Office",
+"col": "2028",
+"printed": 0.0,
+"lo": 0.0327,
+"hi": 0.0333
+},
+{
+"where": "p. 196",
+"what": "Corporate Services: Chief Administrator's Office",
+"col": "2029",
+"printed": 0.0,
+"lo": 0.0322,
+"hi": 0.0328
+},
+{
+"where": "p. 196",
+"what": "Corporate Services: Chief Administrator's Office",
+"col": "2030",
+"printed": 0.0,
+"lo": 0.0317,
+"hi": 0.0323
+},
+{
+"where": "p. 197",
+"what": "Corporate Services: Total",
+"col": "2026",
+"printed": 1.68,
+"lo": 1.6921,
+"hi": 1.6938
+},
+{
+"where": "p. 197",
+"what": "Corporate Services: Total",
+"col": "2027",
+"printed": 1.75,
+"lo": 1.7735,
+"hi": 1.7753
+},
+{
+"where": "p. 197",
+"what": "Corporate Services: Total",
+"col": "2028",
+"printed": 1.77,
+"lo": 1.779,
+"hi": 1.7807
+},
+{
+"where": "p. 197",
+"what": "Corporate Services: Total",
+"col": "2029",
+"printed": 1.75,
+"lo": 1.7585,
+"hi": 1.7602
+},
+{
+"where": "p. 197",
+"what": "Corporate Services: Total",
+"col": "2030",
+"printed": 1.71,
+"lo": 1.7393,
+"hi": 1.7409
+},
+{
+"where": "p. 250",
+"what": "Water Utility (Appendix A): Capital Planning and Business Services",
+"col": "2026",
+"printed": 0.01,
+"lo": -0.0003,
+"hi": 0.0003
+},
+{
+"where": "p. 250",
+"what": "Water Utility (Appendix A): Capital Planning and Business Services",
+"col": "2027",
+"printed": 0.01,
+"lo": -0.0003,
+"hi": 0.0003
+},
+{
+"where": "p. 250",
+"what": "Water Utility (Appendix A): Capital Planning and Business Services",
+"col": "2028",
+"printed": 0.01,
+"lo": -0.0003,
+"hi": 0.0003
+},
+{
+"where": "p. 250",
+"what": "Water Utility (Appendix A): Capital Planning and Business Services",
+"col": "2029",
+"printed": 0.01,
+"lo": -0.0003,
+"hi": 0.0003
+},
+{
+"where": "p. 250",
+"what": "Water Utility (Appendix A): Capital Planning and Business Services",
+"col": "2030",
+"printed": 0.01,
+"lo": -0.0003,
+"hi": 0.0003
+},
+{
+"where": "p. 250",
+"what": "Water Utility (Appendix A): Total",
+"col": "2026",
+"printed": 1.04,
+"lo": 1.0297,
+"hi": 1.031
+},
+{
+"where": "p. 250",
+"what": "Water Utility (Appendix A): Total",
+"col": "2027",
+"printed": 1.12,
+"lo": 1.1112,
+"hi": 1.1125
+},
+{
+"where": "p. 250",
+"what": "Water Utility (Appendix A): Total",
+"col": "2028",
+"printed": 1.17,
+"lo": 1.1584,
+"hi": 1.1597
+},
+{
+"where": "p. 250",
+"what": "Water Utility (Appendix A): Total",
+"col": "2029",
+"printed": 1.19,
+"lo": 1.1798,
+"hi": 1.1812
+},
+{
+"where": "p. 250",
+"what": "Water Utility (Appendix A): Total",
+"col": "2030",
+"printed": 1.18,
+"lo": 1.1705,
+"hi": 1.1718
+}
+]
+},
+{
+"id": "ratio07",
+"kind": "property tax share of operating revenue",
+"n": 5,
+"off": 0,
+"offs": []
+},
+{
+"id": "ratio08",
+"kind": "debt per person matches debt and population",
+"n": 5,
+"off": 0,
+"offs": []
+},
+{
+"id": "ratio09",
+"kind": "population: per cent change",
+"n": 4,
+"off": 0,
+"offs": []
+}
+],
+"names": [
+"rel01_exact",
+"rel01_all_hold",
+"rel02_exact",
+"rel02_all_hold",
+"rel03_exact",
+"rel03_all_hold",
+"rel04_exact",
+"rel04_all_hold",
+"rel05_exact",
+"rel05_all_hold",
+"rel06_exact",
+"rel06_all_hold",
+"rel07_exact",
+"rel07_all_hold",
+"rel08_exact",
+"rel08_all_hold",
+"rel09_exact",
+"rel09_all_hold",
+"rel10_exact",
+"rel10_all_hold",
+"rel11_exact",
+"rel11_all_hold",
+"rel12_exact",
+"rel12_all_hold",
+"rel13_exact",
+"rel13_all_hold",
+"rel14_exact",
+"rel14_all_hold",
+"rel15_exact",
+"rel15_all_hold",
+"rel16_exact",
+"rel16_all_hold",
+"rel17_exact",
+"rel17_all_hold",
+"rel18_exact",
+"rel18_all_hold",
+"rel19_exact",
+"rel19_all_hold",
+"rel20_exact",
+"rel20_all_hold",
+"rel21_exact",
+"rel21_all_hold",
+"rel22_exact",
+"rel22_all_hold",
+"rel23_exact",
+"rel23_all_hold",
+"rel24_exact",
+"rel24_all_hold",
+"rel25_exact",
+"rel25_all_hold",
+"rel26_exact",
+"rel26_failures",
+"rel27_exact",
+"rel27_all_hold",
+"rel28_exact",
+"rel28_all_hold",
+"rel29_exact",
+"rel29_all_hold",
+"rel30_exact",
+"rel30_all_hold",
+"rel31_exact",
+"rel31_all_hold",
+"rel32_exact",
+"rel32_all_hold",
+"rel33_exact",
+"rel33_all_hold",
+"rel34_exact",
+"rel34_all_hold",
+"rel35_exact",
+"rel35_all_hold",
+"rel36_exact",
+"rel36_all_hold",
+"rel37_exact",
+"rel37_all_hold",
+"rel38_exact",
+"rel38_all_hold",
+"rel39_exact",
+"rel39_all_hold",
+"rel40_exact",
+"rel40_all_hold",
+"rel41_exact",
+"rel41_all_hold",
+"rel42_exact",
+"rel42_all_hold",
+"rel43_exact",
+"rel43_all_hold",
+"rel44_exact",
+"rel44_all_hold",
+"rel45_exact",
+"rel45_all_hold",
+"rel46_exact",
+"rel46_all_hold",
+"rel47_exact",
+"rel47_all_hold",
+"rel48_exact",
+"rel48_all_hold",
+"rel49_exact",
+"rel49_all_hold",
+"rel50_exact",
+"rel50_all_hold",
+"rel51_exact",
+"rel51_all_hold",
+"rel52_exact",
+"rel52_all_hold",
+"rel53_exact",
+"rel53_failures",
+"rel54_exact",
+"rel54_failures",
+"rel55_exact",
+"rel55_all_hold",
+"rel56_exact",
+"rel56_all_hold",
+"rel57_exact",
+"rel57_failures",
+"rel58_exact",
+"rel58_all_hold",
+"rel59_exact",
+"rel59_all_hold",
+"rel60_exact",
+"rel60_all_hold",
+"rel61_exact",
+"rel61_all_hold",
+"totals",
+"ratio01_all_reachable",
+"ratio02_all_reachable",
+"ratio03_all_reachable",
+"ratio04_all_reachable",
+"ratio05_all_reachable",
+"ratio06_unreachable",
+"ratio07_all_reachable",
+"ratio08_all_reachable",
+"ratio09_all_reachable"
+]
+}
