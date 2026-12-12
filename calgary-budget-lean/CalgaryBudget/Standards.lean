@@ -119,12 +119,14 @@ Every year 2027 to 2030 is within the limit. -/
 theorem debt_limit_reading_same_year_revenue :
     planYears.all (fun y => withinDebtLimit y.debt y.revenue) = true := by decide +kernel
 
-/-- Under reading A, the share of the limit used, in whole per cent rounded
-down, is 44, 57, 68 and 79 for 2027 to 2030. Page 52's chart prints 45, 57,
-69 and 80, which these figures reach within rounding (44.7, 57.1, 68.8, 79.7).
--/
+/-- Under reading A, the share of the limit used, in whole per cent rounded to
+the nearest, is 45, 57, 69 and 80 for 2027 to 2030: exactly the figures page
+52's chart prints. So the chart measures debt against the same year's budgeted
+total revenue (page 5), which includes government operating grants (page 5,
+Note 3) and is not the audited figure the policy defines (reading B below). -/
 theorem debt_limit_share_reading_same_year :
-    planYears.map (fun y => 1000 * y.debt / (16 * y.revenue)) = [44, 57, 68, 79] := by
+    planYears.map (fun y => (2000 * y.debt + 16 * y.revenue) / (32 * y.revenue)) =
+      [45, 57, 69, 80] := by
   decide +kernel
 
 /-- For 2026 the same reading gives 46.3 per cent, but page 52's chart prints
@@ -133,10 +135,13 @@ In tenths of a per cent. -/
 theorem debt_limit_2026_chart_not_reproduced :
     10000 * y2026.debt / (16 * y2026.revenue) = 463 ∧ (463 : Nat) ≠ 430 := by decide +kernel
 
-/-- Reading B: the policy's own definition (3.1.11). Revenue is "The total
-revenue reported in the City's last available audited annual financial
-statement", with some transfers and ENMAX left out. For the 2030 debt of
-$10,038 million, the limit holds exactly when that revenue is at least
+/-- Reading B: the policy's own definition (3.1.11): "The total revenue
+reported in the City's last available audited annual financial statement, net
+of any transfers from other levels of government reported as revenue, and net
+of contributed or donated tangible capital assets reported as revenue", with
+ENMAX excluded. For a given year's debt the relevant Revenue is the latest
+audited one at that time, which for 2030 does not exist yet. For the 2030 debt
+of $10,038 million, the limit holds exactly when that Revenue is at least
 $6,274 million. -/
 theorem debt_limit_2030_needs_revenue (r : Nat) :
     withinDebtLimit y2030.debt r = true ↔ 6274 ≤ r := by
@@ -147,20 +152,76 @@ theorem debt_limit_2029_needs_revenue (r : Nat) :
     withinDebtLimit y2029.debt r = true ↔ 4955 ≤ r := by
   simp only [withinDebtLimit, y2029, decide_eq_true_eq]; omega
 
-/-- For comparison: the 2025 Annual Financial Report gives total revenues
-before external transfers of $5,659,238 thousand, of which $507,117 thousand
-is equity in earnings of ENMAX. Without ENMAX that is $5,152 million (rounded
-down), which is $1,122 million short of the 2030 threshold. Premise: that
-figure is close to the policy's Revenue; the policy's other exclusions were
-not applied. -/
-theorem debt_limit_2030_against_2025_revenue :
-    (5659238 - 507117) / 1000 = 5152 ∧ 6274 - 5152 = 1122 ∧
-      withinDebtLimit y2030.debt 5152 = false := by decide +kernel
+/-- One audited year, from the Consolidated Statement of Operations (2025
+page 41, 2024 page 43, 2023 page 43), in thousands. ENMAX can be a loss, so
+these are integers. See standards/sources/calgary-debt-limit-notes.txt. -/
+structure Audited where
+  totalRevenues : Int
+  operatingTransfers : Int
+  enmax : Int
+  developerContributions : Int
+  printedLimit : Int
 
-/-- Fiscal Stability Reserve policy (CFO002), clause C: minimum 5 per cent;
-clause D: target 15 per cent. Reading A: these apply to the uncommitted
-balance as page 52 prints it. Every year 2026 to 2030 is at or above the
-minimum. -/
+def a2023 : Audited := ⟨4606195, 179306, -15608, 188830, 7697013⟩
+def a2024 : Audited := ⟨4915027, 178613, 181248, 145368, 7806635⟩
+def a2025 : Audited := ⟨5659238, 212595, 507117, 202137, 8566813⟩
+
+/-- Revenue as the City's reports compute it: total revenues plus all other
+contributions and transfers, less capital grants, less contributed assets,
+less ENMAX. That comes to total revenues plus developer contributions less
+ENMAX. Operating grants stay in. -/
+def revenueAsReported (a : Audited) : Int := a.totalRevenues + a.developerContributions - a.enmax
+
+/-- Revenue read literally: "net of any transfers from other levels of
+government", so operating grants come out as well. -/
+def revenueLiteral (a : Audited) : Int := revenueAsReported a - a.operatingTransfers
+
+/-- 1.6 times the reports' Revenue matches the printed debt limit to the
+nearest thousand in all three years (16 × revenue is within 5 of 10 × the
+printed limit). This is how the City's own audited notes apply 6.2.1. -/
+theorem debt_limit_reports_method_reproduced :
+    [a2023, a2024, a2025].all (fun a =>
+      decide ((16 * revenueAsReported a - 10 * a.printedLimit).natAbs ≤ 5)) = true := by
+  decide +kernel
+
+/-- The literal reading does not reproduce any printed limit: it is off by
+more than $250 million of limit every year. So the reports take out capital
+grants but leave operating grants in, while 3.1.11 says "any transfers". -/
+theorem debt_limit_literal_reading_not_reports_method :
+    [a2023, a2024, a2025].all (fun a =>
+      decide (2500000 < (16 * revenueLiteral a - 10 * a.printedLimit).natAbs)) = true := by
+  decide +kernel
+
+/-- Measured against 2025's audited Revenue as the reports compute it
+($5,354,258 thousand, a limit of $8,566.8 million), the planned debt is within
+the limit in 2027, 2028 and 2029 and over it in 2030. In thousands. -/
+theorem debt_limit_against_2025_revenue_reported :
+    planYears.map (fun y => decide (10 * (1000 * (y.debt : Int)) ≤ 16 * revenueAsReported a2025)) =
+      [true, true, true, false] := by
+  decide +kernel
+
+/-- The same against 2025's Revenue read literally ($5,141,663 thousand). -/
+theorem debt_limit_against_2025_revenue_literal :
+    planYears.map (fun y => decide (10 * (1000 * (y.debt : Int)) ≤ 16 * revenueLiteral a2025)) =
+      [true, true, true, false] := by
+  decide +kernel
+
+/-- How far 2025's audited Revenue is below the exact 2030 threshold of
+$6,273.75 million (10 × 10,038 = 16 × 6,273.75): $919.5 million as the reports
+compute it, $1,132.1 million read literally. In thousands. -/
+theorem debt_limit_2030_gap_from_2025 :
+    6273750 - revenueAsReported a2025 = 919492 ∧ 6273750 - revenueLiteral a2025 = 1132087 := by
+  decide +kernel
+
+/-- Fiscal Stability Reserve policy (CFO002), clause C: "The minimum FSR
+balance is set at 5% of The City's tax-supported gross operating expenditure
+(net of recoveries), excluding the utilities." Clause D: "The target balance
+for the reserve is to be 15%" of the same. The policy text does not say whether
+committed money counts. Reading A: only the uncommitted balance counts, as page
+52 prints it. The 2023 Annual Financial Report (page 28) says Council approved
+this in December 2023 (EC2023-1211); that decision itself was not read. The
+base is taken as page 52's "operating spending", whose definition the budget
+does not give. Every year 2026 to 2030 is at or above the minimum. -/
 theorem fsr_minimum_uncommitted_reading :
     allYears.all (fun y => decide (500 ≤ y.fsrPct)) = true := by decide +kernel
 

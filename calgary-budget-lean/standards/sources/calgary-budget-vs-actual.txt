@@ -1,17 +1,27 @@
-NOT READ FROM THE DOCUMENT. This file was made from a web fetch tool's
-summary of the PDF, not from the PDF itself. Re-make it from the PDF.
-
 City of Calgary Annual Financial Reports, Financial Statement Discussion and
-Analysis, "Revenues – Budget to actual comparison" and "Expenses – Budget to
+Analysis, "Revenues - Budget to actual comparison" and "Expenses - Budget to
 actual comparison". For the year ended December 31, in thousands of dollars.
-Read 2026-12-12 through a fetch tool that returned the tables row by row.
-The script check in standards/check_sources.py confirms each table's rows add
-to its printed total and each variance equals actual minus budget, which
-catches most copying errors but not all.
 
-2025: https://www.calgary.ca/content/dam/www/cfod/finance/documents/2025-Annual-Financial-Report.pdf (pages 14 and 16)
-2024: https://www-prd.calgary.ca/content/dam/www/cfod/finance/documents/Finance-2024-Annual-Report.pdf (pages 18 and 20)
-2023: https://www-prd.calgary.ca/content/dam/www/cfod/finance/documents/Finance-2023-Annual-Report.pdf (pages 18 and 19)
+Read 2026-12-12 from text John extracted from each whole report and supplied:
+full/2023-annual-financial-report.txt, full/2024-annual-financial-report.txt
+and full/2025-annual-financial-report.txt. Every page footer from 1 to the last
+page (128, 127 and 131) is present in each, so no page is missing. The figures
+below were checked by script (standards/verify_actuals.py) against the lines
+in those files: all 90 match. standards/check_sources.py also confirms each
+table's rows add to its printed total and the printed variances.
+
+2025 report: revenue table page 14, expense table page 16.
+https://www.calgary.ca/content/dam/www/cfod/finance/documents/2025-Annual-Financial-Report.pdf
+2024 report: revenue table page 18, expense table page 20.
+https://www-prd.calgary.ca/content/dam/www/cfod/finance/documents/Finance-2024-Annual-Report.pdf
+2023 report: revenue table page 18, expense table page 20.
+https://www-prd.calgary.ca/content/dam/www/cfod/finance/documents/Finance-2023-Annual-Report.pdf
+
+The ENMAX row's wording differs by year ("Equity in (loss) earnings of ENMAX
+Corporation" in 2023, "Equity in earnings of ENMAX Corporation" in 2024,
+"Equity in earnings of ENMAX" in 2025). The expense tables also print budgeted
+and actual amortization, which is not copied here: the budget excludes it.
+The expense total row has no label in the reports.
 
 Revenue line | Budget 2023 | Actual 2023 | Budget 2024 | Actual 2024 | Budget 2025 | Actual 2025
 Net taxes available for municipal purposes | 2,370,532 | 2,607,604 | 2,544,594 | 2,627,877 | 2,693,849 | 2,711,231

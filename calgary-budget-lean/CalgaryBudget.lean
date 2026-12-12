@@ -207,7 +207,11 @@ budget-to-actual record, and GFOA guidance), with each reading named.
 #print axioms CalgaryBudget.Standards.debt_limit_2026_chart_not_reproduced
 #print axioms CalgaryBudget.Standards.debt_limit_2030_needs_revenue
 #print axioms CalgaryBudget.Standards.debt_limit_2029_needs_revenue
-#print axioms CalgaryBudget.Standards.debt_limit_2030_against_2025_revenue
+#print axioms CalgaryBudget.Standards.debt_limit_reports_method_reproduced
+#print axioms CalgaryBudget.Standards.debt_limit_literal_reading_not_reports_method
+#print axioms CalgaryBudget.Standards.debt_limit_against_2025_revenue_reported
+#print axioms CalgaryBudget.Standards.debt_limit_against_2025_revenue_literal
+#print axioms CalgaryBudget.Standards.debt_limit_2030_gap_from_2025
 #print axioms CalgaryBudget.Standards.fsr_minimum_uncommitted_reading
 #print axioms CalgaryBudget.Standards.fsr_target_uncommitted_reading
 #print axioms CalgaryBudget.Standards.fsr_margin_shrinks

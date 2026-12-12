@@ -1,0 +1,36 @@
+How the City's audited reports compute the Debt Policy limit, 2023-2025.
+From John's full-text copies in full/ (read 2026-12-12). In thousands.
+
+Notes to the consolidated financial statements, word for word (2025 note 15 f,
+page 69; 2024 note 15 f, page 71; 2023 note 16 g, page 75):
+"The debt limit is calculated at 1.6 times revenue (as defined in The City's
+Debt Policy CP2020-05) and the debt service limit is calculated at 0.28 times
+revenue. Incurring debt beyond these limits requires approval by Council."
+
+Year | Total debt limit (1.6 times revenue) | Total debt | Per cent used | Total debt service limit (0.28 times revenue) | Total debt service | Per cent used
+2025 | 8,566,813 | 3,113,313 | 36.34% | 1,499,192 | 762,031 | 50.83%
+2024 | 7,806,635 | 3,134,275 | 40.15% | 1,366,161 | 738,974 | 54.09%
+2023 | 7,697,013 | 3,075,366 | 39.96% | 1,346,977 | 617,440 | 45.84%
+
+Consolidated Statement of Operations and Accumulated Surplus (2025 page 41,
+2024 page 43, 2023 page 43), actuals:
+
+Year | Total revenues | Government transfers related to operating | Equity in earnings of ENMAX | Developer contributions | Government transfers related to capital | Developer contributions-in-kind related to capital
+2025 | 5,659,238 | 212,595 | 507,117 | 202,137 | 834,130 | 583,487
+2024 | 4,915,027 | 178,613 | 181,248 | 145,368 | 684,848 | 345,075
+2023 | 4,606,195 | 179,306 | -15,608 | 188,830 | 462,316 | 288,695
+
+The notes do not show the Revenue figure itself. Working back (my
+arithmetic, checked in Lean): the printed limits equal 1.6 times
+  total revenues + developer contributions - ENMAX
+  = (total revenues + all other contributions and transfers)
+    - government transfers related to capital
+    - developer contributions-in-kind - ENMAX
+which is 5,354,258 for 2025, 4,879,147 for 2024 and 4,810,633 for 2023
+(1.6 times each, rounded to the thousand, gives the printed limit). Operating
+grants (government transfers related to operating) stay in.
+
+Policy 3.1.11 says "net of any transfers from other levels of government
+reported as revenue". Read literally, operating grants come out too, which
+gives 5,141,663 for 2025, 4,700,534 for 2024 and 4,631,327 for 2023. The
+printed limits do not fit that reading.

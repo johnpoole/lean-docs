@@ -1,18 +1,90 @@
-NOT READ FROM THE DOCUMENT. This file was made from a web fetch tool's
-summary of the PDF, not from the PDF itself. Re-make it from the PDF.
-
 City of Calgary Council Policy CP2020-05, Debt Policy. Adopted by Council
-November 2, 2020, effective January 1, 2021.
+November 2, 2020; effective 2021 January 1; "Last Amended: N/A".
 https://www.calgary.ca/content/dam/www/ca/city-clerks/documents/council-policy-library/cp2020-05-debt-policy.pdf
-Read 2026-12-12 through a fetch tool that returns quotes of at most 125
-characters, so most clauses below are close paraphrase, not verbatim. The
-quoted parts are verbatim. A full verbatim copy has not been made.
 
-3.1.11 Revenue: "The total revenue reported in the City's last available audited annual financial statement", net of certain transfers and contributed assets; revenue of listed City authorities included; ENMAX Corporation excluded.
-3.1.19 Total Debt: all outstanding principal on borrowings made or guaranteed by the municipality, less principal the City is entitled to recover (debentures, bonds, commercial paper, leases, PPP participation, loans, loan guarantees).
-3.1.20 Total Debt Service: "All principal and interest payments with respect to debt as defined above" payable within 12 months, less recoverable amounts.
+Read 2026-12-12 from the PDF itself (8 pages), which John supplied. The full
+text, extracted with pdftotext, is in full/cp2020-05-debt-policy.txt, and the
+PDF is full/cp2020-05-debt-policy.pdf. Every clause was read. The clauses the
+budget check uses are copied below word for word.
+
+3.1.11 Revenue
+"The total revenue reported in the City's last available audited annual
+financial statement, net of any transfers from other levels of government
+reported as revenue, and net of contributed or donated tangible capital assets
+reported as revenue. Sources of revenue include but are not limited to the
+following: property taxes, revitalization and improvement levies, business
+taxes, sales of goods and services, investment income, fines and penalties,
+licenses, permits, fees, or other miscellaneous revenue."
+"ENMAX Corporation, a wholly owned subsidiary of The City, is excluded from the
+debt limit calculation."
+
+3.1.19 Total Debt
+"Includes all principal that is outstanding at the calculation time on all
+borrowings made or guaranteed by the municipality, less any principal the City
+is entitled to recover at the calculation time. Debt may be in a form of a
+debenture, bond, commercial paper, promissory note, lease of capital property,
+participation in a Public Private Partnership (PPP), loan, loan guarantee or
+other form of contractual long-term financial commitment or guarantee."
+
+6.2 Debt Limits
 6.2.1 "Total Debt shall not exceed 1.6 times Revenue."
 6.2.2 "Total Debt service shall not exceed 0.28 times Revenue."
-6.2.3 City tax-supported debt service at most 10% of City tax-supported gross expenditures (net of recoveries).
-6.2.4 If a limit is exceeded, Administration prepares a plan to return within the limit in the next budget cycle.
-6.5.1 Target credit ratings: AA (high) DBRS, AA+ S&P.
+6.2.3 "The limit for the City Tax-Supported Debt service is a maximum of 10% City
+Tax-Supported Gross Expenditures (net of recoveries)."
+6.2.4 "If any Debt Limits are exceeded, Administration will prepare a
+recommended plan for returning to the limit or below within the next budget
+cycle."
+
+6.5.1 Credit rating: "The City will strive to maintain or improve its current
+Credit Rating ("AA (high)" according to DBRS Morningstar and "AA+" according to
+Standard & Poor's Global Ratings) ..."
+
+What changed from the earlier, secondhand copy: 3.1.11 says "net of any
+transfers from other levels of government reported as revenue". The earlier
+copy said only "certain transfers". Read literally, that takes out operating
+grants as well as capital grants. The City's own annual reports take out only
+capital grants: see calgary-debt-limit-notes.txt.
+
+Clause by clause, against the 2027-2030 budget:
+1.1-1.4, 2.1 (purpose and principles): no figure to test. 1.4 (new debt
+  approved by borrowing bylaw) is about later steps, not the budget.
+3.1.1-3.1.20 (definitions): used by 6.2 as above; 3.2 adopts the MGA's
+  borrowing definitions (sections 251-263, 264-268), not read for this check.
+4, 5 (applicability, legislative authority): no figure to test.
+6.1.1-6.1.4 (categories, funding source for every debt): the budget's chart
+  splits debt into the three categories; the funding-source rule is about each
+  borrowing and cannot be checked from the budget.
+6.2.1: tested in Lean (Standards.lean, debt_limit_*).
+6.2.2, 6.2.3 (debt service limits): the budget prints no debt service figures
+  for 2027-2030, so these cannot be checked from it.
+6.2.4: applies only if a limit is exceeded; see 6.2.1.
+6.2.5 (report debt per capita and as a share of assessment): page 52 prints
+  net debt per capita; no figure to test against.
+6.3, 6.4, 6.7 (terms, structure, derivatives): about individual borrowings;
+  cannot be checked from the budget.
+6.5.1 (credit rating): page 52 expects AA+ (S&P) every year, the same as the
+  policy's stated current rating. That is the budget's own expectation, not an
+  outside fact.
+6.6 (review at least once every five years): the policy was adopted
+  2020-11-02, and section 9 (Reviews) is empty. Whether a review has happened
+  since is not shown in the document.
+
+Points found by the second reader (a separate agent that did not see the
+Lean), checked against the sources:
+- The 2023 Annual Financial Report (page 25) says: "The City's Debt Policy
+  provides guidance on debt and debt servicing limits at an internal maximum
+  level of 80 per cent". The policy text has no 80 per cent figure. On the
+  budget's own basis (same-year budgeted revenue), 2030 uses 79.7 per cent of
+  the limit, which page 52's chart rounds to 80.
+- 3.1.11's sentence "ENMAX Corporation ... is excluded from the debt limit
+  calculation" sits in the Revenue definition but does not say whether it
+  means ENMAX's revenue, its debt, or both. The City's reports take ENMAX's
+  equity earnings out of Revenue, and the budget's total debt "excludes
+  debenture attributable to ENMAX Corporation". If ENMAX's earnings stayed in,
+  2025's literal Revenue would be $5,648,780 thousand; 2030's debt is over the
+  limit on that figure too.
+- 3.1.19 counts guarantees, PPP liabilities and capital leases as debt. The
+  budget does not say whether its "Total outstanding debt" includes them.
+- Page 52's chart: 2026 (43 per cent) is not reproduced by the same-year
+  revenue, by the budget's "Revenues per annual report" line (page 5 area,
+  $5,316 million for 2026), or by 2025's audited Revenue.

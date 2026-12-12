@@ -123,6 +123,10 @@ the United States and Canada) as the standard from beyond Alberta, and which
 sections and policies to use.
 
 Sources are copied into `standards/sources/` with where and how each was read.
+Full texts are in `standards/sources/full/`: both policy PDFs and their
+extracted text, and John's full-text extracts of the 2023, 2024 and 2025 annual
+reports (every page present). `standards/verify_actuals.py` checks every
+copied budget-to-actual figure against those extracts (all 90 match).
 `standards/check_sources.py` checks the copied budget-to-actual tables add up.
 `standards/gen_track.py` writes `CalgaryBudget/StandardsTrack.lean`.
 `standards/build_page.py` writes `viewer/standards.html` (plain language).
@@ -135,10 +139,14 @@ Results, with Lean names (all in `CalgaryBudget.Standards`):
 | MGA 283.1 financial plan, 3 years | | met (4 years) | `mga_283_1_operating_years` |
 | MGA 283.1 capital plan, 5 years | "2031+" counts / does not | met / not met | `mga_283_1_capital_years` |
 | MGA 358.1 tax ratio 5:1 | Calgary not non-conforming | 2027 met (4.35); 2028-30 not printed | `mga_358_1_tax_ratio_2027` |
-| Debt Policy 6.2.1, debt ≤ 1.6 × Revenue | same-year budgeted revenue | met; 44.7 to 79.7 % of limit | `debt_limit_reading_same_year_revenue`, `debt_limit_share_reading_same_year` |
-| | policy's audited revenue | 2030 needs ≥ $6,274M; 2025 ≈ $5,152M | `debt_limit_2030_needs_revenue`, `debt_limit_2029_needs_revenue`, `debt_limit_2030_against_2025_revenue` |
+| Debt Policy 6.2.1, debt ≤ 1.6 × Revenue | same-year budgeted revenue | met; 45, 57, 69, 80 % of limit, exactly page 52's chart | `debt_limit_reading_same_year_revenue`, `debt_limit_share_reading_same_year` |
+| | policy's audited revenue (3.1.11) | 2030 needs ≥ $6,274M; 2029 ≥ $4,955M | `debt_limit_2030_needs_revenue`, `debt_limit_2029_needs_revenue` |
+| | audited revenue as the City's reports compute it (operating grants left in) | reproduces the printed 2023-25 limits; 2025 = $5,354M; 2030 over, 2027-29 within | `debt_limit_reports_method_reproduced`, `debt_limit_against_2025_revenue_reported`, `debt_limit_2030_gap_from_2025` |
+| | audited revenue read literally ("any transfers" out) | does not reproduce the printed limits; 2025 = $5,142M; 2030 over, 2027-29 within | `debt_limit_literal_reading_not_reports_method`, `debt_limit_against_2025_revenue_literal`, `debt_limit_2030_gap_from_2025` |
+| Debt Policy 6.2.2, 6.2.3 debt service | | cannot check: budget prints no debt service | none |
 | | page 52 chart, 2026 | 43 % printed, 46.3 % computed | `debt_limit_2026_chart_not_reproduced` |
-| FSR minimum 5 % / target 15 % | budget's uncommitted % | min met (0.19 pts in 2030); target never | `fsr_minimum_uncommitted_reading`, `fsr_target_uncommitted_reading`, `fsr_margin_shrinks` |
+| FSR clause B, one-time spending ≤ projected investment income | | cannot check: budget prints neither; policy says three-year cycle, budget is four | none |
+| FSR minimum 5 % / target 15 % | uncommitted balance (EC2023-1211, as reported in the 2023 annual report) | min met (0.19 pts in 2030); target never | `fsr_minimum_uncommitted_reading`, `fsr_target_uncommitted_reading`, `fsr_margin_shrinks` |
 | | against page 5 ongoing spending | 2030 under 5 % | `fsr_minimum_against_ongoing` |
 | GFOA structural balance | all revenue recurring / "All other revenue" one-time | met / short $42M and $40M in 2026-27 | `structural_balance_*` |
 | GFOA two months' reserve | uncommitted FSR stands in | not met any year | `gfoa_two_months_not_met` |
@@ -155,13 +163,25 @@ itself and got the same results, plus the further reading added as
 2027-2030 budget is prepared like the 2023-2025 ones; that the uncommitted FSR
 can stand in for GFOA's fund balance; that Calgary is not a non-conforming
 municipality under MGA 358.1. Not read: the debt limit regulation, the Calgary
-Charter regulation, the Long Range Financial Plan, rating agency methods. The
-Debt Policy, FSR policy and annual report tables were **not read from the
-documents**: a web fetch tool read the PDFs and returned short quotes and a
-summary. The PDFs could not be downloaded here (calgary.ca is not reachable
-from the workspace, and the cloud browser saves PDFs instead of showing them).
-Until they are read directly, the debt, reserve and `track_` results rest on
-secondhand text.
+Charter regulation, the Long Range Financial Plan, rating agency methods,
+Council decision EC2023-1211 itself (known only from the 2023 annual report).
+
+Source reading, redone 2026-12-12: the Debt Policy and FSR policy were first
+read through a web tool's short quotes and summary. They have now been read
+whole from the PDFs John supplied, and the 2023-2025 reports from his full
+text extracts. Every clause of both policies is accounted for in
+`standards/sources/calgary-debt-policy.txt` and `calgary-fsr-policy.txt`. What
+changed: Debt Policy 3.1.11 takes out "any transfers from other levels of
+government", not "certain transfers", so the old 2025 comparison ($5,152M,
+total revenue less ENMAX) was replaced by the City's own method and the literal
+reading; the old `debt_limit_2030_against_2025_revenue` is gone. The chart
+share is now shown to match page 52 exactly. The FSR uncommitted reading now
+rests on the 2023 annual report's account of EC2023-1211. FSR clause B and Debt
+Policy 6.2.2-6.2.3 are recorded as not checkable. The second reader also pointed out that the
+2023 annual report names an "internal maximum level of 80 per cent" of the
+limit, which is not in the policy text; the budget's own 2030 figure is 79.7
+per cent. That is recorded in the source notes, not encoded. All 90 budget-to-actual
+figures were unchanged, so the `track_` results are unchanged.
 
 ## Files
 

@@ -1,22 +1,63 @@
-NOT READ FROM THE DOCUMENT. This file was made from a web fetch tool's
-summary of the PDF, not from the PDF itself. Re-make it from the PDF.
-
 City of Calgary Council Policy CFO002, Fiscal Stability Reserve. Effective
-2005 January 31; amended 2007 December 10 and 2008 November 20.
+2005 January 31; amended 2007 December 10 and 2008 November 20; policy number
+changed in 2010.
 https://www.calgary.ca/CA/city-clerks/Documents/Council-policy-library/cfo002-Fiscal-Stability-Reserve.pdf
-Read 2026-12-12 through a fetch tool (quotes of at most 125 characters).
-Quoted parts are verbatim.
 
-Clause C: "The minimum FSR balance is set at 5% of" "The City's tax-supported gross operating expenditure (net of recoveries), excluding the utilities."
-Clause D: "The target balance for the reserve is to be 15% of" "the tax-supported gross operating expenditure (net of recoveries), excluding the utilities."
-No maximum is set. The policy does not say whether the minimum applies to the
-total balance or the uncommitted balance.
+Read 2026-12-12 from the PDF itself (2 pages), which John supplied. The full
+text is in full/cfo002-fiscal-stability-reserve.txt and the PDF in
+full/cfo002-fiscal-stability-reserve.pdf. Every clause was read. Policy
+clauses, word for word:
 
-The budget's own glossary (pages 399-400) repeats the 5 and 15 per cent
-figures, measured against "gross annual operating expenditures (net of
+A. "The reserve is to be used for the following purposes: a contingency fund
+for operational emergencies, urgent or contingency capital expenditures, and to
+compensate for unplanned revenue reductions with significant financial
+impacts; investment income from the reserve would be used to fund one-time
+operating budget expenditures."
+B. "Budgeted one-time operating expenditures funded from the FSR for the
+three-year business planning and budgeting cycle are to be funded to a limit of
+the investment income projected for the reserve during the same three-year
+period."
+C. "The minimum FSR balance is set at 5% of The City's tax-supported gross
+operating expenditure (net of recoveries), excluding the utilities."
+D. "The target balance for the reserve is to be 15% of the tax-supported gross
+operating expenditure (net of recoveries), excluding the utilities."
+E. "Any favourable corporate operating budget variances are to be transferred
+to the Reserve."
+F. "Investment income earned on the Reserve's funds is added to the Reserve."
+G. "Previously committed one-time contingent funds that are no longer required
+for their original purpose, such as recoveries from provisions for tax losses,
+legal claims or environmental provisions, are to be transferred to the
+reserve."
+
+The policy text does not say whether C and D apply to the whole balance or to
+the uncommitted balance. The 2023 Annual Financial Report (page 28, in
+full/2023-annual-financial-report.txt) says: "In December 2023 (EC2023-1211),
+Council approved the recommendation to simplify the name to FSR and clarify
+that committed amounts are excluded from the reserve balance when comparing to
+its minimum and target balances." That Council decision was not read itself;
+the policy PDF in the library does not include it.
+
+The same report says: "In July 2021 (PFC2021-1002), Council approved the
+merger of the Fiscal Stability Reserve (FSR) with the Budget Savings Account
+(BSA) ... New terms for the merged reserves will be brought forward for
+Council's approval within the 2023-2026 budget cycle." The policy PDF shows no
+amendment after 2008.
+
+The 2023 and 2025 reports state the base as "tax-supported gross expenditures
+(net of recoveries)", without "operating" or "excluding the utilities". Page
+52 of the budget states its base as "operating spending". The budget's own
+glossary (page 399) says "gross annual operating expenditures (net of
 recoveries and exclusive of utilities)".
 
-Also read: Council Policy CFO013, Reserves (effective December 6, 2010,
-revised November 3, 2016). It sets no figures; it requires an action plan when
-a reserve "does not maintain its applicable minimum target balance as approved
-by Council".
+Clause by clause, against the 2027-2030 budget:
+A, E, F, G: what the reserve is for and what goes into it. No figure in the
+  budget to test them against.
+B: cannot be checked. The budget does not print the FSR's projected
+  investment income or how much one-time spending the FSR funds. The clause
+  also speaks of a three-year cycle; the budget covers four years (2027-2030).
+C, D: tested in Lean (Standards.lean, fsr_*), on the uncommitted balance page
+  52 prints, which is the reading EC2023-1211 is reported to have approved.
+Procedure bullets: say how Finance shows FSR funding in budgets and that
+  surpluses and investment income go into the reserve; nothing to test.
+Background and Purpose: no rule to test. Purpose says the policy provides a
+  "maximum balance"; clauses A to G set a minimum and a target but no maximum.
