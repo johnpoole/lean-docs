@@ -32,6 +32,9 @@
    "Quot.sound"
   ],
   "undefined_terms_outside_source": [],
+  "data_id_width_matches_autosar": [],
+  "secured_pdu_field_count_matches_autosar": [],
+  "mac_truncation_matches_profile3": [],
   "attacker_with_secret_logs_in": [],
   "seed_determines_the_key": [],
   "symmetric_tag_is_forgeable_after_firmware_dump": [],

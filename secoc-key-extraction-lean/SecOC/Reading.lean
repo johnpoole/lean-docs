@@ -35,9 +35,9 @@ def problems : List Problem := [
   -- §2.1 (4)
   { entry := 11, kind := 2, note := "The text gives the Reset Flag's width only as 'the least few significant few bits'; it is pinned to 2 bits only by the Freshness Value figure and the decoded message (RESET_FLAG = 2)." },
   -- §2.1 (4)
-  { entry := 11, kind := 3, note := "The Freshness Value figure's internal bit boundaries are imprecise: the Message Counter's width and the Reset Counter's low bound cannot be read off the diagram exactly. Only the totals (FV = 48 bits, truncated FV = 4 bits, Reset Flag bracket = 2 bits) are firm." },
+  { entry := 11, kind := 3, note := "The Freshness Value figure's internal bit boundaries are imprecise: the Message Counter's width and the Reset Counter's low bound cannot be read off the diagram exactly. Only the totals (FV = 48 bits, truncated FV = 4 bits, Reset Flag bracket = 2 bits) are firm. The AUTOSAR PRS (R20-11, section 5.1.1) leaves the Freshness Value's internal structure to the implementer, so this subdivision is the ECU maker's design and is not fixed by the standard." },
   -- §2.3
-  { entry := 13, kind := 3, note := "The text names the three MAC-input fields but not their bit widths; the widths (ID 16, payload 32, FV 48, total 96) appear only in the figure." },
+  { entry := 13, kind := 3, note := "The text names the three MAC-input fields but not their bit widths; the widths (ID 16, payload 32, FV 48, total 96) appear only in the figure. AUTOSAR (PRS_SecOc_00208) fixes the Data Identifier at a full 16 bits and Big-Endian encoding, matching the figure's 16-bit Message ID and settling the byte order the post leaves unstated." },
   -- §2.3
   { entry := 14, kind := 3, note := "The text says 'the upper bits of the MAC' without a number; the figure fixes it at the top 28 bits of 128." },
   -- §2.4

@@ -2,6 +2,7 @@ import SecOC.Catalogue
 import SecOC.Checks
 import SecOC.Reading
 import SecOC.Model
+import SecOC.Autosar
 
 /-!
 # Extracting SecOC keys from a 2021 Toyota RAV4 Prime — a Lean 4 formalization
@@ -56,6 +57,11 @@ which Lean cannot certify from inside.
 #print axioms SecOC.Reading.inconsistencies
 #print axioms SecOC.Reading.every_undefined_term_has_an_outside_source
 #print axioms SecOC.Reading.undefined_terms_outside_source
+
+-- AUTOSAR cross-check (targeted, outside standard)
+#print axioms SecOC.Autosar.data_id_width_matches_autosar
+#print axioms SecOC.Autosar.secured_pdu_field_count_matches_autosar
+#print axioms SecOC.Autosar.mac_truncation_matches_profile3
 
 -- Model (Part 3, targeted)
 #print axioms SecOC.Model.attacker_with_secret_logs_in
