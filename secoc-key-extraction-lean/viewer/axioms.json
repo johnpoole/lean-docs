@@ -35,6 +35,18 @@
   "data_id_width_matches_autosar": [],
   "secured_pdu_field_count_matches_autosar": [],
   "mac_truncation_matches_profile3": [],
+  "entrypoint_offset_matches_code": [],
+  "crc_fields_offset_matches_code": [],
+  "crc_window_matches_code": [],
+  "upload_size_matches_code": [],
+  "upload_address_matches_code": [],
+  "security_access_directions_disagree": [],
+  "derivation_and_payload_use_different_modes": [],
+  "counter_width_matches_states": [],
+  "key_update_counter_is_monotonic": [
+   "propext"
+  ],
+  "cmac_width_matches_she": [],
   "attacker_with_secret_logs_in": [],
   "seed_determines_the_key": [],
   "symmetric_tag_is_forgeable_after_firmware_dump": [],

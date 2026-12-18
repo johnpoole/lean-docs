@@ -53,7 +53,7 @@ def problems : List Problem := [
   -- §5.1 (4)
   { entry := 41, kind := 2, note := "'4kb' means 4 KiB: the uploaded block is 0x1000 = 4096 bytes, as the payload layout confirms, not 4 kilobits or 4000 bytes." },
   -- §5.2
-  { entry := 45, kind := 2, note := "The AES mode and length for these operations are not stated; single-block AES-128 (16-byte blocks) is inferred from the seed/key figure and block sizes." },
+  { entry := 45, kind := 4, note := "The companion exploit code the post links (extract_keys.py:101-102) runs the two AES operations in the opposite order: it DECRYPTS the sent data under the 16-byte secret, then ENCRYPTS the seed under the derived key -- the inverse of the post's 'encrypt the data, then decrypt the seed'. Same operands, both directions swapped; the code is the working attack. (The companion code also settles the mode this unit leaves unstated: single-block AES-128 ECB.)" },
   -- §5.3
   { entry := 49, kind := 3, note := "The secret required to encrypt one's own payloads is left out on purpose ('left as an exercise to the reader')." },
   -- §7
@@ -80,9 +80,9 @@ theorem problems_found :
 def ofKind (k : Nat) : Nat := (problems.filter (fun p => p.kind == k)).length
 
 theorem undefined_terms_count : ofKind 1 = 0 := by decide +kernel
-theorem ambiguous_wordings : ofKind 2 = 6 := by decide +kernel
+theorem ambiguous_wordings : ofKind 2 = 5 := by decide +kernel
 theorem gaps : ofKind 3 = 7 := by decide +kernel
-theorem inconsistencies : ofKind 4 = 2 := by decide +kernel
+theorem inconsistencies : ofKind 4 = 3 := by decide +kernel
 
 /-! ## Terms the article uses but never defines
 

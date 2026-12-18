@@ -3,6 +3,8 @@ import SecOC.Checks
 import SecOC.Reading
 import SecOC.Model
 import SecOC.Autosar
+import SecOC.Repo
+import SecOC.She
 
 /-!
 # Extracting SecOC keys from a 2021 Toyota RAV4 Prime — a Lean 4 formalization
@@ -17,6 +19,9 @@ from a 2021 Toyota RAV4 Prime", I CAN Hack, 1 March 2024.
 * `Reading` — a plain-language restatement of every unit and the problems found.
 * `Model` — not part of the neutral pass: three of the article's security
   claims written as logic, with outside assumptions named as hypotheses.
+* `Autosar`, `Repo`, `She` — not part of the neutral pass: premise cross-checks
+  of the article's figures against outside sources (the AUTOSAR SecOC PRS, the
+  companion exploit code, and the AUTOSAR SHE standard), read by hand.
 
 Lean checks only the logic of this formalization. It does not check that the
 formalization captures the article. Units were extracted by script; the field
@@ -62,6 +67,20 @@ which Lean cannot certify from inside.
 #print axioms SecOC.Autosar.data_id_width_matches_autosar
 #print axioms SecOC.Autosar.secured_pdu_field_count_matches_autosar
 #print axioms SecOC.Autosar.mac_truncation_matches_profile3
+
+-- Companion exploit code cross-check (targeted, outside source)
+#print axioms SecOC.Repo.entrypoint_offset_matches_code
+#print axioms SecOC.Repo.crc_fields_offset_matches_code
+#print axioms SecOC.Repo.crc_window_matches_code
+#print axioms SecOC.Repo.upload_size_matches_code
+#print axioms SecOC.Repo.upload_address_matches_code
+#print axioms SecOC.Repo.security_access_directions_disagree
+#print axioms SecOC.Repo.derivation_and_payload_use_different_modes
+
+-- AUTOSAR SHE cross-check (targeted, outside standard)
+#print axioms SecOC.She.counter_width_matches_states
+#print axioms SecOC.She.key_update_counter_is_monotonic
+#print axioms SecOC.She.cmac_width_matches_she
 
 -- Model (Part 3, targeted)
 #print axioms SecOC.Model.attacker_with_secret_logs_in

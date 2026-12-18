@@ -179,6 +179,8 @@ theorem secured_message_fits_a_can_frame : securedMessage.foldl (· + ·) 0 = 8 
 0xFF0. CRC start = 0xFEBF0000, CRC size = 0x0FF0. -/
 
 def uploadSize : Nat := 0x1000
+def entrypointOffset : Nat := 0xFD0
+def crcFieldsOffset : Nat := 0xFE0
 def cmacOffset : Nat := 0xFF0
 def cmacBytes : Nat := 16
 def crcSize : Nat := 0x0FF0
@@ -196,7 +198,8 @@ theorem cmac_ends_the_block : cmacOffset + cmacBytes = uploadSize := by decide
 theorem crc_covers_up_to_the_cmac : crcSize = cmacOffset := by decide
 
 /-- The three header offsets 0xFD0, 0xFE0, 0xFF0 are 16 bytes apart. -/
-theorem header_offsets_are_16_apart : 0xFE0 - 0xFD0 = 16 ∧ 0xFF0 - 0xFE0 = 16 := by decide
+theorem header_offsets_are_16_apart :
+    crcFieldsOffset - entrypointOffset = 16 ∧ cmacOffset - crcFieldsOffset = 16 := by decide
 
 /-- The RAM upload address, the CRC start address and the entrypoint pointer are
 the same address, the start of the payload. -/

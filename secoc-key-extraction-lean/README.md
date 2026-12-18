@@ -27,6 +27,12 @@ few targeted claims as logic — kept separate and labelled.
   payload's layout, and the UDS identifiers. The models cover three claims:
   security access, the symmetric-vs-asymmetric "two mistakes", and the HSM
   signing oracle.
+- **Premise cross-checks** against the outside sources the post leans on, each
+  retrieved and read by hand, kept separate and labelled: the AUTOSAR SecOC
+  Protocol spec (`Autosar.lean`), the companion exploit code the post links
+  (`Repo.lean`), and the AUTOSAR SHE standard (`She.lean`). Lean checks that the
+  numbers typed from each source agree with the post's; it does not read the
+  PDFs or run the code.
 
 ## Status
 
@@ -80,8 +86,8 @@ and the subset below turned into logic.
 
 ### Part 4 — every unit read (`SecOC/Reading.lean`)
 - `every_unit_was_read` — all 68 restated.
-- `problems_found` — 15 problems across 14 units (6 ambiguous/typo, 7 gap,
-  2 inconsistent; 0 undefined-with-no-source).
+- `problems_found` — 15 problems across 14 units (5 ambiguous/typo, 7 gap,
+  3 inconsistent; 0 undefined-with-no-source).
 - `every_undefined_term_has_an_outside_source`,
   `undefined_terms_outside_source` — 12 undefined terms, each defined by an
   outside source, 6 of them cited in the post.
@@ -95,6 +101,51 @@ and the subset below turned into logic.
 - `hsm_oracle_breaks_authenticity`, `oracle_attack_uses_no_key` — uses **A3**
   (the HSM signs any message presented by on-ECU code).
 
+### Part 5 — cross-check against AUTOSAR SecOC (`SecOC/Autosar.lean`, targeted)
+Premise source: AUTOSAR SecOC Protocol Requirements Specification, R20-11
+(`AUTOSAR_PRS_SecOcProtocol.pdf`), typed by hand.
+- `data_id_width_matches_autosar` — the post's 16-bit Message ID is AUTOSAR's
+  full-16-bit Data Id (PRS_SecOc_00208).
+- `secured_pdu_field_count_matches_autosar` — the secured message has AUTOSAR's
+  three content fields (PRS_SecOc_00211).
+- `mac_truncation_matches_profile3` — the 28-bit truncated authenticator matches
+  Profile 3 (PRS_SecOc_00630), not Profile 1's 24 (PRS_SecOc_00610).
+
+AUTOSAR does **not** fix the Freshness Value's internal layout (PRS §5.1.1 leaves
+it to the implementer), so the imprecise counter boundaries flagged in the
+reading of §2.1 are Toyota's design — recorded in prose, not asserted.
+
+### Part 6 — cross-check against the companion code (`SecOC/Repo.lean`, targeted)
+Premise source: the exploit repository the post links, `I-CAN-hack/secoc`, read
+(not run) and cited by `file:line`. The code is ground truth for the attack.
+- `entrypoint_offset_matches_code`, `crc_fields_offset_matches_code`,
+  `crc_window_matches_code`, `upload_size_matches_code`,
+  `upload_address_matches_code` — the post's payload offsets, CRC window, 0x1000
+  size and 0xFEBF0000 address all match the code's constants.
+- `security_access_directions_disagree` — **a discrepancy**: the code runs the
+  security-access AES operations in the inverse order to the post's prose and
+  figure (it decrypts the sent data then encrypts the seed, vs the post's
+  "encrypt the data, then decrypt the seed"). Same operands, both directions
+  swapped. Recorded as an inconsistency in the reading of §5.2.
+- `derivation_and_payload_use_different_modes` — the code fixes the AES modes the
+  post leaves unstated: ECB to derive the key, CBC for the payload.
+
+### Part 7 — cross-check against AUTOSAR SHE (`SecOC/She.lean`, targeted)
+Premise source: AUTOSAR Secure Hardware Extensions, R20-11
+(`AUTOSAR_TR_SecureHardwareExtensions.pdf`), read by hand. The post's §2.4 gives
+no numbers for key update, so this is mostly recorded correspondence.
+- `counter_width_matches_states` — SHE's key-update counter is 28 bits = 2^28
+  states (TR §4.7.9, §4.4).
+- `key_update_counter_is_monotonic` — SHE accepts an update only when the counter
+  strictly increases, so it is anti-rollback *by the standard*. This is a
+  different counter from the SecOC Freshness Trip Counter the reading of §4 found
+  unprotected, so that gap is Toyota's SecOC design, not inherited from SHE.
+- `cmac_width_matches_she` — the post's 16-byte CMAC is a full 128-bit AES-CMAC,
+  the same width as SHE's M3/M5 message MACs (TR §4.9.1).
+
+The SHE §2.4 correspondence that the new key is wrapped under an existing
+authorizing key (never itself) is recorded in prose, not asserted.
+
 `SecOC.lean` runs `#print axioms` on every result listed on the page.
 
 ## Limits
@@ -107,6 +158,11 @@ and the subset below turned into logic.
   figure's internal bit boundaries are imprecise — see the reading of §2.1).
 - The Part 3 results depend on the hand-written models and, for two of them, on
   the outside assumptions A2 and A3, shown beside each result on the page.
+- The Parts 5–7 cross-checks compare the post's numbers against figures typed by
+  hand from outside sources. Lean checks the two typed numbers agree; it does not
+  read the AUTOSAR PDFs or run the companion code (the code was read only). The
+  one discrepancy found (the security-access AES order) rests on reading the
+  companion code, which is the attack's ground truth.
 - Every result also assumes **Lean's own logic is sound**, which Lean cannot
   certify from inside.
 
@@ -118,6 +174,9 @@ SecOC/Catalogue.lean  the 68 units and coverage counts   (generated)
 SecOC/Checks.lean     the post's numbers, checked         (generated)
 SecOC/Reading.lean    the unit-by-unit reading            (generated)
 SecOC/Model.lean      the three security claims as logic  (hand-written)
+SecOC/Autosar.lean    cross-check vs AUTOSAR SecOC PRS     (hand-written)
+SecOC/Repo.lean       cross-check vs the companion code   (hand-written)
+SecOC/She.lean        cross-check vs AUTOSAR SHE           (hand-written)
 viewer/extract.py     reads the saved blog HTML into units
 viewer/build.py       classifies units, checks every quote against the post
 viewer/analysis.py    restatement and problems for every unit (hand-written)
