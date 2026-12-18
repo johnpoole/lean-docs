@@ -5,6 +5,14 @@ The steps used for every document in this repository, in order.
 1. **Read the whole source.** Extract the text, and check for pages where the
    extraction missed text (compare against OCR). Read figures that carry
    content. Never work from secondhand coverage.
+   Where the document's checkable facts — its numbers, structures or
+   identifiers — derive from a named external source (a standard, a manual, a
+   cited dataset, or a companion artifact such as the document's own code
+   repository), treat that source as part of what to retrieve: fetch it and
+   read the parts the document leans on, so the figures it states can be
+   checked against their authority in step 3 rather than only named. Where a
+   source is paywalled or cannot be reached, name it as the authority and
+   record that it was not retrieved.
 2. **Catalogue neutrally.** One entry per unit the document itself defines
    (a lettered policy, a commitment sentence), in document order, with page,
    and a short verbatim quote. Record a strength label (must, should, may)
@@ -20,7 +28,9 @@ The steps used for every document in this repository, in order.
    A restatement says what the entry says and adds no interpretation. For
    each term the document uses but never defines, note whether anything
    outside the document defines it (a statute, a manual, common usage) and
-   name that source; do not supply a meaning.
+   name that source; do not supply a meaning. Where that source is the
+   authority for a figure a check relies on, retrieve and cross-check it in
+   the premise step (step 3), not merely name it.
    (`curling-rules-lean/viewer/analysis.py` is the model.)
 3. **Generate the Lean project** from that table: the catalogue and
    mechanical checks. Assert a count as a theorem only when it proves
@@ -38,7 +48,16 @@ The steps used for every document in this repository, in order.
      paragraph, by a second reader who has not seen the first encoding;
    - a fact the document states: check it by arithmetic or against a cited
      outside source;
-   - an outside assumption: give its source, or label it unsupported.
+   - an outside assumption: give its source, or label it unsupported;
+   - a figure or structure the document takes from a named external standard
+     or companion source (a spec, a manual, a cited dataset, the document's
+     own code repository): retrieve that source (step 1) and cross-check the
+     document's figure against it, recording the source, the requirement or
+     location within it, and a verdict. This cross-check is targeted, not part
+     of the neutral pass, so it goes in its own file; make each result tie the
+     document's own encoded number to the external figure, not two values
+     typed side by side, or it proves nothing. Where the source cannot be
+     retrieved, name it as the authority and say it was not retrieved.
    **Outside standards must apply to the author.** Before testing a
    document against an outside standard, write down why that standard
    applies to the body that wrote the document: a law that binds it, its own
