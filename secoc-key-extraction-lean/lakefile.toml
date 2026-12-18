@@ -1,0 +1,5 @@
+name = "SecOC"
+defaultTargets = ["SecOC"]
+
+[[lean_lib]]
+name = "SecOC"

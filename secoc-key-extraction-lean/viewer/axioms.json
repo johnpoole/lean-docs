@@ -1,0 +1,42 @@
+{
+ "lean": "4.36.0",
+ "axioms": {
+  "catalogue_size": [],
+  "count_spec": [],
+  "count_reference": [],
+  "count_narrative": [],
+  "forms_partition": [],
+  "count_units_with_a_footnote_marker": [],
+  "sections_run_in_order": [],
+  "mac_input_fields_fill_96_bits": [],
+  "secured_message_is_eight_bytes": [],
+  "truncated_fv_window_matches_the_message": [],
+  "secured_message_fits_a_can_frame": [],
+  "upload_is_four_kib": [],
+  "cmac_ends_the_block": [],
+  "crc_covers_up_to_the_cmac": [],
+  "header_offsets_are_16_apart": [],
+  "addresses_agree": [],
+  "update_uses_seven_distinct_sids": [],
+  "temp_key_ids_are_eight_consecutive": [],
+  "security_access_response_sid": [],
+  "every_unit_was_read": [],
+  "problems_found": [],
+  "undefined_terms_count": [],
+  "ambiguous_wordings": [],
+  "gaps": [],
+  "inconsistencies": [],
+  "every_undefined_term_has_an_outside_source": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "undefined_terms_outside_source": [],
+  "attacker_with_secret_logs_in": [],
+  "seed_determines_the_key": [],
+  "symmetric_tag_is_forgeable_after_firmware_dump": [],
+  "asymmetric_signature_not_forgeable_from_firmware": [],
+  "hsm_oracle_breaks_authenticity": [],
+  "oracle_attack_uses_no_key": []
+ }
+}
