@@ -120,9 +120,11 @@ and the post's value proved equal to it, so the check rests on the spec:
 
 Two things do **not** plainly agree, each recorded as a theorem and in prose:
 - `truncated_fv_position_is_open` — Profile 3 carries the 4 **least significant**
-  FV bits (3..0); the post's figure carries bits 6..2, with an unlabeled hatched
-  box at 2..0. They match only if those low 2 bits are padding (PRS_SecOc_00105
-  zero-fills unused bits), which the post never states.
+  FV bits (bits 0–3); the post's figure carries bits 2–5 (its bracket runs from
+  edge 6 to edge 2), with an unlabeled hatched box below at bits 0–1. They match
+  only if those low 2 bits are padding (PRS_SecOc_00105 zero-fills unused bits),
+  which the post never states. (Both windows are encoded in the figure's edge
+  notation: blog `(6,2)`, Profile 3 `(4,0)`.)
 - `full_fv_differs_from_profile3` — the post's MAC-input FV is 48 bits; the
   Profile 3 parameter table lists 64. The spec sizes FV length by key lifetime
   and usage, so whether 48 departs from Profile 3 is a judgement; Lean records

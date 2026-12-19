@@ -27,13 +27,14 @@ Two honest caveats, both found by reading the post's figures and the PDF
 directly:
 
 1. Truncated-FV POSITION is open. Profile 3 carries the 4 LEAST SIGNIFICANT bits
-   of the Freshness Value (bits 3..0). The post's Freshness Value figure puts
-   its 4-bit truncated window at bits 6..2, with an unlabeled hatched box at
-   bits 2..0. The two coincide only if those low 2 bits are unused padding
+   of the Freshness Value, i.e. bits 0..3. The post's Freshness Value figure puts
+   its 4-bit truncated window at bits 2..5 (its bracket runs from edge 6 to edge
+   2), with an unlabeled hatched box below it at bits 0..1 (edges 2 to 0). The
+   two windows coincide only if those low 2 bits are unused padding
    (PRS_SecOc_00105 zero-fills unused bits), which would make the effective FV
-   46 bits. The post does not say what the hatched box is, so whether the post
-   matches Profile 3 on position cannot be settled. Recorded by
-   `truncated_fv_position_is_open`.
+   46 bits whose 4 least significant bits are bits 2..5. The post does not say
+   what the hatched box is, so whether the post matches Profile 3 on position
+   cannot be settled. Recorded by `truncated_fv_position_is_open`.
 
 2. Full Freshness Value length. The post's MAC-input Freshness Value is 48 bits
    (the "Data to Authenticator" figure). The Profile 3 parameter table lists
@@ -119,16 +120,20 @@ theorem prescriptive_sizes_match_spec :
 
 /-! ## Where the post and the spec do not plainly agree -/
 
-/-- Truncated-FV POSITION. Profile 3 carries the 4 least significant FV bits
-(3..0). The post's figure carries bits 6..2. These windows are not the same, so
-the post matches Profile 3 on position only under the extra assumption that the
-figure's low 2 bits (2..0, the unlabeled hatched box) are padding. Lean records
-the two windows and that they differ. -/
-def blogTruncFvWindowHiLo : Nat × Nat := (6, 2)
-def profile3TruncFvLeastSig : Nat × Nat := (3, 0)
+/-- Truncated-FV POSITION. Both windows are written in the figure's EDGE
+notation `(high, low)`, where a field spans the bits from `low` up to but not
+including `high`, so its width is `high - low`. Profile 3 carries the 4 least
+significant FV bits, i.e. bits 0..3, which in edge notation is `(4, 0)`. The
+post's figure brackets its 4-bit window at edges `(6, 2)`, i.e. bits 2..5. These
+windows are not the same, so the post matches Profile 3 on position only under
+the extra assumption that the figure's low 2 bits (bits 0..1, the unlabeled
+hatched box at edges `(2, 0)`) are padding. Lean records the two windows, both in
+edge notation, and that they differ. -/
+def blogTruncFvWindow : Nat × Nat := (6, 2)
+def profile3TruncFvWindow : Nat × Nat := (4, 0)
 
 theorem truncated_fv_position_is_open :
-    blogTruncFvWindowHiLo ≠ profile3TruncFvLeastSig := by decide
+    blogTruncFvWindow ≠ profile3TruncFvWindow := by decide
 
 /-- Full Freshness Value length. The post's MAC-input FV
 (`Checks.freshnessValueBits`) is 48 bits; the Profile 3 parameter table lists 64.
