@@ -35,6 +35,12 @@
   "data_id_width_matches_autosar": [],
   "secured_pdu_field_count_matches_autosar": [],
   "mac_truncation_matches_profile3": [],
+  "truncated_fv_size_matches_profile3": [
+   "propext"
+  ],
+  "prescriptive_sizes_match_spec": [],
+  "truncated_fv_position_is_open": [],
+  "full_fv_differs_from_profile3": [],
   "entrypoint_offset_matches_code": [],
   "crc_fields_offset_matches_code": [],
   "crc_window_matches_code": [],
