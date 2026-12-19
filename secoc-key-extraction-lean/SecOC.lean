@@ -67,6 +67,10 @@ which Lean cannot certify from inside.
 #print axioms SecOC.Autosar.data_id_width_matches_autosar
 #print axioms SecOC.Autosar.secured_pdu_field_count_matches_autosar
 #print axioms SecOC.Autosar.mac_truncation_matches_profile3
+#print axioms SecOC.Autosar.truncated_fv_size_matches_profile3
+#print axioms SecOC.Autosar.prescriptive_sizes_match_spec
+#print axioms SecOC.Autosar.truncated_fv_position_is_open
+#print axioms SecOC.Autosar.full_fv_differs_from_profile3
 
 -- Companion exploit code cross-check (targeted, outside source)
 #print axioms SecOC.Repo.entrypoint_offset_matches_code

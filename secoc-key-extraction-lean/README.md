@@ -103,17 +103,37 @@ and the subset below turned into logic.
 
 ### Part 5 — cross-check against AUTOSAR SecOC (`SecOC/Autosar.lean`, targeted)
 Premise source: AUTOSAR SecOC Protocol Requirements Specification, R20-11
-(`AUTOSAR_PRS_SecOcProtocol.pdf`), typed by hand.
+(`AUTOSAR_PRS_SecOcProtocol.pdf`), read by hand from the requirement text, and
+the post's own figures. Each field **size** the spec prescribes is typed here
+and the post's value proved equal to it, so the check rests on the spec:
 - `data_id_width_matches_autosar` — the post's 16-bit Message ID is AUTOSAR's
   full-16-bit Data Id (PRS_SecOc_00208).
+- `mac_truncation_matches_profile3` — the 28-bit truncated authenticator matches
+  Profile 3 (PRS_SecOc_00630), not Profile 1's 24 (PRS_SecOc_00610). The post
+  keeps bits 128..100, the 28 most significant, so position matches too.
+- `truncated_fv_size_matches_profile3` — the truncated freshness is 4 bits, read
+  from the post's secured-message list, matching Profile 3's 4 (size only).
 - `secured_pdu_field_count_matches_autosar` — the secured message has AUTOSAR's
   three content fields (PRS_SecOc_00211).
-- `mac_truncation_matches_profile3` — the 28-bit truncated authenticator matches
-  Profile 3 (PRS_SecOc_00630), not Profile 1's 24 (PRS_SecOc_00610).
+- `prescriptive_sizes_match_spec` — headline: every size the spec fixes (16, 28,
+  4) matches the post.
 
-AUTOSAR does **not** fix the Freshness Value's internal layout (PRS §5.1.1 leaves
-it to the implementer), so the imprecise counter boundaries flagged in the
-reading of §2.1 are Toyota's design — recorded in prose, not asserted.
+Two things do **not** plainly agree, each recorded as a theorem and in prose:
+- `truncated_fv_position_is_open` — Profile 3 carries the 4 **least significant**
+  FV bits (3..0); the post's figure carries bits 6..2, with an unlabeled hatched
+  box at 2..0. They match only if those low 2 bits are padding (PRS_SecOc_00105
+  zero-fills unused bits), which the post never states.
+- `full_fv_differs_from_profile3` — the post's MAC-input FV is 48 bits; the
+  Profile 3 parameter table lists 64. The spec sizes FV length by key lifetime
+  and usage, so whether 48 departs from Profile 3 is a judgement; Lean records
+  only that 48 ≠ 64.
+
+Caveats found by reading the PDF directly: Profile 3's requirement text says a
+28-bit truncated MAC while its own parameter table says 24 — an internal
+inconsistency in the PRS; the post follows the text (28). The post's FV internal
+subdivision is not specified by this PDF (Profile 3 defers it to UC_SecOC_00202,
+not included), so the imprecise counter boundaries flagged in the reading of §2.1
+cannot be settled from the standard.
 
 ### Part 6 — cross-check against the companion code (`SecOC/Repo.lean`, targeted)
 Premise source: the exploit repository the post links, `I-CAN-hack/secoc`, read

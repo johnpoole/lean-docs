@@ -43,10 +43,13 @@ theorem secured_message_is_eight_bytes :
 
 /-! ## 3. The Freshness Value (figure "Freshness Value")
 
-The FV is 48 bits. Only three widths can be read off the figure exactly: the
-total (48), the Reset Flag bracket (bits 14 to 12), and the truncated-FV window
-(bits 6 to 2). The reading records the Message Counter width and the Reset
-Counter's low bound as not determinable from the figure. -/
+The FV is 48 bits. The figure labels bit boundaries at 48, 32, 14, 12, 6, 4, 2,
+0. These are firm: total = 48, Trip Counter = bits 48 to 32 (16), Reset Counter
+= bits 32 to 12 (20), the Reset Flag bracket = bits 14 to 12 (2, the low bits of
+the Reset Counter), and the truncated-FV window = bits 6 to 2 (4). What the
+figure does NOT fix is the low end: the Message Counter width and the boundary
+between it, the re-added Reset Flag box and the unlabeled hatched box at bits 2
+to 0, which the reading records as not determinable. -/
 
 def freshnessValueBits : Nat := 48
 def resetFlagBits : Nat := 14 - 12
